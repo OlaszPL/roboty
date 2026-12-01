@@ -225,7 +225,7 @@ function showResults(title: string, results: Result[], all: Question[], back: st
   app.innerHTML = '';
   const fmtP = (x: number) => String(Math.round(x * 100) / 100).replace('.', ',');
   const list = h('div', { class: 'results-list' }, ...results.map((r, i) => h('div', { class: 'r' },
-    h('span', null, `${i + 1}.`), h('span', { html: (r.q.source ? r.q.source + ': ' : '') + stripHtml(r.q.prompt ?? (r.q as { text?: string }).text ?? r.q.id).slice(0, 110) }),
+    h('span', null, `${i + 1}.`), h('span', { html: (r.q.source ? r.q.source + ': ' : '') + excerpt(stripHtml(r.q.prompt ?? (r.q as { text?: string }).text ?? r.q.id)) }),
     h('span', { class: 'pts', style: `color:var(${r.got >= r.max - 1e-9 ? '--ok' : r.got > 0 ? '--warn' : '--bad'})` }, `${fmtP(r.got)} / ${fmtP(r.max)}`))));
   const again = h('button', { class: 'btn primary', type: 'button' }, 'Jeszcze raz');
   again.addEventListener('click', () => runQuiz(title, back === 'baza' ? all : shuffle(all), back));
@@ -235,8 +235,19 @@ function showResults(title: string, results: Result[], all: Question[], back: st
     h('p', { class: 'muted' }, `${title} · rozwiązane zadania: ${results.length} z ${all.length}`),
     h('div', { class: 'row' }, again, redo, h('a', { class: 'btn', href: '#/' }, 'Wróć do trybów')),
     h('h2', null, 'Zadania'), list);
+  math(list);
 }
 const stripHtml = (s: string) => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+/** Skraca do ok. `max` znaków na granicy słowa, nigdy w środku wzoru $…$, żeby KaTeX mógł go wyrenderować. */
+function excerpt(s: string, max = 140): string {
+  if (s.length <= max) return s;
+  let inMath = false, cut = -1;
+  for (let i = 0; i < s.length; i++) {
+    if (s[i] === '$' && s[i - 1] !== '\\') inMath = !inMath;
+    else if (s[i] === ' ' && !inMath) { if (i > max) break; cut = i; }
+  }
+  return cut > 0 ? s.slice(0, cut).replace(/[,;:]$/, '') + '…' : s;
+}
 
 /* ---------- ekrany ---------- */
 let currentCleanup: (() => void) | null = null;
