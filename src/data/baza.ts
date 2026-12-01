@@ -174,11 +174,20 @@ export const BAZA: Question[] = [
     refs: [{ doc: 'W05', page: 86 }, { doc: 'W05', page: 91 }, { doc: 'W05', page: 98 }]
   },
   {
-    id: 'k23-05', type: 'self', source: 'Kolokwium 2023, zad. 5', points: 1,
-    image: 'W02/p080',
-    prompt: 'Podaj równania sterujące robotem, który ma jechać wzdłuż ściany w odległości $d$ z prędkością $v$ przy odczytach z sensora $s$. Ściana jest po lewej stronie robota. Podaj $V_L$ i $V_R$ dla regulatora proporcjonalnego oraz dla regulatora PD (dwa kolejne odczyty $s_1$, $s_2$ w odstępie $\\Delta t$).',
-    modelAnswer: '<b>Regulator P:</b><br>$V_L = -P\\,(s - d) + v$<br>$V_R = P\\,(s - d) + v$<br><br><b>Regulator PD:</b><br>$V_L = -\\left[P\\,(s - d) + D\\,\\dfrac{s_2 - s_1}{\\Delta t}\\right] + v$<br>$V_R = \\left[P\\,(s - d) + D\\,\\dfrac{s_2 - s_1}{\\Delta t}\\right] + v$<br><br>Sprawdzenie znaku: gdy $s > d$ (robot za daleko od ściany po lewej), $V_R > V_L$ i robot skręca w lewo, w stronę ściany. Człon D reaguje na zmianę odległości, czyli na kąt względem ściany, i tłumi oscylacje.',
-    explanation: 'To samo co na W02 s. 77–80: przy stałej prędkości $v$ różnica prędkości kół daje obrót $\\omega$ proporcjonalny do błędu $s - d$ (P) i do jego zmiany (D, odpowiednik kąta α).',
+    id: 'k23-05', type: 'cloze-select', source: 'Kolokwium 2023, zad. 5', points: 1,
+    prompt: 'Podaj równania sterujące robotem, który ma jechać wzdłuż ściany w odległości $d$ z prędkością $v$ przy odczytach z sensora $s$:',
+    text: `<span class="wallcell"><b>dla regulatora proporcjonalnego:</b><br>$V_L$ = {0}<br>$V_R$ = {1}<br><img src="${K}k23_wall_p.webp" alt="Robot jedzie w prawo, ściana nad nim; s to odczyt odległości od ściany, d to zadana odległość"></span>`
+      + `<span class="wallcell"><b>dla regulatora PD:</b><br>$V_L$ = {2}<br>$V_R$ = {3}<br><img src="${K}k23_wall_pd.webp" alt="Dwa kolejne położenia robota z odczytami s₁ i s₂"></span>`,
+    blanks: (() => {
+      const P = ['P(s − d) + v', '−P(s − d) + v', 'P(s − d) − v', '−P(s − d) − v'];
+      const T = 'P(s − d) + D·(s₂ − s₁)/Δt', T2 = 'P(s − d) − D·(s₂ − s₁)/Δt', T3 = 'P(s − d) + D·(s₂ − s₁)·Δt';
+      const PD = [`[${T}] + v`, `−[${T}] + v`, `[${T2}] + v`, `−[${T2}] + v`, `[${T3}] + v`, `−[${T3}] + v`];
+      return [
+        { options: P, answer: '−P(s − d) + v' }, { options: P, answer: 'P(s − d) + v' },
+        { options: PD, answer: `−[${T}] + v` }, { options: PD, answer: `[${T}] + v` }
+      ];
+    })(),
+    explanation: 'Ściana jest po lewej stronie robota (robot jedzie w prawo, ściana nad nim). Gdy $s > d$, robot jest za daleko, więc musi skręcić w lewo, do ściany: $V_R > V_L$. Stąd $V_R = P(s-d) + v$, $V_L = -P(s-d) + v$.<br>W PD do błędu dochodzi człon różniczkowy $D\\,\\dfrac{s_2 - s_1}{\\Delta t}$: szybkość zmiany odległości, czyli informacja o kącie względem ściany. Tłumi oscylacje i wchodzi z tym samym znakiem co człon P.<br>Tak samo na W02 s. 77–80 (regulator P i PD w podążaniu za prostą).',
     refs: [{ doc: 'W02', page: 78 }, { doc: 'W02', page: 80 }, { doc: 'W02', page: 76 }]
   },
   {

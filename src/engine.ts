@@ -82,7 +82,9 @@ function build(q: Question, root: HTMLElement): Controller {
           let ok = 0;
           q.blanks.forEach((b, i) => {
             const s = sels[i]; s.disabled = true;
-            const g = [b.answer, ...(b.accept ?? [])].some(a => norm(a) === norm(s.value));
+            // Z listy porównujemy dokładnie (norm usuwa nawiasy, a opcje mogą różnić się tylko nimi); wpisane luźno.
+            const eq = b.options ? (a: string) => a === s.value : (a: string) => norm(a) === norm(s.value);
+            const g = [b.answer, ...(b.accept ?? [])].some(eq);
             if (g) ok++; mark(s, g, b.answer);
           });
           return { frac: ok / q.blanks.length };

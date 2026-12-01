@@ -152,3 +152,6 @@ a.btn { text-decoration: none; }
 }
 .mapcell { display: inline-block; text-align: center; margin: 0 10px 12px 0; vertical-align: top; line-height: 1.6; }
 .mapcell img { max-height: 220px; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+.wallcell { display: inline-block; vertical-align: top; margin: 0 24px 16px 0; line-height: 2.2; }
+.wallcell select { max-width: 100%; }
+.wallcell img { display: block; margin-top: 8px; width: 320px; max-width: 100%; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
