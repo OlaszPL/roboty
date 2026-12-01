@@ -146,10 +146,11 @@ function layout(kind: WheelKind): { body: () => SVGElement; wheels: Record<strin
   return {
     body: () => svg('rect', { x: CX - bx, y: CY - by * 1.5, width: 2 * bx, height: 3 * by, fill: '#dbe7f7', stroke: '#9fb3cc', rx: 6 }),
     wheels: {
-      // Kreskowanie rolek jak na kolokwium 2023 (rolki widoczne z góry): FL i RR „\”, FR i RL „/” (hatch 1 = „\”, −1 = „/”).
-      // Na W03 s. 44 kreskowanie jest lustrzane (rolki od strony podłogi); strzałki są w obu źródłach te same.
-      FL: { x: CX - bx - 10, y: CY - by, w: 20, h: 40, a: 0, hatch: 1 }, FR: { x: CX + bx + 10, y: CY - by, w: 20, h: 40, a: 0, hatch: -1 },
-      RL: { x: CX - bx - 10, y: CY + by, w: 20, h: 40, a: 0, hatch: -1 }, RR: { x: CX + bx + 10, y: CY + by, w: 20, h: 40, a: 0, hatch: 1 }
+      // Kreskowanie rolek jak na W03 s. 44 i L11 s. 2 (widok z góry): FL i RR „/”, FR i RL „\” (hatch 1 = „\”, −1 = „/”).
+      // Przedłużone linie rolek tworzą romb wokół robota; tylko przy takim ustawieniu „w prawo” = FL ↓, FR ↑, RL ↑, RR ↓
+      // (zgodnie z kinematyką L11: v_y ∝ ω1 − ω2 − ω3 + ω4). Kolokwium 2023 ma rolki narysowane odwrotnie (jak „X”).
+      FL: { x: CX - bx - 10, y: CY - by, w: 20, h: 40, a: 0, hatch: -1 }, FR: { x: CX + bx + 10, y: CY - by, w: 20, h: 40, a: 0, hatch: 1 },
+      RL: { x: CX - bx - 10, y: CY + by, w: 20, h: 40, a: 0, hatch: 1 }, RR: { x: CX + bx + 10, y: CY + by, w: 20, h: 40, a: 0, hatch: -1 }
     },
     slots: { FL: [CX - bx - 64, CY - by - 17], FR: [CX + bx + 30, CY - by - 17], RL: [CX - bx - 64, CY + by - 17], RR: [CX + bx + 30, CY + by - 17] }
   };

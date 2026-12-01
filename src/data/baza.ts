@@ -242,7 +242,7 @@ export const BAZA: Question[] = [
       { kind: 'omni', motion: 'fwd' }, { kind: 'omni', motion: 'cw' },
       { kind: 'mecanum', motion: 'fwd' }, { kind: 'mecanum', motion: 'cw' }, { kind: 'mecanum', motion: 'right' }
     ],
-    explanation: 'Mecanum w prawo (W03 s. 44): lewe przednie ↓, prawe przednie ↑, lewe tylne ↑, prawe tylne ↓. Obrót w prawo: lewe koła ↑, prawe ↓. Pozostałe jak w zadaniu z 2024.',
+    explanation: 'Mecanum w prawo (W03 s. 44): lewe przednie ↓, prawe przednie ↑, lewe tylne ↑, prawe tylne ↓. Obrót w prawo: lewe koła ↑, prawe ↓. Pozostałe jak w zadaniu z 2024. Na kolokwium rolki narysowano odwrotnie niż na slajdzie (przy takim ustawieniu ruch w bok byłby odwrotny), dlatego tu koła są jak na W03 s. 44, a odpowiedź jak na kolokwium.',
     refs: [{ doc: 'W03', page: 44 }, { doc: 'W03', page: 43 }, { doc: 'L11', page: 2 }]
   }
 ];

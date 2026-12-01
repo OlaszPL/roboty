@@ -244,11 +244,11 @@ describe('czujniki: zgodność z tabelą Siegwarta (W04 s. 15–16) i ustaleniam
   });
 });
 
-describe('rysunek mecanum zgodny z kolokwium 2023', () => {
-  it('kreskowanie rolek: FL i RR „\\”, FR i RL „/”', async () => {
+describe('rysunek mecanum zgodny z W03 s. 44', () => {
+  it('kreskowanie rolek: FL i RR „/”, FR i RL „\\” (romb, pasuje do odpowiedzi)', async () => {
     const src = (await import('node:fs')).readFileSync(require('node:path').join(__dirname, '../src/wheels.ts'), 'utf8');
     const h = (k: string) => Number(src.match(new RegExp(`${k}: \\{ x: CX [-+] bx [-+] 10, y: CY [-+] by, w: 20, h: 40, a: 0, hatch: (-?1) \\}`))?.[1]);
-    expect([h('FL'), h('FR'), h('RL'), h('RR')]).toEqual([1, -1, -1, 1]);
+    expect([h('FL'), h('FR'), h('RL'), h('RR')]).toEqual([-1, 1, 1, -1]);
   });
 });
 

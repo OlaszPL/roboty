@@ -44,7 +44,7 @@ function wheelsAll(): Question[] {
 function wheelHint(kind: WheelKind): string {
   if (kind === 'diff') return ' Napęd różnicowy: równe prędkości = prosto, przeciwne = obrót w miejscu, jedno koło stoi = obrót wokół tego koła.';
   if (kind === 'omni') return ' Koło omni napędza tylko wzdłuż swojej osi toczenia (stycznie do obudowy), w bok swobodnie toczą się rolki; liczy się rzut prędkości robota na kierunek koła.';
-  return ' Mecanum (W03 s. 44): do przodu wszystkie ↑; w prawo: lewe przednie ↓, prawe przednie ↑, lewe tylne ↑, prawe tylne ↓; po skosie pracuje tylko jedna przekątna; obrót: lewa strona przeciwnie do prawej.';
+  return ' Mecanum (W03 s. 44): do przodu wszystkie ↑; w prawo: lewe przednie ↓, prawe przednie ↑, lewe tylne ↑, prawe tylne ↓; po skosie pracuje tylko jedna przekątna; obrót: lewa strona przeciwnie do prawej. Ruch w bok i po skosie zależy od ustawienia rolek: tu (jak na slajdzie) przedłużone linie rolek tworzą romb wokół robota. Gdyby rolki były odwrócone (linie zbiegają się w środku jak „X”), ruchy w bok i po skosie byłyby odwrotne.';
 }
 
 function wheelsMixed(n: number): Question[] {
