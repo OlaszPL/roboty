@@ -1,0 +1,1703 @@
+[
+  {
+    "id": "gen-grp-001",
+    "topic": "Grupy robotów",
+    "type": "single",
+    "points": 1,
+    "prompt": "Jeden robot wykonuje zadanie w czasie <i>t</i>. Co można powiedzieć o czasie, w jakim to samo zadanie wykona grupa <i>m</i> robotów?",
+    "options": [
+      "Zawsze dokładnie <i>t/m</i>, bo praca dzieli się równo",
+      "Niekoniecznie <i>t/m</i>: roboty mogą sobie przeszkadzać, a zadanie nie musi dać się podzielić",
+      "Zawsze krócej niż <i>t/m</i>, bo roboty sobie pomagają",
+      "Zawsze <i>t</i>, bo roboty i tak jadą jeden za drugim"
+    ],
+    "answer": 1,
+    "explanation": "Slajd 3 stawia skalowanie t/m jako pytanie, a nie regułę. Slajd 4 wymienia główne problemy: czy roboty będą sobie pomagać, czy przeszkadzać, czy zadanie wymaga współpracy i czy nadaje się do podziału.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 3
+      },
+      {
+        "doc": "W06",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-002",
+    "topic": "Grupy robotów",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "Algorytmy {0} dla grup robotów opierają się na regułach, reagują na aktualny stan środowiska i wykonuje je każdy robot. Algorytmy {1} budują {2} środowiska, planują w nim akcje i wykonuje je jeden robot albo {3}.",
+    "answers": [
+      "behawioralne",
+      "deliberatywne",
+      "model",
+      "komputer zdalny"
+    ],
+    "distractors": [
+      "genetyczne",
+      "rozmyte",
+      "mapę kosztów",
+      "każdy robot z osobna",
+      "sterownik PID"
+    ],
+    "explanation": "Slajd 6 dzieli algorytmy dla grup na behawioralne (reguły, reakcja na bieżący stan, działają na każdym robocie) i deliberatywne (stan i plan, model środowiska, planowanie akcji w modelu, jeden robot lub komputer zdalny).",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-003",
+    "topic": "Grupy robotów",
+    "type": "single",
+    "points": 1,
+    "prompt": "Jak robot w metodzie <b>go-and-avoid</b> traktuje pozostałe roboty grupy?",
+    "options": [
+      "Jak przeszkody statyczne, z większym marginesem bezpieczeństwa",
+      "Jak ruchome przeszkody o trajektorii przekazanej przez planistę",
+      "Jak źródła pola, które go przyciąga",
+      "Ignoruje je, bo kolizje rozwiązuje centralny serwer"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 8: w go-and-avoid każdy robot działa autonomicznie, inne roboty traktuje jak przeszkody statyczne i zakłada większy margines. To reaktywne unikanie kolizji bez koordynacji.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-004",
+    "topic": "Grupy robotów",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "W metodzie pól potencjałów cel {0} robota, a przeszkody go {1}. Strzałki na wykresie pokazują kierunek pola, wyznaczany z {2} potencjału. W przykładzie z wykładu (Sysquake) cel ma wagę 3e-5, a przeszkoda {3}.",
+    "answers": [
+      "przyciąga",
+      "odpychają",
+      "gradientu",
+      "1e4"
+    ],
+    "distractors": [
+      "odpycha",
+      "przyciągają",
+      "całki",
+      "1e-4",
+      "3e4"
+    ],
+    "explanation": "Slajdy 10–12: wykres „Potential Field” z poziomicami i strzałkami kierunku pola. Pasek stanu pokazuje wagi: „Goal (weight: 3e-5)” dla celu i „Obstacle (weight: 1e4)” dla przeszkody. Cel przyciąga, przeszkody odpychają, a trajektoria omija przeszkody.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 10
+      },
+      {
+        "doc": "W06",
+        "page": 11
+      },
+      {
+        "doc": "W06",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-005",
+    "topic": "Grupy robotów",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Velocity Obstacle to metoda koordynacji ruchu dla bytów {0} kinematyką. Każdy robot dzieli prędkości na legalne i nielegalne. Nielegalne to takie, które {1}. Robot wybiera prędkość legalną, która {2}. Obliczenia powtarza {3}.",
+    "blanks": [
+      {
+        "options": [
+          "nieograniczonych",
+          "ograniczonych",
+          "sterowanych"
+        ],
+        "answer": "nieograniczonych"
+      },
+      {
+        "options": [
+          "kiedyś doprowadzą do kolizji",
+          "przekraczają prędkość maksymalną",
+          "prowadzą w stronę ściany"
+        ],
+        "answer": "kiedyś doprowadzą do kolizji"
+      },
+      {
+        "options": [
+          "najbardziej zbliża go do celu",
+          "jest najmniejsza",
+          "jest najbliższa prędkościom innych robotów"
+        ],
+        "answer": "najbardziej zbliża go do celu"
+      },
+      {
+        "options": [
+          "cyklicznie, w każdym kroku",
+          "raz, przed startem",
+          "tylko po wykryciu kolizji"
+        ],
+        "answer": "cyklicznie, w każdym kroku"
+      }
+    ],
+    "explanation": "Slajd 13: VO to autonomiczna metoda dla bytów nieograniczonych kinematyką. Nielegalne prędkości to te, które kiedyś doprowadzą do kolizji. Robot wybiera legalną prędkość najbardziej zbliżającą go do celu, a wyznaczanie powtarza w każdym kroku.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-006",
+    "topic": "Grupy robotów",
+    "type": "single",
+    "points": 1,
+    "prompt": "Rysunek pokazuje konstrukcję Velocity Obstacle dla robotów A i B. Co oznacza szary obszar $VO_{A|B}$ w przestrzeni prędkości?",
+    "image": "W06/p014",
+    "options": [
+      "Zbiór prędkości robota A, które przy obecnej prędkości robota B doprowadzą kiedyś do kolizji",
+      "Zbiór położeń, w których robot A zderzy się z robotem B",
+      "Zbiór prędkości robota B, które są bezpieczne dla robota A",
+      "Obszar, w którym czujniki robota A widzą robota B"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 14: okrąg o promieniu $r_A+r_B$ wokół $\\mathbf{p}_B-\\mathbf{p}_A$ i dwie styczne z 0 tworzą stożek kolizji. Przesunięty o $\\mathbf{v}_B$ daje $VO_{A|B}$. Jeśli $\\mathbf{v}_A$ leży w środku, A zderzy się z B. To przestrzeń prędkości (osie $v_x$, $v_y$), a nie położeń.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-007",
+    "topic": "Grupy robotów",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Uzupełnij opis konstrukcji stożka kolizji ze slajdu „Velocity Obstacle – collision cone”.",
+    "text": "W przestrzeni prędkości rysuje się okrąg o promieniu {0} i środku w punkcie {1}. Z punktu {2} prowadzi się dwie styczne do okręgu, które tworzą stożek kolizji. Stożek przesunięty tak, by wierzchołek leżał w {3}, to $VO_{A|B}$.",
+    "blanks": [
+      {
+        "options": [
+          "r_A + r_B",
+          "r_A",
+          "|r_A − r_B|"
+        ],
+        "answer": "r_A + r_B"
+      },
+      {
+        "options": [
+          "p_B − p_A",
+          "p_A",
+          "v_B − v_A"
+        ],
+        "answer": "p_B − p_A"
+      },
+      {
+        "options": [
+          "0 (początek układu)",
+          "p_A",
+          "v_A"
+        ],
+        "answer": "0 (początek układu)"
+      },
+      {
+        "options": [
+          "v_B",
+          "v_A",
+          "p_B"
+        ],
+        "answer": "v_B"
+      }
+    ],
+    "explanation": "Slajd 14: okrąg $r_A+r_B$ wokół $\\mathbf{p}_B-\\mathbf{p}_A$ (pozycja B względem A), dwie styczne z 0 i szary trójkąt $VO_{A|B}$ z wierzchołkiem w $\\mathbf{v}_B$ (linia przerywana z 0 do $\\mathbf{v}_B$).",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-008",
+    "topic": "Grupy robotów",
+    "type": "cloze-text",
+    "points": 2,
+    "prompt": "Uzupełnij współrzędne.",
+    "text": "Robot A ma prędkość $\\mathbf{v}_A=(2,\\,0)$ m/s, a robot B $\\mathbf{v}_B=(-1,\\,1)$ m/s. Wierzchołek stożka $VO_{A|B}$ leży w punkcie $(-1,\\,1)$. Wierzchołek stożka $RVO_{A|B}$ leży w punkcie ( {0} ; {1} ).",
+    "answers": [
+      [
+        "0.5",
+        "0,5",
+        ".5",
+        ",5",
+        "1/2"
+      ],
+      [
+        "0.5",
+        "0,5",
+        ".5",
+        ",5",
+        "1/2"
+      ]
+    ],
+    "explanation": "Slajd 15: RVO przesuwa wierzchołek stożka z $\\mathbf{v}_B$ do $(\\mathbf{v}_A+\\mathbf{v}_B)/2 = ((2-1)/2,\\,(0+1)/2) = (0{,}5;\\,0{,}5)$.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-009",
+    "topic": "Grupy robotów",
+    "type": "single",
+    "points": 1,
+    "prompt": "Co zmienia Reciprocal Velocity Obstacle (RVO) względem zwykłego Velocity Obstacle?",
+    "options": [
+      "Wierzchołek stożka leży w $(\\mathbf{v}_A+\\mathbf{v}_B)/2$ zamiast w $\\mathbf{v}_B$. To łamie symetrię algorytmu: każdy robot bierze na siebie połowę manewru",
+      "Promień okręgu kolizji maleje z $r_A+r_B$ do $(r_A+r_B)/2$",
+      "Robot może wybrać prędkość nielegalną, jeśli jest bliżej celu",
+      "Prędkości wszystkich robotów wyznacza centralny planista"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 15: RVO to „złamanie symetrii algorytmu”, a trzeci panel pokazuje $RVO_{A|B}$ z wierzchołkiem w $(\\mathbf{v}_A+\\mathbf{v}_B)/2$. Środkowy panel to zwykłe $VO_{A|B}$ z wierzchołkiem w $\\mathbf{v}_B$.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-010",
+    "topic": "Grupy robotów",
+    "type": "self",
+    "points": 2,
+    "prompt": "Narysuj w przestrzeni prędkości $(v_x, v_y)$ konstrukcję $VO_{A|B}$ dla dwóch okrągłych robotów A i B (promienie $r_A$, $r_B$, położenia $\\mathbf{p}_A$, $\\mathbf{p}_B$, prędkości $\\mathbf{v}_A$, $\\mathbf{v}_B$). Zaznacz okrąg, styczne i przesunięcie stożka. Dorysuj, gdzie leżałby wierzchołek $RVO_{A|B}$.",
+    "modelAnswer": "<ol><li>Okrąg o promieniu $r_A+r_B$ o środku w punkcie $\\mathbf{p}_B-\\mathbf{p}_A$.</li><li>Dwie styczne do okręgu z początku układu <b>0</b>. Obszar między nimi to stożek kolizji (collision cone).</li><li>Stożek przesunięty tak, by wierzchołek leżał w $\\mathbf{v}_B$ (linia przerywana z 0 do $\\mathbf{v}_B$). To jest $VO_{A|B}$: prędkość $\\mathbf{v}_A$ w jego wnętrzu prowadzi kiedyś do kolizji.</li><li>Wierzchołek $RVO_{A|B}$ leży w $(\\mathbf{v}_A+\\mathbf{v}_B)/2$, w połowie odcinka między końcami wektorów $\\mathbf{v}_A$ i $\\mathbf{v}_B$.</li></ol>",
+    "draw": true,
+    "refImages": [
+      "W06/p014",
+      "W06/p015"
+    ],
+    "explanation": "Konstrukcja ze slajdów 14 i 15: stożek kolizji, jego przesunięcie o $\\mathbf{v}_B$ (VO) albo o $(\\mathbf{v}_A+\\mathbf{v}_B)/2$ (RVO).",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 14
+      },
+      {
+        "doc": "W06",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-011",
+    "topic": "Grupy robotów",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj symbol ze wzoru Metody Modelowania Respektu $k_j=\\sum_{i\\in R}\\frac{D_{\\max}-d_i}{D_{\\max}}\\cos(\\phi_{ij})\\,f_i$ do jego znaczenia.",
+    "pairs": [
+      [
+        "k_j",
+        "współczynnik respektu robota j"
+      ],
+      [
+        "R",
+        "zbiór robotów, które wpływają na robota j"
+      ],
+      [
+        "d_i",
+        "odległość robota i od robota j"
+      ],
+      [
+        "D_max",
+        "odległość, od której robot przestaje wpływać na respekt"
+      ],
+      [
+        "φ_ij",
+        "różnica orientacji robotów i oraz j (gdy przekracza π/2, przyjmuje się π/2)"
+      ],
+      [
+        "f_i",
+        "waga („siła”) robota i"
+      ]
+    ],
+    "distractors": [
+      "prędkość maksymalna robota j",
+      "liczba kroków czasowych"
+    ],
+    "explanation": "Slajd 22 podaje wzór bez słownego opisu symboli. Człon $(D_{\\max}-d_i)/D_{\\max}$ maleje z odległością, $\\cos(\\phi_{ij})$ zależy od różnicy orientacji $\\alpha_i-\\alpha_j$, a $f_i$ waży wpływ robota i. Suma po R oznacza, że respekt sumuje się od wielu robotów (slajd 21).",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 22
+      },
+      {
+        "doc": "W06",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-012",
+    "topic": "Grupy robotów",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Policz współczynnik respektu $k_j$ robota j. $D_{\\max}=10$ m. W pobliżu są trzy roboty:<br>• robot 1: $d_1=2$ m, $\\alpha_1-\\alpha_j=0^\\circ$, $f_1=1$;<br>• robot 2: $d_2=5$ m, $\\alpha_2-\\alpha_j=60^\\circ$, $f_2=1$;<br>• robot 3: $d_3=4$ m, $\\alpha_3-\\alpha_j=120^\\circ$, $f_3=2$.",
+    "answer": 1.05,
+    "tolerance": 0.01,
+    "unit": "",
+    "explanation": "Robot 1: $\\frac{10-2}{10}\\cdot\\cos 0^\\circ\\cdot 1 = 0{,}8$. Robot 2: $0{,}5\\cdot\\cos 60^\\circ\\cdot 1 = 0{,}25$. Robot 3: $|120^\\circ|>90^\\circ$, więc $\\phi=\\pi/2$ i $\\cos\\phi=0$, wkład 0. Suma: $k_j = 1{,}05$.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-013",
+    "topic": "Grupy robotów",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Zaznacz wszystkie poprawne stwierdzenia o Metodzie Modelowania Respektu.",
+    "options": [
+      "Słabszy robot ustępuje silniejszemu, jak mały pies dużemu",
+      "Respekt sumuje się z wpływów wielu robotów",
+      "Bliższy robot wpływa na respekt silniej niż dalszy",
+      "Robot jadący naprzeciw (różnica orientacji ponad π/2) nie zwiększa respektu",
+      "Metoda wymaga centralnego planisty, który nadaje priorytety"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Slajdy 20–21: mały pies ustępuje dużemu, trzy małe psy razem stają naprzeciw dużego. We wzorze (slajd 22) człon $(D_{\\max}-d_i)/D_{\\max}$ rośnie, gdy robot się zbliża, a dla $|\\alpha_i-\\alpha_j|>\\pi/2$ jest $\\phi=\\pi/2$, więc $\\cos\\phi=0$. Metoda należy do algorytmów zdecentralizowanych, nie potrzebuje planisty.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 20
+      },
+      {
+        "doc": "W06",
+        "page": 21
+      },
+      {
+        "doc": "W06",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-014",
+    "topic": "Grupy robotów",
+    "type": "single",
+    "points": 1,
+    "prompt": "Rysunek pochodzi z pracy o planowaniu rozprzężonym (decoupled) dla zespołu robotów. Roboty S1 i S2 stoją w wąskim korytarzu i mają dojechać do celów G1 i G2. Co ilustrują trzy warianty?",
+    "image": "W06/p025",
+    "options": [
+      "Od kolejności (priorytetów) robotów zależy, czy i jak dobrze da się rozwiązać zadanie",
+      "Pola potencjałów: roboty odpychają się w korytarzu",
+      "Go-and-avoid: każdy robot omija drugiego jak przeszkodę statyczną",
+      "Przydział zadań przez aukcję"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 25 „Potrzeba centralizacji” (Bennewitz, Burgard, Thrun 2002). W wariantach ścieżki się przecinają, jeden robot objeżdża całą pętlę albo S1 zjeżdża w bok, żeby przepuścić S2. Dobór priorytetów decyduje o jakości rozwiązania, dlatego wykład przechodzi do koordynacji scentralizowanej (slajd 27).",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 25
+      },
+      {
+        "doc": "W06",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-015",
+    "topic": "Grupy robotów",
+    "type": "order",
+    "points": 2,
+    "prompt": "Ułóż kroki optymalizacji priorytetów w scentralizowanym planowaniu ruchu grupy.",
+    "items": [
+      "Ustal priorytety robotów (losowo lub na bazie poprzednich)",
+      "Zaplanuj trasę robota o najwyższym priorytecie",
+      "Planuj trasy kolejnych robotów, traktując wcześniejsze jako „moving obstacles”",
+      "Oceń rozwiązanie: maksymalny czas zakończenia ruchu",
+      "Zmień priorytety i powtórz, szukając lepszego wyniku"
+    ],
+    "orderLabel": "od pierwszego kroku",
+    "explanation": "Slajd 28: ustalenie priorytetów, potem trasy kolejnych robotów z wcześniejszymi jako moving obstacles. Jakość rozwiązania to maksymalny czas zakończenia ruchu. Nowe priorytety ustala się losowo lub na bazie poprzednich.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-016",
+    "topic": "Grupy robotów",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "Żeby traktować inne roboty jako moving obstacles, środowisko dzieli się na {0} lokalizacji. Roboty przechodzą między węzłami ruchami {1}. Węzły mają blokady {2} i niewyłączne, nakładane w {3} i przestrzeni.",
+    "answers": [
+      "siatkę",
+      "atomowymi",
+      "wyłączne",
+      "czasie"
+    ],
+    "distractors": [
+      "chmurę",
+      "ciągłymi",
+      "rozmyte",
+      "prędkości",
+      "diagram Voronoi"
+    ],
+    "explanation": "Slajd 29: siatka lokalizacji w przestrzeni, ruchy „atomowe”, blokady wyłączne i niewyłączne węzłów w czasie. Rysunek pokazuje graf węzłów z krawędziami prostymi i ukośnymi oraz łuki ruchów atomowych.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-017",
+    "topic": "Grupy robotów",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Multi-entity A* działa dobrze dla {0} robotów i kilku…dziesięciu kroków czasowych, ale {1} odporny na błędy wykonania. Multi-entity Wavefront potrzebuje tylko stanów sąsiednich i {2}. Działa dobrze dla {3} robotów i kilku kroków czasowych, ale jest odporny na błędy, bo zawiera rozwiązanie dla {4}.",
+    "blanks": [
+      {
+        "options": [
+          "kilku…nastu",
+          "kilku tysięcy",
+          "jednego"
+        ],
+        "answer": "kilku…nastu"
+      },
+      {
+        "options": [
+          "nie jest",
+          "jest"
+        ],
+        "answer": "nie jest"
+      },
+      {
+        "options": [
+          "kosztu ich osiągnięcia",
+          "heurystyki",
+          "mapy zajętości"
+        ],
+        "answer": "kosztu ich osiągnięcia"
+      },
+      {
+        "options": [
+          "kilku",
+          "kilkuset",
+          "kilku…nastu"
+        ],
+        "answer": "kilku"
+      },
+      {
+        "options": [
+          "każdej sytuacji w rozważanej przestrzeni",
+          "najkrótszej ścieżki",
+          "sytuacji startowej"
+        ],
+        "answer": "każdej sytuacji w rozważanej przestrzeni"
+      }
+    ],
+    "explanation": "Slajd 37. A* znajduje jedną ścieżkę od stanu startowego, więc po błędzie wykonania trzeba planować od nowa. Wavefront wypełnia całą przestrzeń stanów kosztami, dlatego z każdej sytuacji zna dalszą drogę, ale skaluje się gorzej.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-018",
+    "topic": "Grupy robotów",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "„Wyścig w kratkę”: w każdym kroku autko może zmienić prędkość o −1, 0 lub +1, niezależnie w kierunku x i y. Planujesz ruch trzech autek naraz (stan to położenia i prędkości wszystkich trzech). Ile stanów sąsiednich ma jeden stan, jeśli pominiesz ściany i kolizje?",
+    "answer": 729,
+    "tolerance": 0,
+    "unit": "",
+    "explanation": "Jedno autko ma 3·3 = 9 możliwych ruchów (kwadrat 3×3 na slajdzie 34). Trzy autka ruszają się jednocześnie, więc $9^3 = 729$. Liczba sąsiadów rośnie wykładniczo z liczbą robotów, dlatego Multi-entity A* działa tylko dla kilku…nastu robotów.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 34
+      },
+      {
+        "doc": "W06",
+        "page": 36
+      },
+      {
+        "doc": "W06",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-019",
+    "topic": "Grupy robotów",
+    "type": "self",
+    "points": 2,
+    "prompt": "„Wyścig w kratkę”: autko ma jak najszybciej dojechać do celu, a w każdym kroku może przyspieszyć lub zwolnić o 1 w kierunku x i y. Odpowiedz na pytania ze slajdu: jak zdefiniować stan, stany sąsiednie i heurystykę dla A*? Co się zmienia, gdy autek jest kilka?",
+    "modelAnswer": "<ul><li><b>Stan</b>: położenie i prędkość autka $(x, y, v_x, v_y)$. Samo położenie nie wystarczy, bo od prędkości zależy, dokąd autko może dojechać.</li><li><b>Stany sąsiednie</b>: 9 stanów, $v_x' = v_x+\\{-1,0,1\\}$, $v_y' = v_y+\\{-1,0,1\\}$, nowe położenie $(x+v_x',\\, y+v_y')$. Odrzuć ruchy, które przecinają ścianę.</li><li><b>Koszt</b>: 1 za krok, bo liczy się czas.</li><li><b>Heurystyka</b>: dolne oszacowanie liczby kroków do celu, np. odległość do celu podzielona przez maksymalną prędkość. Nie może przeszacowywać.</li><li><b>Wiele autek</b>: stan to złożenie stanów wszystkich autek, a sąsiadów jest $9^n$. Trzeba też wykluczyć stany z kolizją między autkami.</li></ul>",
+    "draw": false,
+    "refImages": [
+      "W06/p034",
+      "W06/p035",
+      "W06/p036"
+    ],
+    "explanation": "Slajdy 32–36: A* to algorytm przeszukiwania przestrzeni stanów, a najkrótsza ścieżka w grafie to tylko przypadek szczególny. Slajdy 35 i 36 zadają te trzy pytania.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 32
+      },
+      {
+        "doc": "W06",
+        "page": 35
+      },
+      {
+        "doc": "W06",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-020",
+    "topic": "Grupy robotów",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Scentralizowany przydział zadań zakłada wiele robotów, wiele zadań, {0} mapę i znane koszty przemieszczania. Wynikiem jest {1}. Problem jest równoważny {2}. Awarie obsługuje się przez {3}.",
+    "blanks": [
+      {
+        "options": [
+          "znaną",
+          "nieznaną",
+          "częściowo znaną"
+        ],
+        "answer": "znaną"
+      },
+      {
+        "options": [
+          "plan dla każdego robota",
+          "jedna wspólna trasa",
+          "mapa zajętości"
+        ],
+        "answer": "plan dla każdego robota"
+      },
+      {
+        "options": [
+          "mTSP i VRP",
+          "SLAM",
+          "problemowi plecakowemu"
+        ],
+        "answer": "mTSP i VRP"
+      },
+      {
+        "options": [
+          "planowanie wielowariantowe",
+          "aukcje",
+          "ponowne uruchomienie robotów"
+        ],
+        "answer": "planowanie wielowariantowe"
+      }
+    ],
+    "explanation": "Slajd 40: wiele robotów, wiele zadań, znana mapa i koszty; cel to plan dla każdego robota; problem równoważny mTSP (multiple Traveling Salesman Problem) i VRP (Vehicle Routing Problem); awarie obsługuje planowanie wielowariantowe.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 40
+      },
+      {
+        "doc": "W06",
+        "page": 41
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-021",
+    "topic": "Grupy robotów",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Trzy roboty i trzy zadania. Koszt to czas dojazdu w minutach:<br><table><tr><th></th><th>T1</th><th>T2</th><th>T3</th></tr><tr><td>R1</td><td>4</td><td>5</td><td>9</td></tr><tr><td>R2</td><td>5</td><td>8</td><td>6</td></tr><tr><td>R3</td><td>6</td><td>9</td><td>10</td></tr></table>Przydział aukcyjny: planista ogłasza zadania po kolei T1, T2, T3. Każdy wolny robot składa ofertę równą swojemu kosztowi, wygrywa najniższa. Robot, który wygrał, nie startuje w kolejnych aukcjach. Ile wynosi łączny koszt przydziału?",
+    "answer": 22,
+    "tolerance": 0,
+    "unit": "min",
+    "explanation": "T1: oferty 4, 5, 6, wygrywa R1 (4). T2: R2 (8) i R3 (9), wygrywa R2 (8). T3: zostaje R3 (10). Razem 4 + 8 + 10 = 22 min. Tak wygląda zdecentralizowany przydział ze slajdu 42: roboty proponują, planista decyduje.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-022",
+    "topic": "Grupy robotów",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Te same koszty co w poprzednim zadaniu:<br><table><tr><th></th><th>T1</th><th>T2</th><th>T3</th></tr><tr><td>R1</td><td>4</td><td>5</td><td>9</td></tr><tr><td>R2</td><td>5</td><td>8</td><td>6</td></tr><tr><td>R3</td><td>6</td><td>9</td><td>10</td></tr></table>Planista scentralizowany zna wszystkie koszty i wybiera przydział (każdy robot dostaje jedno zadanie) o najmniejszym łącznym koszcie. Ile wynosi ten koszt?",
+    "answer": 17,
+    "tolerance": 0,
+    "unit": "min",
+    "explanation": "Najlepszy przydział: R1–T2 (5), R2–T3 (6), R3–T1 (6), razem 17 min. Aukcja dała 22 min. Zgadza się to ze slajdem 42: aukcje są bardziej odporne, ale dają gorsze wyniki niż planowanie scentralizowane.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 40
+      },
+      {
+        "doc": "W06",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-023",
+    "topic": "Grupy robotów",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj sposób przydziału zadań do opisu.",
+    "pairs": [
+      [
+        "Przydział scentralizowany",
+        "Planista zna mapę i koszty i układa plan dla każdego robota (mTSP, VRP)"
+      ],
+      [
+        "Aukcje",
+        "Roboty proponują wykonanie zadania w określonym czasie, planista decyduje, kto je realizuje"
+      ],
+      [
+        "Modelowanie zapachu",
+        "Zadanie, jak kwiat dla psa, emituje sygnał, który wyczuwają roboty; roboty też emitują sygnał"
+      ],
+      [
+        "Przydział autonomiczny, reaktywny",
+        "Przyciąganie do zadań i odpychanie od innych robotów"
+      ],
+      [
+        "Roje robotów",
+        "Bardzo proste roboty i algorytmy, złożony efekt z synergii"
+      ]
+    ],
+    "distractors": [
+      "Każdy robot traktuje inne roboty jak przeszkody statyczne"
+    ],
+    "explanation": "Slajdy 40 (scentralizowany), 42 (aukcje), 43–44 (zapach), 45 (reaktywny) i 49 (roje). Dystraktor opisuje go-and-avoid, czyli koordynację ruchu, a nie przydział zadań.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 42
+      },
+      {
+        "doc": "W06",
+        "page": 45
+      },
+      {
+        "doc": "W06",
+        "page": 49
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-024",
+    "topic": "Grupy robotów",
+    "type": "single",
+    "points": 1,
+    "prompt": "W autonomicznym, reaktywnym przydziale zadań węzeł <b>Task</b> wysyła sygnał <b>sig</b> do sąsiednich pól siatki, a te przekazują go dalej. Do czego służy ten sygnał?",
+    "options": [
+      "Przyciąga roboty do zadania",
+      "Odpycha roboty od zadania, żeby nie wjechały w przeszkodę",
+      "Blokuje węzły siatki w czasie, jak w planowaniu scentralizowanym",
+      "Przekazuje planiście oferty robotów w aukcji"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 45: model reaktywny łączy przyciąganie do zadań (sygnał rozchodzący się od Task po siatce) z odpychaniem od innych robotów. Dzięki odpychaniu roboty rozkładają się po różnych obszarach.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 45
+      }
+    ]
+  },
+  {
+    "id": "gen-grp-025",
+    "topic": "Grupy robotów",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Zaznacz wszystkie cechy robotyki rojów (swarm robotics) podane na wykładzie.",
+    "options": [
+      "Bardzo prosty robot",
+      "Bardzo prosty algorytm",
+      "Synergia daje nadspodziewanie złożony efekt",
+      "Inspiracja naturą (ptaki, mrówki)",
+      "Każdy robot buduje pełny model środowiska i planuje akcje",
+      "Centralny planista zna koszty wszystkich zadań"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Slajd 49: bardzo prosty robot, bardzo prosty algorytm, synergia daje nadspodziewanie złożony efekt, inspiracja naturą (klucz ptaków, mrówki). Roje dotyczą koordynacji ruchu i przydziału zadań. Pełny model i planowanie to cechy algorytmów deliberatywnych.",
+    "refs": [
+      {
+        "doc": "W06",
+        "page": 49
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-001",
+    "topic": "AI",
+    "type": "order",
+    "points": 1,
+    "prompt": "Ułóż metody AI według kosztu, tak jak na slajdzie „Co to jest ten AI?”.",
+    "items": [
+      "Przeszukiwanie przestrzeni stanów, A*",
+      "Klasyczne ML",
+      "NN, DNN",
+      "RL, DRL",
+      "LLM, VLM"
+    ],
+    "orderLabel": "od najtańszej do najdroższej",
+    "explanation": "Slajd 4: lista od dołu to metody inteligencji obliczeniowej (logika rozmyta, metaheurystyki, przeszukiwanie, A*), potem ML, NN/DNN, RL/DRL i LLM/VLM na górze. Napis „Koszt!” i rozszerzający się lejek pokazują, że koszt rośnie w górę listy.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 3
+      },
+      {
+        "doc": "W07",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-002",
+    "topic": "AI",
+    "type": "single",
+    "points": 1,
+    "prompt": "Slajd o przeszukiwaniu przestrzeni stanów (BFS, DFS, Dijkstra, A*) otwiera przegląd metod AI. Co mówi o tych algorytmach?",
+    "options": [
+      "Nie ma w nim uczenia",
+      "Wymaga dużego zbioru etykietowanych danych",
+      "Wymaga funkcji nagrody",
+      "Działa tylko w symulacji"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 5: „Tu jeszcze nie ma uczenia”. Przestrzenią stanów może być ścieżka w modelu topologicznym, koordynacja i przydział zadań w grupie, ruch manipulatora albo sekwencja działań misji.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-003",
+    "topic": "AI",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Robot śledzi czarną linię kamerą. Przeciągnij nazwy zmiennych lingwistycznych do luk.",
+    "text": "Zmienna wejściowa, która mówi, gdzie leży tor względem robota, to {0}. Zmienna wejściowa, która mówi, jak tor skręca, to {1}. Zmienne wyjściowe to {2} (od bardzoWolno do szybko) i {3} (od ostroLewo do prawo).",
+    "answers": [
+      "położenieToru",
+      "kierunekToru",
+      "prędkość",
+      "skrętKół"
+    ],
+    "distractors": [
+      "uchyb",
+      "przyspieszenie",
+      "odległośćOdŚciany",
+      "momentSilnika"
+    ],
+    "explanation": "Slajd 6: wejścia to położenieToru {dalekoLewo, lewo, środek, prawo, …} i kierunekToru {ostroLewo, lewo, prosto, prawo, …}, wyjścia to prędkość {bardzoWolno, wolno, średnio, szybko, …} i skrętKół {ostroLewo, lewo, prosto, prawo, …}.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-004",
+    "topic": "AI",
+    "type": "numeric",
+    "points": 1,
+    "prompt": "Funkcja przynależności „środek” zmiennej położenieToru to trójkąt: 0 w punkcie −1, 1 w punkcie 0 i 0 w punkcie 1. Funkcja „prawo” rośnie liniowo od 0 w punkcie 0 do 1 w punkcie 1. Kamera zmierzyła położenieToru = 0,25. Ile wynosi stopień przynależności do zbioru „środek”?",
+    "answer": 0.75,
+    "tolerance": 0.01,
+    "unit": "",
+    "explanation": "Na prawym zboczu trójkąta $\\mu_{\\text{środek}}(x) = 1 - x = 1 - 0{,}25 = 0{,}75$. Jednocześnie $\\mu_{\\text{prawo}}(0{,}25)=0{,}25$. Jedna obserwacja należy częściowo do dwóch zbiorów i na tym polega rozmycie. Trójkąty są uproszczeniem wykresu ze slajdu 7.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-005",
+    "topic": "AI",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "W sterowniku rozmytym reguła „tor na środku → prędkość średnio” jest aktywna w stopniu 0,75, a reguła „tor po prawej → prędkość wolno” w stopniu 0,25. „Średnio” odpowiada prędkości 0,6, a „wolno” 0,3. Wyostrz wynik średnią ważoną, w której wagami są stopnie aktywacji reguł. Jaką prędkość poda sterownik?",
+    "answer": 0.525,
+    "tolerance": 0.005,
+    "unit": "",
+    "explanation": "$v = \\frac{0{,}75\\cdot 0{,}6 + 0{,}25\\cdot 0{,}3}{0{,}75+0{,}25} = \\frac{0{,}45+0{,}075}{1} = 0{,}525$. To ostatni etap sterownika ze slajdu 7: rozmycie obserwacji, wnioskowanie z reguł, wyostrzanie (defuzyfikacja).",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-006",
+    "topic": "AI",
+    "type": "single",
+    "points": 1,
+    "prompt": "Co na slajdzie o sterowniku rozmytym nazwano procesem „uczenia”?",
+    "options": [
+      "Optymalizację funkcji przynależności",
+      "Dopisywanie nowych zmiennych lingwistycznych w czasie jazdy",
+      "Strojenie nastaw regulatora PID",
+      "Zbieranie nagród za przejechany tor"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 7: „Optymalizacja przynależności – proces »uczenia«”. Na wykresie dla prędkości zbiory wolno, średnio i szybko nie są rozmieszczone równomiernie.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-007",
+    "topic": "AI",
+    "type": "single",
+    "points": 1,
+    "prompt": "Wykres porównuje sterowniki PID, hybrydowy i rozmyty w symulacji śledzenia linii. Który sterownik miał najwyższą średnią prędkość, ale nie ukończył całego toru?",
+    "image": "W07/p008",
+    "options": [
+      "PID",
+      "Sterownik hybrydowy",
+      "Sterownik rozmyty",
+      "Wszystkie ukończyły tor"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 8: PID ma średnią prędkość 0,899 (hybrydowy 0,854, rozmyty 0,847), ale ukończył tylko 0,835 toru i ma największe MSE odchylenia (0,078). Sterowniki hybrydowy i rozmyty ukończyły cały tor.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-008",
+    "topic": "AI",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Slajd „Optymalizacja” podaje algorytmy i problemy, do których się je stosuje. Zaznacz wszystkie problemy wymienione na tym slajdzie.",
+    "options": [
+      "Przeszukiwanie przestrzeni stanów",
+      "TSP, MTSP",
+      "Strojenie regulatorów",
+      "Etykietowanie obrazów z kamery",
+      "Rozumienie poleceń w języku naturalnym",
+      "Fuzja danych z sensorów"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Slajd 9: zadania złożone, poszukiwanie przybliżonego rozwiązania; algorytmy genetyczne, PSO, ACO, GWO; problemy: przeszukiwanie przestrzeni stanów (raz jeszcze), TSP i MTSP, strojenie regulatorów. Fuzję danych slajd 10 przypisuje klasycznym NN.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 9
+      },
+      {
+        "doc": "W07",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-009",
+    "topic": "AI",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj metodę klasycznego ML lub NN do zastosowania w robotyce podanego na wykładzie.",
+    "pairs": [
+      [
+        "Support Vector Machines",
+        "rozpoznawanie obiektów"
+      ],
+      [
+        "Gaussian Mixture Models",
+        "lokalizacja i mapowanie"
+      ],
+      [
+        "Random Forest",
+        "detekcja awarii"
+      ],
+      [
+        "Klasyczne sieci neuronowe",
+        "aproksymacja modelu, IK, fuzja danych z sensorów"
+      ]
+    ],
+    "distractors": [
+      "rozumienie poleceń w języku naturalnym",
+      "przydział zadań przez aukcje"
+    ],
+    "explanation": "Slajd 10: SVM do rozpoznawania obiektów, GMM do lokalizacji i mapowania, Random Forest do detekcji awarii. Klasyczne NN sterują robotem, aproksymują model i IK, łączą dane z sensorów (zamiast filtrów Bayesowskich) i przewidują ruch obiektów.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-010",
+    "topic": "AI",
+    "type": "single",
+    "points": 1,
+    "prompt": "Jakie ograniczenie klasycznego ML i NN wykład nazywa <i>feature engineering</i>?",
+    "options": [
+      "Przed uruchomieniem algorytmu trzeba wyekstrahować cechy z danych",
+      "Sieć sama wykrywa cechy, ale zużywa dużo energii",
+      "Brak danych etykietowanych wymusza uczenie metodą prób i błędów",
+      "Model językowy nie potrafi sterować robotem"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 11: „Konieczność ekstrakcji cech z danych przed uruchomieniem algorytmów ML”. Deep learning (slajd 12) usuwa ten problem, bo sam wykrywa cechy, ale kosztuje więcej.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 11
+      },
+      {
+        "doc": "W07",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-011",
+    "topic": "AI",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "W deep learningu algorytmy same wykrywają {0}, ale stają się coraz bardziej {1}. Nowe możliwości to rozumienie obrazu z kamer RGB i przetwarzanie {2}, a także uczenie end-to-end: dane → {3} → sterowanie.",
+    "answers": [
+      "cechy",
+      "kosztowne",
+      "chmur punktów 3D",
+      "sieć"
+    ],
+    "distractors": [
+      "reguły rozmyte",
+      "tanie",
+      "nagrody",
+      "regulator PID",
+      "etykiety"
+    ],
+    "explanation": "Slajd 12: algorytmy same wykrywają cechy, ale są coraz bardziej kosztowne (ikony baterii). Nowe możliwości: obraz z kamer RGB, chmury punktów 3D i end-to-end learning „dane → sieć → sterowanie”.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-012",
+    "topic": "AI",
+    "type": "single",
+    "points": 1,
+    "prompt": "Dlaczego Behavior Cloning rozwiązuje tylko część problemów sterowania?",
+    "options": [
+      "Bo potrzebuje eksperta, którego działanie można obserwować; obserwacja eksperta to jego etykiety",
+      "Bo nie potrafi korzystać z kamer",
+      "Bo wymaga funkcji nagrody dla każdego zadania",
+      "Bo działa tylko w symulacji"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 13: w Behavior Cloning i Imitation Learning obserwacja eksperta jest formą etykietowania. Rozwiązuje to problemy sterowania, ale tylko te, dla których istnieje ekspert (np. kierowca uczący sieć jazdy samochodem).",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-013",
+    "topic": "AI",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "Reinforcement Learning to metoda uczenia przy braku danych {0}. Agent uczy się metodą prób i (głównie) {1}. Skutki działań ocenia {2} nagrody. Celem jest strategia (polityka $\\pi(a|s)$), która daje maksymalną {3} nagrodę.",
+    "answers": [
+      "etykietowanych",
+      "błędów",
+      "funkcja",
+      "sumaryczną"
+    ],
+    "distractors": [
+      "testowych",
+      "sukcesów",
+      "heurystyka",
+      "natychmiastową",
+      "minimalną"
+    ],
+    "explanation": "Slajd 14: uczenie przy braku danych etykietowanych, metodą prób i (głównie) błędów; skutki działań ocenia funkcja nagrody; szuka się strategii dającej maksymalną sumaryczną nagrodę (Reward Design).",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-014",
+    "topic": "AI",
+    "type": "self",
+    "points": 2,
+    "prompt": "Narysuj schemat uczenia ze wzmocnieniem (agent i środowisko). Opisz strzałki symbolami $s_t$, $a_t$, $r_{t+1}$, $s_{t+1}$ i zaznacz, gdzie jest polityka.",
+    "modelAnswer": "<p>Pętla dwóch bloków:</p><ul><li><b>Agent</b> (robot) zawiera politykę $\\pi(a|s)$. Na podstawie stanu $s_t$ wybiera akcję $a_t$.</li><li>Strzałka <b>akcja $a_t$</b> biegnie od agenta do <b>środowiska</b>.</li><li>Środowisko zwraca <b>nagrodę $r_{t+1}$</b> i <b>nowy stan $s_{t+1}$</b>.</li><li>Nowy stan wraca do agenta jako $s_t$ w następnym kroku i pętla się powtarza.</li></ul>",
+    "draw": true,
+    "refImages": [
+      "W07/p014"
+    ],
+    "explanation": "Schemat ze slajdu 14: Agent (polityka π(a|s)) → akcja $a_t$ → Środowisko → nagroda $r_{t+1}$ i nowy stan $s_{t+1}$ → Agent.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-015",
+    "topic": "AI",
+    "type": "numeric",
+    "points": 1,
+    "prompt": "Robot uczy się dojazdu do celu. Funkcja nagrody: −0,1 za każdy krok, −2 za każde zderzenie, +10 za dotarcie do celu. W jednym epizodzie robot zrobił 12 kroków, raz się zderzył i dojechał do celu. Ile wynosi sumaryczna nagroda w tym epizodzie (bez dyskontowania)?",
+    "answer": 6.8,
+    "tolerance": 0.01,
+    "unit": "",
+    "explanation": "$12\\cdot(-0{,}1) - 2 + 10 = -1{,}2 - 2 + 10 = 6{,}8$. RL szuka strategii, która maksymalizuje tę sumę. Kara za krok zachęca do szybkiego dojazdu, a kara za zderzenie do omijania przeszkód; dobór takich wartości to Reward Design.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-016",
+    "topic": "AI",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk opisujących algorytm PPO.",
+    "text": "PPO (Proximal Policy Optimization) zbiera {0}: zapisuje stany, akcje i nagrody. Potem oblicza {1}, czyli sprawdza, czy akcja była lepsza czy gorsza od oczekiwanego wyniku w tej sytuacji. Zwiększa prawdopodobieństwo dobrych akcji, ale {2} aktualizację, żeby nowa {3} nie zmieniła się gwałtownie. Całość się powtarza.",
+    "answers": [
+      "doświadczenie",
+      "przewagę",
+      "ogranicza",
+      "polityka"
+    ],
+    "distractors": [
+      "etykiety",
+      "przyspiesza",
+      "heurystyka",
+      "funkcję przynależności",
+      "mapa"
+    ],
+    "explanation": "Slajd 16: zbieranie doświadczenia, obliczanie przewagi (advantage), zwiększanie prawdopodobieństwa dobrych akcji, ograniczanie aktualizacji (limit gwałtownej zmiany polityki), powtarzanie. PPO jest kluczowym algorytmem RL dla robotów; użyto go też przy tricopterze (slajd 18).",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-017",
+    "topic": "AI",
+    "type": "order",
+    "points": 2,
+    "prompt": "Ułóż etapy przygotowania sterownika tricoptera VTOL z siecią trenowaną przez RL.",
+    "items": [
+      "Trening w symulacji: PyFlyt i Gymnasium, Stable Baselines 3 z PPO",
+      "Eksport sieci do ONNX",
+      "Konwersja w STM32Cube.AI",
+      "Zoptymalizowany kod C",
+      "Wdrożenie w zmodyfikowanym INAV: sieć zamienia odczyty sensorów na polecenia silników i serw"
+    ],
+    "orderLabel": "od treningu do wdrożenia",
+    "explanation": "Slajd 18: Training (PyFlyt + StableBaselines 3 with PPO, środowisko Gymnasium) → ONNX export → STM32Cube.AI → Optimised C code → Deployment (Modified INAV, Inferred Network). Trening odbywa się w symulacji, bo RL przechodzi przez liczne katastrofy (slajd 15).",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 18
+      },
+      {
+        "doc": "W07",
+        "page": 15
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-018",
+    "topic": "AI",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Suma błędów bezwzględnych (SAE) tricoptera dla roll, pitch i yaw rate wynosi: PID 34,40; 94,38; 53,54, sieć NN 45,03; 35,93; 26,65. O ile procent sieć zmniejszyła łączną SAE względem PID?",
+    "answer": 41.0,
+    "tolerance": 0.5,
+    "unit": "%",
+    "explanation": "PID: 34,40 + 94,38 + 53,54 = 182,32. NN: 45,03 + 35,93 + 26,65 = 107,61. Spadek: $1 - 107{,}61/182{,}32 \\approx 0{,}410$, czyli ok. 41%. Dla samego roll sieć wypadła gorzej niż PID (45,03 > 34,40).",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-019",
+    "topic": "AI",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "{0} potrafi wytworzyć nowe umiejętności, ale koszt trenowania jest ogromny, a dla złożonego zadania trudno zapisać {1}. {2} odtwarza umiejętności eksperta, ale potrzebuje ogromnych {3} i ma ograniczoną jakość. Przykład takiego zbioru to {4} (ponad milion trajektorii).",
+    "blanks": [
+      {
+        "options": [
+          "RL",
+          "BC",
+          "A*"
+        ],
+        "answer": "RL"
+      },
+      {
+        "options": [
+          "funkcję nagrody",
+          "funkcję przynależności",
+          "heurystykę"
+        ],
+        "answer": "funkcję nagrody"
+      },
+      {
+        "options": [
+          "BC",
+          "RL",
+          "PSO"
+        ],
+        "answer": "BC"
+      },
+      {
+        "options": [
+          "zbiorów danych",
+          "mocy obliczeniowej w robocie",
+          "map"
+        ],
+        "answer": "zbiorów danych"
+      },
+      {
+        "options": [
+          "Open X-Embodiment",
+          "ImageNet",
+          "Gymnasium"
+        ],
+        "answer": "Open X-Embodiment"
+      }
+    ],
+    "explanation": "Slajd 21: RL tworzy nowe umiejętności, ale trenowanie jest drogie, a funkcja nagrody dla złożonego zadania jest problemem. BC odtwarza eksperta, potrzebuje ogromnych zbiorów danych (Open X-Embodiment, 1M+ trajektorii) i ma ograniczoną jakość. Slajd pyta też o połączenie RL+BC.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-020",
+    "topic": "AI",
+    "type": "single",
+    "points": 1,
+    "prompt": "Jaką rolę wykład przypisuje dużym modelom językowym (LLM) w robotyce?",
+    "options": [
+      "Rozumieją cele podane w języku naturalnym, pomagają zidentyfikować elementy i zaplanować zadanie oraz dają komunikat zwrotny; nie sterują robotem",
+      "Sterują silnikami robota w pętli czasu rzeczywistego",
+      "Zastępują filtr Kalmana w lokalizacji",
+      "Wyznaczają legalne prędkości w Velocity Obstacle"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 22: cele w języku naturalnym; zadanie robota to zrozumieć, zidentyfikować elementy, zaplanować i wykonać; do tego komunikat zwrotny od maszyny (HRI). Slajd podkreśla: „LLM nie steruje robotem!”.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-021",
+    "topic": "AI",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Model VLA (Vision-Language-Action) to {0} połączony z {1}. Pierwsza część odpowiada za {2}, a druga {3}. Podejście jest skuteczne, ale wymaga {4}.",
+    "blanks": [
+      {
+        "options": [
+          "VLM",
+          "sterownik rozmyty",
+          "filtr cząstek"
+        ],
+        "answer": "VLM"
+      },
+      {
+        "options": [
+          "Behavior Cloning",
+          "algorytmem A*",
+          "regulatorem PID"
+        ],
+        "answer": "Behavior Cloning"
+      },
+      {
+        "options": [
+          "rozumienie polecenia",
+          "sterowanie silnikami",
+          "lokalizację"
+        ],
+        "answer": "rozumienie polecenia"
+      },
+      {
+        "options": [
+          "wykonuje skopiowane akcje",
+          "planuje trasę algorytmem A*",
+          "liczy nagrodę"
+        ],
+        "answer": "wykonuje skopiowane akcje"
+      },
+      {
+        "options": [
+          "wielkich zbiorów danych",
+          "funkcji nagrody",
+          "mapy zajętości"
+        ],
+        "answer": "wielkich zbiorów danych"
+      }
+    ],
+    "explanation": "Slajd 23: VLM to LLM z rozumieniem obrazu. VLA łączy VLM (rozumienie polecenia) z Behavior Cloning (wykonanie skopiowanych akcji). Skuteczne, ale wymaga wielkich zbiorów danych.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-022",
+    "topic": "AI",
+    "type": "single",
+    "points": 1,
+    "prompt": "Robot Microduck ma 15 DOF, IMU, procesor Cortex-A55 i 1 GB RAM, „czyli nic specjalnego”, a stał się gwiazdą RL. Kto go zbudował?",
+    "options": [
+      "Pollen Robotics (należąca do Hugging Face)",
+      "Boston Dynamics",
+      "Honda",
+      "Unitree"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 20: Microduck to robot dwunożny Pollen Robotics, firmy należącej do Hugging Face. Pokazuje, że RL daje dobre sterowanie nawet na skromnym sprzęcie.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-023",
+    "topic": "AI",
+    "type": "self",
+    "points": 2,
+    "prompt": "Opisz działanie sterownika rozmytego robota śledzącego linię: od obrazu z kamery do skrętu kół. Podaj przykładową regułę i powiedz, co można w nim „uczyć”.",
+    "modelAnswer": "<ol><li><b>Obserwacja</b>: kamera wyznacza położenie toru i kierunek toru (liczby).</li><li><b>Rozmycie (fuzyfikacja)</b>: funkcje przynależności zamieniają liczbę na stopnie przynależności do zbiorów, np. położenieToru = 0,25 to „środek” 0,75 i „prawo” 0,25.</li><li><b>Wnioskowanie</b>: reguły typu „tor po lewej → skręć w lewo”, „tor na środku i prosto → jedź szybko”. Każda reguła jest aktywna w stopniu wynikającym z przynależności.</li><li><b>Wyostrzanie (defuzyfikacja)</b>: z aktywnych reguł powstaje jedna liczba: prędkość i skręt kół.</li><li><b>Uczenie</b>: optymalizacja kształtu funkcji przynależności. Taki sterownik zastępuje regulator PID.</li></ol>",
+    "draw": false,
+    "refImages": [
+      "W07/p006",
+      "W07/p007"
+    ],
+    "explanation": "Slajdy 6–7: zmienne lingwistyczne, reguły rozmyte, rozmycie, wnioskowanie, wyostrzanie, optymalizacja przynależności jako „uczenie”, regulator zamiast PID.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 6
+      },
+      {
+        "doc": "W07",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "gen-ai-024",
+    "topic": "AI",
+    "type": "single",
+    "points": 1,
+    "prompt": "Jaką wizję przedstawia ostatni merytoryczny slajd wykładu o AI?",
+    "options": [
+      "Generyczny model, którego nowy robot użyje bez dodatkowego trenowania",
+      "Osobny model trenowany od zera dla każdego robota",
+      "Zastąpienie wszystkich metod AI sterownikami PID",
+      "Sterowanie robotem bezpośrednio przez LLM"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 24 „Wizja”: generyczny model może wykorzystać nowy robot bez konieczności dodatkowego trenowania. Rysunek pokazuje cztery różne roboty wykonujące różne zadania.",
+    "refs": [
+      {
+        "doc": "W07",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "gen-rob-001",
+    "topic": "Lokomocja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Boston Dynamics zbudowało czworonożne roboty {0}, humanoida {1} i szybkiego robota-kota {2}. Humanoida ASIMO rozwijała firma {3}, a roboty sprzątające produkuje {4}.",
+    "blanks": [
+      {
+        "options": [
+          "BigDog i Spot",
+          "ASIMO i NAO",
+          "Optimus i G1"
+        ],
+        "answer": "BigDog i Spot"
+      },
+      {
+        "options": [
+          "Atlas",
+          "ASIMO",
+          "NAO"
+        ],
+        "answer": "Atlas"
+      },
+      {
+        "options": [
+          "WildCat",
+          "Spot",
+          "Microduck"
+        ],
+        "answer": "WildCat"
+      },
+      {
+        "options": [
+          "Honda",
+          "Toyota",
+          "Tesla"
+        ],
+        "answer": "Honda"
+      },
+      {
+        "options": [
+          "iRobot",
+          "DJI",
+          "Unitree"
+        ],
+        "answer": "iRobot"
+      }
+    ],
+    "explanation": "Slajd 53 wymienia czworonogi BigDog, WildCat i Spot, slajd 64 podaje Atlasa jako robota Boston Dynamics, a slajd 54 pokazuje rozwój Asimo Hondy. Producenta czworonogów i firmę iRobot (roboty sprzątające) potwierdzają pytania z kolokwiów, slajdy ich nie podają.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 53
+      },
+      {
+        "doc": "W03",
+        "page": 54
+      },
+      {
+        "doc": "W03",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "gen-rob-002",
+    "topic": "Lokomocja",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj humanoida do cechy podanej na wykładzie.",
+    "pairs": [
+      [
+        "NAO (2008)",
+        "pierwszy masowo produkowany, tani humanoid edukacyjny; „wielkie stopy to podstawa”"
+      ],
+      [
+        "Robonaut (2011)",
+        "pierwszy humanoid wysłany w kosmos, zręczne dłonie z czujnikami dotyku"
+      ],
+      [
+        "Atlas hydrauliczny (2013)",
+        "napęd hydrauliczny, skoki i salta, świetna równowaga"
+      ],
+      [
+        "Tesla Optimus (2022)",
+        "kamery zamiast drogich LiDAR-ów, „na razie głównie obietnice”"
+      ],
+      [
+        "Unitree G1 (2024)",
+        "przełom cenowy, rekordowe prędkości biegu"
+      ],
+      [
+        "1X NEO (2025)",
+        "do życia z ludźmi w domu, miękka tekstylna powłoka"
+      ]
+    ],
+    "distractors": [
+      "koła mecanum i chwytak"
+    ],
+    "explanation": "Slajdy 56–63 opisują kolejne humanoidy z osi czasu (slajd 55). Koła mecanum ma DJI RoboMaster EP, a nie humanoid.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 56
+      },
+      {
+        "doc": "W03",
+        "page": 59
+      },
+      {
+        "doc": "W03",
+        "page": 61
+      }
+    ]
+  },
+  {
+    "id": "gen-rob-003",
+    "topic": "Lokomocja",
+    "type": "order",
+    "points": 1,
+    "prompt": "Ułóż humanoidy chronologicznie według osi czasu z wykładu.",
+    "items": [
+      "NAO",
+      "Robonaut",
+      "Atlas hydrauliczny",
+      "Tesla Optimus",
+      "Figure 03"
+    ],
+    "orderLabel": "od najstarszego",
+    "explanation": "Slajd 55 i opisy na slajdach 56–62: NAO 2008, Robonaut 2011, Atlas hydrauliczny 2013, Tesla Optimus 2022, Figure 03 2025.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 55
+      }
+    ]
+  },
+  {
+    "id": "gen-rob-004",
+    "topic": "Lokomocja",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Zaznacz wszystkie roboty czworonożne.",
+    "options": [
+      "BigDog",
+      "Spot",
+      "WildCat",
+      "go1",
+      "ASIMO",
+      "Atlas",
+      "NAO",
+      "RHex"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Slajd 53: czworonogi BigDog, WildCat, Spot oraz „sporo kopii”: go1, cyberdog, a1. ASIMO, Atlas i NAO to humanoidy dwunożne, a RHex (slajd 65) ma sześć nóg.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 53
+      },
+      {
+        "doc": "W03",
+        "page": 65
+      }
+    ]
+  },
+  {
+    "id": "gen-rob-005",
+    "topic": "Lokomocja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Na osi czasu humanoidów robot z roku 2011 był pierwszym humanoidem wysłanym w przestrzeń kosmiczną. Jak się nazywa?",
+    "image": "W03/p055",
+    "options": [
+      "Robonaut",
+      "NAO",
+      "Atlas",
+      "ASIMO"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 57: Robonaut (2011) to pierwszy humanoid w kosmosie, z zręcznymi dłońmi z czujnikami dotyku, zdolnymi do obsługi narzędzi.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 55
+      },
+      {
+        "doc": "W03",
+        "page": 57
+      }
+    ]
+  },
+  {
+    "id": "gen-rob-006",
+    "topic": "Lokomocja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Honda rozwijała ASIMO od 1986 do 2000 roku. Jaki cel podaje slajd?",
+    "options": [
+      "Żeby robot mógł działać w środowisku człowieka",
+      "Żeby robot bił rekordy prędkości biegu",
+      "Żeby robot pracował w kosmosie",
+      "Żeby robot był najtańszym humanoidem"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 54: ewolucja robotów Hondy od samych nóg (1986) do ASIMO (2000). Cel: „by robot mógł działać w środowisku człowieka”.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 54
+      }
+    ]
+  },
+  {
+    "id": "gen-rob-007",
+    "topic": "Lokomocja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Który robot ma koła mecanum, dzięki którym jedzie bokiem bez skręcania?",
+    "options": [
+      "DJI RoboMaster EP",
+      "Spot",
+      "NAO",
+      "Roomba"
+    ],
+    "answer": 0,
+    "explanation": "RoboMaster EP z laboratorium 11 to holonomiczny robot z czterema kołami mecanum (szwedzkimi), ramieniem i chwytakiem. Koła mecanum omawia slajd 44 wykładu o lokomocji. Spot i NAO to roboty kroczące.",
+    "refs": [
+      {
+        "doc": "L11",
+        "page": 1
+      },
+      {
+        "doc": "W03",
+        "page": 44
+      }
+    ]
+  },
+  {
+    "id": "gen-rob-008",
+    "topic": "Lokomocja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Na wykresie minimalnego kosztu transportu (COT) BigDog i Honda ASIMO leżą w elipsie „Legged Robots”. Jak wypadają na tle maszyn kołowych (np. Toyota Prius, Segway)?",
+    "options": [
+      "Mają wyższy COT, czyli zużywają więcej energii na przemieszczenie tej samej masy na tę samą drogę",
+      "Mają niższy COT, bo nogi omijają przeszkody",
+      "Mają taki sam COT",
+      "COT nie zależy od sposobu lokomocji"
+    ],
+    "answer": 0,
+    "explanation": "Slajdy 6 i 48: elipsa „Legged Robots” leży wyżej niż „Wheeled Machines”. $\\mathrm{COT}=E/(m\\,g\\,d)$, więc wyższy COT oznacza więcej energii na jednostkę masy i drogi.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 6
+      },
+      {
+        "doc": "W03",
+        "page": 48
+      }
+    ]
+  },
+  {
+    "id": "gen-rob-009",
+    "topic": "Lokomocja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Slajd o czworonogach po BigDogu, WildCacie i Spocie wymienia jeszcze go1, cyberdog i a1. Jak je opisuje?",
+    "options": [
+      "Jako „sporo kopii”, czyli czworonogi wzorowane na tamtych konstrukcjach",
+      "Jako humanoidy produkowane masowo",
+      "Jako roboty sprzątające",
+      "Jako roboty sześcionożne z chodem trójpodporowym"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 53: „Bigdog, WildCat, Spot … i sporo kopii: go1, cyberdog, a1”. Czworonogi mają stabilność dynamiczną i poruszają się kłusem lub galopem (slajd 52).",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 53
+      },
+      {
+        "doc": "W03",
+        "page": 52
+      }
+    ]
+  }
+]

@@ -1,0 +1,2132 @@
+[
+  {
+    "id": "gen-pod-001",
+    "topic": "Podstawy",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Uzupełnij trzy definicje robota z wykładu.",
+    "text": "Pierwsza definicja opisuje robota jako {0} przeznaczone do przemieszczania materiałów, części i narzędzi poprzez zmienne, zaprogramowane ruchy. Druga mówi o automatycznie sterowanym, wielozadaniowym {1}, programowalnym w {2} lub więcej osiach. Trzecia opisuje {3}, która używa czujników, oprogramowania i elementów wykonawczych do interakcji ze środowiskiem fizycznym.",
+    "blanks": [
+      {
+        "options": [
+          "urządzenie",
+          "narzędzie",
+          "oprogramowanie",
+          "zwierzę"
+        ],
+        "answer": "urządzenie"
+      },
+      {
+        "options": [
+          "manipulatorze",
+          "komputerze",
+          "pojeździe",
+          "czujniku"
+        ],
+        "answer": "manipulatorze"
+      },
+      {
+        "options": [
+          "dwóch",
+          "trzech",
+          "sześciu",
+          "siedmiu"
+        ],
+        "answer": "trzech"
+      },
+      {
+        "options": [
+          "maszynę",
+          "aplikację",
+          "sieć neuronową",
+          "konstrukcję"
+        ],
+        "answer": "maszynę"
+      }
+    ],
+    "explanation": "Slajd podaje trzy definicje: urządzenie, manipulator programowalny w trzech lub więcej osiach oraz maszynę z czujnikami, oprogramowaniem i elementami wykonawczymi. Na s. 5 wyróżniono w nich wspólny element: programowalność.",
+    "refs": [
+      {
+        "doc": "W01",
+        "page": 4
+      },
+      {
+        "doc": "W01",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-002",
+    "topic": "Podstawy",
+    "type": "cloze-select",
+    "points": 1,
+    "prompt": "Uzupełnij roboczą definicję robota z wykładu.",
+    "text": "Według roboczej definicji z wykładu robot to urządzenie wykonujące zaprogramowane czynności, czyli: {0} + {1}.",
+    "explanation": "Slajd 6 sprowadza trzy definicje do wzoru: robot = urządzenie mechaniczne + program sterujący. Obok pokazano rysunek robota i schemat blokowy programu.",
+    "refs": [
+      {
+        "doc": "W01",
+        "page": 6
+      }
+    ],
+    "blanks": [
+      {
+        "options": [
+          "urządzenie mechaniczne",
+          "program sterujący",
+          "czujniki",
+          "sztuczna inteligencja"
+        ],
+        "answer": "urządzenie mechaniczne",
+        "accept": [
+          "program sterujący"
+        ]
+      },
+      {
+        "options": [
+          "urządzenie mechaniczne",
+          "program sterujący",
+          "czujniki",
+          "sztuczna inteligencja"
+        ],
+        "answer": "program sterujący",
+        "accept": [
+          "urządzenie mechaniczne"
+        ]
+      }
+    ],
+    "shuffleOptions": true
+  },
+  {
+    "id": "gen-pod-003",
+    "topic": "Sterowanie",
+    "type": "single",
+    "points": 1,
+    "prompt": "Po prawej stronie slajdu jest schemat blokowy programu sterującego robotem śledzącym linię. Któremu regulatorowi z laboratorium L1 odpowiada ten program?",
+    "image": "W01/p006",
+    "options": [
+      "regulatorowi dwupozycyjnemu",
+      "regulatorowi trójpozycyjnemu",
+      "regulatorowi proporcjonalnemu (P)",
+      "regulatorowi PD"
+    ],
+    "answer": 1,
+    "explanation": "Program ma trzy wyjścia: lekki skręt w lewo, lekki skręt w prawo i jazdę prosto. Tak działa regulator trójpozycyjny z L1: dla środkowego zakresu odczytów utrzymuje kierunek (Go Straight). Regulator dwupozycyjny nie ma stanu „jedź prosto”, a P zmienia skręt płynnie.",
+    "refs": [
+      {
+        "doc": "W01",
+        "page": 6
+      },
+      {
+        "doc": "L1",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-004",
+    "topic": "Podstawy",
+    "type": "cloze-select",
+    "points": 1,
+    "prompt": "Uzupełnij zdanie o pochodzeniu słowa „robot”.",
+    "text": "Słowo „robot” pochodzi ze sztuki R.U.R. (Rossumovi Univerzální Roboti), którą napisał Karel {0} w roku {1}.",
+    "explanation": "Slajd 7: źródłem słowa jest sztuka Karla Čapka „Rossumovi Univerzální Roboti” z 1920 roku.",
+    "refs": [
+      {
+        "doc": "W01",
+        "page": 7
+      }
+    ],
+    "blanks": [
+      {
+        "options": [
+          "Čapek",
+          "Asimov",
+          "Lem",
+          "Kafka"
+        ],
+        "answer": "Čapek"
+      },
+      {
+        "options": [
+          "1920",
+          "1942",
+          "1950",
+          "1961"
+        ],
+        "answer": "1920"
+      }
+    ],
+    "shuffleOptions": true
+  },
+  {
+    "id": "gen-pod-005",
+    "topic": "Podstawy",
+    "type": "order",
+    "points": 2,
+    "prompt": "Ułóż wydarzenia z historii automatów i robotów w kolejności chronologicznej.",
+    "items": [
+      "pierwsza maszyna mobilna",
+      "programowalny muzyk",
+      "mechaniczny rycerz",
+      "programowalny warsztat tkacki",
+      "komputer cyfrowy",
+      "pierwszy cyfrowy robot programowalny",
+      "roboty manipulacyjne w fabrykach GM",
+      "pierwsze roboty mobilne",
+      "pierwsze roboty humanoidalne"
+    ],
+    "orderLabel": "od najwcześniejszego",
+    "explanation": "Według slajdów: IV w. p.n.e. pierwsza maszyna mobilna, X w. programowalny muzyk, 1495 mechaniczny rycerz, 1801 warsztat tkacki, 1945 komputer cyfrowy, 1954 pierwszy cyfrowy robot programowalny, lata 60. roboty w fabrykach GM, lata 80. pierwsze roboty mobilne, lata 90. pierwsze humanoidy.",
+    "refs": [
+      {
+        "doc": "W01",
+        "page": 8
+      },
+      {
+        "doc": "W01",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-006",
+    "topic": "Podstawy",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "Klasyfikacja to {0} przydziału bytu do jednej ze {1} liczby kategorii na podstawie {2} tego bytu. Klasyfikacja jest dobra, gdy z posiadania określonej cechy wynika posiadanie {3} cech.",
+    "answers": [
+      "funkcja",
+      "skończonej",
+      "cech",
+      "innych"
+    ],
+    "distractors": [
+      "relacja",
+      "nieskończonej",
+      "nazwy",
+      "wszystkich",
+      "koloru"
+    ],
+    "explanation": "Slajd 13: klasyfikacja to skończona liczba klas i funkcja przydziału bytu do klasy na podstawie jego cech. Dobra klasyfikacja pozwala z jednej cechy wnioskować o innych. Dlatego podział na roboty „zielone” i „czerwone” niewiele daje.",
+    "refs": [
+      {
+        "doc": "W01",
+        "page": 11
+      },
+      {
+        "doc": "W01",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-007",
+    "topic": "Podstawy",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Które aspekty autonomii robota wymieniono na wykładzie? Zaznacz wszystkie poprawne.",
+    "options": [
+      "zasilanie",
+      "wpływanie na stan środowiska",
+      "postrzeganie stanu środowiska",
+      "sterowanie i podejmowanie decyzji",
+      "środowisko działania (lądowe, powietrzne…)",
+      "liczba stopni swobody",
+      "kolor obudowy"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Slajd 16 wymienia cztery aspekty autonomii: zasilanie, wpływanie na stan środowiska, postrzeganie stanu środowiska oraz sterowanie i podejmowanie decyzji. Środowisko działania to osobne kryterium podziału robotów mobilnych.",
+    "refs": [
+      {
+        "doc": "W01",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-008",
+    "topic": "Podstawy",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj robota do środowiska działania według podziału z wykładu.",
+    "pairs": [
+      [
+        "łazik planetarny",
+        "kosmiczne"
+      ],
+      [
+        "kwadrokopter",
+        "powietrzne"
+      ],
+      [
+        "bezzałogowa łódź",
+        "nawodne"
+      ],
+      [
+        "pojazd w kształcie torpedy",
+        "podwodne"
+      ],
+      [
+        "pojazd w wyrobisku kopalni",
+        "podziemne"
+      ],
+      [
+        "robot gąsienicowy na chodniku",
+        "lądowe"
+      ]
+    ],
+    "distractors": [
+      "hybrydowe",
+      "stacjonarne"
+    ],
+    "explanation": "Slajd 20 dzieli roboty mobilne na: kosmiczne, powietrzne, lądowe, nawodne, podwodne, podziemne, hybrydowe i inne. Przedmiot zajmuje się głównie robotami lądowymi (s. 21). „Stacjonarne” to podział według zdolności przemieszczania się, nie według środowiska.",
+    "refs": [
+      {
+        "doc": "W01",
+        "page": 17
+      },
+      {
+        "doc": "W01",
+        "page": 20
+      },
+      {
+        "doc": "W01",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-009",
+    "topic": "Podstawy",
+    "type": "cloze-select",
+    "points": 1,
+    "prompt": "Uzupełnij definicje.",
+    "text": "Matematycznym modelem przestrzeni fizycznej jest przestrzeń {0}: zbiór punktów opisanych 2 lub 3 liczbami rzeczywistymi, ze zdefiniowaną odległością. Przestrzeń fizyczną, w której operuje robot, nazywamy jego przestrzenią {1} (ang. {2}).",
+    "explanation": "Slajd 4: przestrzeń euklidesowa (2D lub 3D) modeluje przestrzeń fizyczną. Przestrzeń fizyczna, w której działa robot, to jego przestrzeń robocza (workspace, W).",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 4
+      }
+    ],
+    "blanks": [
+      {
+        "options": [
+          "euklidesowa",
+          "konfiguracji",
+          "stanów",
+          "topologiczna"
+        ],
+        "answer": "euklidesowa"
+      },
+      {
+        "options": [
+          "roboczą",
+          "konfiguracji",
+          "stanów",
+          "euklidesową"
+        ],
+        "answer": "roboczą"
+      },
+      {
+        "options": [
+          "workspace",
+          "configuration space",
+          "state space",
+          "joint space"
+        ],
+        "answer": "workspace"
+      }
+    ],
+    "shuffleOptions": true
+  },
+  {
+    "id": "gen-pod-010",
+    "topic": "Podstawy",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Iloma wartościami można jednoznacznie opisać lokalizację (położenie i orientację) obiektu? Wybierz liczby.",
+    "text": "Punkt na płaszczyźnie: {0}. Okrąg na płaszczyźnie: {1}. Kwadrat na płaszczyźnie: {2}. Kula w 3D: {3}. Sześcian w 3D: {4}.",
+    "blanks": [
+      {
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "2"
+      },
+      {
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "2"
+      },
+      {
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "3"
+      },
+      {
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "3"
+      },
+      {
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": "6"
+      }
+    ],
+    "explanation": "Slajd 5 stawia to pytanie bez podanej odpowiedzi; rysunek pokazuje kwadrat i sześcian także w wersji obróconej, więc liczy się orientacja. Okrąg i kula wyglądają tak samo po obrocie, więc wystarczy położenie środka (2 i 3 wartości). Kwadrat: x, y i kąt obrotu (3). Sześcian: x, y, z i trzy kąty, np. yaw, pitch, roll (6).",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 5
+      },
+      {
+        "doc": "W02",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-011",
+    "topic": "Podstawy",
+    "type": "match",
+    "points": 1,
+    "prompt": "Dopasuj kąt do osi, wokół której opisuje obrót pojazdu (oś x skierowana do przodu, z do góry).",
+    "pairs": [
+      [
+        "Roll (φ)",
+        "obrót wokół osi podłużnej x"
+      ],
+      [
+        "Pitch (θ)",
+        "obrót wokół osi poprzecznej y"
+      ],
+      [
+        "Yaw (ψ)",
+        "obrót wokół osi pionowej z"
+      ]
+    ],
+    "distractors": [
+      "przesunięcie wzdłuż osi z",
+      "obrót kół względem osi pojazdu"
+    ],
+    "explanation": "Slajdy 6–7: roll to przechylenie wokół osi podłużnej, pitch to pochylenie wokół osi poprzecznej, yaw to odchylenie (kurs) wokół osi pionowej. Samochód skręcający na płaskim parkingu zmienia tylko yaw.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 6
+      },
+      {
+        "doc": "W02",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-012",
+    "topic": "Podstawy",
+    "type": "multi",
+    "points": 2,
+    "prompt": "Wykład pokazuje motocykl opisany 11 parametrami. Które z wymienionych wielkości należą do tych parametrów? Zaznacz wszystkie poprawne.",
+    "options": [
+      "współrzędne środka masy",
+      "kąty roll, pitch i yaw",
+      "kąt skrętu kierownicy",
+      "ugięcie przedniego zawieszenia",
+      "kąt wahacza",
+      "kąty obrotu przedniego i tylnego koła",
+      "prędkość obrotowa silnika",
+      "numer biegu",
+      "ciśnienie w oponach"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "explanation": "Slajd 9: 3 współrzędne środka masy, roll, yaw, pitch, kąt skrętu, ugięcie przedniego zawieszenia, kąt wahacza i kąty obrotu obu kół, razem 11. Obroty silnika, bieg i ciśnienie nie opisują położenia brył sztywnych układu.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-013",
+    "topic": "Podstawy",
+    "type": "cloze-drag",
+    "points": 1,
+    "prompt": "Przeciągnij słowa do luk, aby otrzymać definicję stopni swobody.",
+    "text": "Liczba stopni swobody to liczba {0} parametrów opisujących stan {1} układu brył {2}.",
+    "answers": [
+      "niezależnych",
+      "statycznego",
+      "sztywnych"
+    ],
+    "distractors": [
+      "zależnych",
+      "dynamicznego",
+      "sprężystych",
+      "wszystkich",
+      "ruchomych"
+    ],
+    "explanation": "Slajd 10: „Liczba stopni swobody to liczba niezależnych parametrów opisujących stan statycznego układu brył sztywnych” (ang. degrees of freedom, DOF). Słowo „niezależnych” jest na slajdzie podkreślone.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-014",
+    "topic": "Podstawy",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj opis sytuacji pociągu do jego przestrzeni stanów.",
+    "pairs": [
+      [
+        "interesuje nas tylko miejsce pociągu na jednym torze",
+        "ℝ"
+      ],
+      [
+        "pociąg jedzie po jednym torze: miejsce i prędkość",
+        "ℝ²"
+      ],
+      [
+        "miejsce, prędkość i numer toru w sieci o dowolnej liczbie torów",
+        "ℝ² × ℕ"
+      ],
+      [
+        "miejsce, prędkość i jedna z dwóch gałęzi toru",
+        "ℝ² × {1, 2}"
+      ]
+    ],
+    "distractors": [
+      "ℝ³",
+      "ℕ²"
+    ],
+    "explanation": "Slajdy 13–16: samo położenie to ℝ (przestrzeń jednowymiarowa, ciągła). Położenie i prędkość to ℝ × ℝ = ℝ². Dodanie numeru toru daje ℝ² × ℕ (trzy wymiary), a gdy są tylko dwie gałęzie, ℝ² × {1, 2}.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 13
+      },
+      {
+        "doc": "W02",
+        "page": 14
+      },
+      {
+        "doc": "W02",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-015",
+    "topic": "Podstawy",
+    "type": "single",
+    "points": 1,
+    "prompt": "Na slajdzie pociąg jedzie po torach z odgałęzieniem, a jego stan opisują: miejsce, prędkość i numer toru. Przestrzeń stanów to ℝ² × ℕ. Ile wymiarów ma ta przestrzeń i jak opisano ją na slajdzie?",
+    "options": [
+      "trzy wymiary; „ciągła (?)”, bo numer toru jest liczbą naturalną",
+      "dwa wymiary; ciągła",
+      "trzy wymiary; w pełni ciągła",
+      "jeden wymiar; dyskretna"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 15: stan to dwie liczby rzeczywiste (w którym miejscu, jak szybko) i jedna naturalna (na którym torze), więc przestrzeń ℝ² × ℕ jest trójwymiarowa. Slajd pisze „Ciągła (?)”, bo trzeci wymiar jest dyskretny. Slajd 16 upraszcza ją do ℝ² × {1, 2}.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 15
+      },
+      {
+        "doc": "W02",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-016",
+    "topic": "Podstawy",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Przestrzeń stanów systemu, którym jest robot, nazywamy przestrzenią {0} i oznaczamy literą {1}. Robotem sterujemy, zmieniając niektóre wartości w tej przestrzeni, np. położenia serwomechanizmów albo obroty kół. Celem jest uzyskanie pożądanego stanu w przestrzeni {2}.",
+    "blanks": [
+      {
+        "options": [
+          "konfiguracji",
+          "roboczej",
+          "euklidesowej",
+          "sterowania"
+        ],
+        "answer": "konfiguracji"
+      },
+      {
+        "options": [
+          "C",
+          "W",
+          "S",
+          "U"
+        ],
+        "answer": "C"
+      },
+      {
+        "options": [
+          "roboczej (W)",
+          "konfiguracji (C)",
+          "sterowań (u)",
+          "pomiarów"
+        ],
+        "answer": "roboczej (W)"
+      }
+    ],
+    "explanation": "Slajd 18: przestrzeń stanów robota to przestrzeń konfiguracji C, czyli coś innego niż workspace W. Slajd 19: sterujemy, zmieniając wartości w C (serwa, obroty kół), a cel leży w W.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 18
+      },
+      {
+        "doc": "W02",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-017",
+    "topic": "Podstawy",
+    "type": "multi",
+    "points": 2,
+    "prompt": "Manipulator ma n stopni swobody. Które zdania są zgodne z wykładem? Zaznacz wszystkie poprawne.",
+    "options": [
+      "Przestrzeń konfiguracji manipulatora to C ⊂ ℝⁿ.",
+      "Stan efektora w przestrzeni roboczej opisuje 6 wartości: x, y, z, yaw, pitch, roll.",
+      "Istnieje funkcja f: C → W, która przekształca konfigurację w położenie efektora.",
+      "Odwzorowanie odwrotne g: W → C często nie jest funkcją, bo ten sam stan w W można osiągnąć różnymi konfiguracjami.",
+      "Dla każdego stanu w W istnieje dokładnie jedna konfiguracja w C.",
+      "Wymiar C manipulatora jest zawsze równy 6."
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Slajd 23: C ⊂ ℝⁿ, W ⊂ ℝ⁶ (x, y, z, y, p, r), istnieje f: C → W (kinematyka prosta). Odwrotne g: W → C często nie jest funkcją, bo jeden stan efektora osiąga się wieloma konfiguracjami. Wymiar C zależy od liczby przegubów, a nie zawsze wynosi 6.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-018",
+    "topic": "Podstawy",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "Problem kinematyki odwrotnej (IK) polega na wyznaczeniu funkcji {0}. Metody {1} dają wiele rozwiązań, ale nie zawsze zadziałają. Optymalizacja {2} daje jedno rozwiązanie i najczęściej korzysta z {3} funkcji f: C → W, czyli z pochodnych cząstkowych po każdym wymiarze C.",
+    "answers": [
+      "g: W → C",
+      "analityczne",
+      "iteracyjna",
+      "Jacobianu"
+    ],
+    "distractors": [
+      "f: C → W",
+      "losowa",
+      "statystyczne",
+      "transformaty Hougha",
+      "macierzy obrotu"
+    ],
+    "explanation": "Slajd 24: IK to wyznaczenie g: W → C; są metody analityczne (wiele rozwiązań, nie zawsze działają) i numeryczne (optymalizacja iteracyjna, jedno rozwiązanie). Slajd 25: optymalizacja opiera się zwykle na Jacobianie f i iteracyjnie zmniejsza błąd pozycji. IK stosuje się też w animacji komputerowej.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 24
+      },
+      {
+        "doc": "W02",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-019",
+    "topic": "Podstawy",
+    "type": "single",
+    "points": 1,
+    "prompt": "Dlaczego dla robota mobilnego zmiana stanu w₁ → w₂ w przestrzeni roboczej jest problemem sterowania, a nie samym liczeniem kinematyki?",
+    "options": [
+      "Nie istnieje funkcja f: C → W, więc trzeba wyznaczyć ciąg wektorów sterowania u ∈ ℝᵏ wykonywanych przez określony czas.",
+      "Robot mobilny ma zawsze dokładnie 6 efektorów, więc C = W.",
+      "Przestrzeń W robota mobilnego jest dyskretna.",
+      "Dla robota mobilnego istnieje jednoznaczna funkcja g: W → C."
+    ],
+    "answer": 0,
+    "explanation": "Slajd 28: dla robota mobilnego (C ⊂ ℝᵐ, W ⊂ ℝ⁶, k ≤ m efektorów) nie istnieje funkcja f: C → W. Obrót kół nie wyznacza położenia, bo zależy ono od historii ruchu. Trzeba wyznaczyć ciąg sterowań u ∈ ℝᵏ, który doprowadzi robota do celu.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-020",
+    "topic": "Podstawy",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Uzupełnij dane z przykładów robotów mobilnych na wykładzie.",
+    "text": "Dwukołowy robot w kształcie sześcianu: W ⊂ {0}. Robot sześcionożny (hexapod): W ⊂ {1}. Dron czterowirnikowy ma k = {2} efektory, a jego W ⊂ {3}.",
+    "blanks": [
+      {
+        "options": [
+          "ℝ²",
+          "ℝ³",
+          "ℝ⁶"
+        ],
+        "answer": "ℝ³"
+      },
+      {
+        "options": [
+          "ℝ²",
+          "ℝ³",
+          "ℝ⁶",
+          "ℝ¹⁸"
+        ],
+        "answer": "ℝ³"
+      },
+      {
+        "options": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "answer": "4"
+      },
+      {
+        "options": [
+          "ℝ²",
+          "ℝ³",
+          "ℝ⁴",
+          "ℝ⁶"
+        ],
+        "answer": "ℝ⁶"
+      }
+    ],
+    "explanation": "Slajd 29: sześcian k = 2, W ⊂ ℝ³ (x, y i orientacja na płaszczyźnie); hexapod k = 18, W ⊂ ℝ³; quadrocopter k = 4, W ⊂ ℝ⁶, bo porusza się w 3D i może się dowolnie obracać.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-021",
+    "topic": "Podstawy",
+    "type": "single",
+    "points": 1,
+    "prompt": "Robot mobilny ma m stopni swobody (C ⊂ ℝᵐ) i k efektorów, np. silników. Jaka zależność między k i m jest podana na wykładzie i w jakiej przestrzeni leży wektor sterowania u?",
+    "options": [
+      "k ≤ m, u ∈ ℝᵏ",
+      "k ≥ m, u ∈ ℝᵐ",
+      "k = m, u ∈ ℝ⁶",
+      "k ≤ m, u ∈ ℝ⁶"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 28: robot ma m stopni swobody, w tym k ≤ m to efektory. Sterowanie to ciąg wektorów u ∈ ℝᵏ, czyli po jednej wartości na efektor. Przykład ze slajdu 29: dron ma k = 4, a W ⊂ ℝ⁶.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 28
+      },
+      {
+        "doc": "W02",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-022",
+    "topic": "Podstawy",
+    "type": "single",
+    "points": 1,
+    "prompt": "W przestrzeni C manipulatora o dwóch przegubach obrotowych ścieżka wychodzi górną krawędzią wykresu (360°) i wraca dolną (0°). Dlaczego jest to poprawna ścieżka?",
+    "options": [
+      "Przestrzeń C jest cykliczna: kąt 360° to ten sam stan co 0°.",
+      "Przeszkody w C znikają na krawędziach wykresu.",
+      "Wykres C jest tylko przybliżeniem, więc krawędzie nie mają znaczenia.",
+      "Manipulator na chwilę opuszcza przestrzeń roboczą."
+    ],
+    "answer": 0,
+    "explanation": "Slajd 22: „Przestrzeń C jest cykliczna”. Kąt przegubu 360° to ta sama konfiguracja co 0°, więc ścieżka może przejść przez krawędź. Ten sam ruch w W to obrót ramienia przez przeciwną stronę.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 21
+      },
+      {
+        "doc": "W02",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-023",
+    "topic": "Podstawy",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk. Dotyczy równania c(t) = A·c(t−1) + B·u(t−1) dla systemu liniowego.",
+    "text": "Nowy wektor stanu c(t) zależy od poprzedniego stanu c(t−1), macierzy przejścia {0} A, sterowania u(t−1) i macierzy przejścia {1} B. Funkcję opisującą zmianę stanu robota w czasie nazywamy {2} robota.",
+    "answers": [
+      "stanu",
+      "sterowania",
+      "równaniem ruchu"
+    ],
+    "distractors": [
+      "pomiaru",
+      "błędu",
+      "kinematyką odwrotną",
+      "jakobianem",
+      "regulatorem"
+    ],
+    "explanation": "Slajd 33: A to macierz przejścia stanu, B to macierz przejścia sterowania (na slajdzie obie n × n). Slajd 38: funkcja opisująca zmianę stanu robota w czasie to równanie ruchu.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 32
+      },
+      {
+        "doc": "W02",
+        "page": 33
+      },
+      {
+        "doc": "W02",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-024",
+    "topic": "Podstawy",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Kulka w stanie nieważkości ma stan c = [p, v] i jest sterowana siłą f (masa m). Uzupełnij macierze.",
+    "text": "A = [[1, {0}], [{1}, 1]], B = [[0, 0], [0, {2}]], u = [0, f].",
+    "blanks": [
+      {
+        "options": [
+          "Δt",
+          "0",
+          "1",
+          "Δt/m"
+        ],
+        "answer": "Δt"
+      },
+      {
+        "options": [
+          "0",
+          "1",
+          "Δt",
+          "m"
+        ],
+        "answer": "0"
+      },
+      {
+        "options": [
+          "Δt/m",
+          "m/Δt",
+          "Δt",
+          "f"
+        ],
+        "answer": "Δt/m"
+      }
+    ],
+    "explanation": "Slajd 37: c(t) = [p + vΔt, v + (f/m)Δt]. Położenie rośnie o vΔt (element A₁₂ = Δt), prędkość nie zależy od położenia (A₂₁ = 0), a siła zmienia prędkość o (f/m)Δt (B₂₂ = Δt/m).",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 36
+      },
+      {
+        "doc": "W02",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-025",
+    "topic": "Podstawy",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Kulka w stanie nieważkości ma masę $m = 0{,}2$ kg, położenie $p = 1{,}0$ m i prędkość $v = 0{,}4$ m/s. Przez krok $\\Delta t = 0{,}5$ s działa na nią siła $f = -0{,}6$ N. Oblicz prędkość kulki po tym kroku według modelu z wykładu.",
+    "answer": -1.1,
+    "tolerance": 0.01,
+    "unit": "m/s",
+    "explanation": "Z równania ze slajdu 37: $v(t) = v + \\frac{f}{m}\\Delta t = 0{,}4 + \\frac{-0{,}6}{0{,}2}\\cdot 0{,}5 = 0{,}4 - 1{,}5 = -1{,}1$ m/s. Kulka zmieniła kierunek ruchu. Położenie w tym kroku: $p + v\\Delta t = 1{,}2$ m.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-026",
+    "topic": "Podstawy",
+    "type": "numeric",
+    "points": 1,
+    "prompt": "Robot z napędem różnicowym ma rozstaw kół $l = 0{,}2$ m. Lewe koło jedzie z prędkością $V_l = 0{,}3$ m/s, prawe z $V_r = 0{,}5$ m/s. Oblicz prędkość kątową robota $\\omega$.",
+    "answer": 1.0,
+    "tolerance": 0.01,
+    "unit": "rad/s",
+    "explanation": "Slajd 42: $\\omega = \\frac{V_r - V_l}{l} = \\frac{0{,}5 - 0{,}3}{0{,}2} = 1$ rad/s.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-027",
+    "topic": "Podstawy",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Robot z napędem różnicowym ma rozstaw kół $l = 0{,}4$ m. Prędkości kół: $V_l = 0{,}2$ m/s, $V_r = 0{,}6$ m/s. Oblicz promień skrętu $R$ (odległość środka robota od ICC).",
+    "answer": 0.4,
+    "tolerance": 0.005,
+    "unit": "m",
+    "explanation": "Slajd 42: $R = \\frac{l}{2}\\cdot\\frac{V_l + V_r}{V_r - V_l} = 0{,}2 \\cdot \\frac{0{,}8}{0{,}4} = 0{,}4$ m. Sprawdzenie: $\\omega = 0{,}4/0{,}4 = 1$ rad/s, a $\\omega(R + l/2) = 0{,}6 = V_r$.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 41
+      },
+      {
+        "doc": "W02",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-028",
+    "topic": "Sterowanie",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Robot z napędem różnicowym (rozstaw kół $l = 0{,}3$ m) ma jechać po okręgu o promieniu $R = 1$ m z prędkością $V = 0{,}5$ m/s (prędkość środka robota). Oblicz prędkość koła <b>zewnętrznego</b>, czyli dalszego od ICC.",
+    "answer": 0.575,
+    "tolerance": 0.005,
+    "unit": "m/s",
+    "explanation": "$\\omega = V/R = 0{,}5$ rad/s. Koło zewnętrzne jest w odległości $R + l/2$ od ICC: $\\omega(R + l/2) = 0{,}5 \\cdot 1{,}15 = 0{,}575$ m/s (wewnętrzne: $0{,}5 \\cdot 0{,}85 = 0{,}425$ m/s). Uwaga: na s. 47 wzory $V_r = V(1 - \\frac{l}{2R})$ i $V_l = V(1 + \\frac{l}{2R})$ mają znaki odwrotne niż wynika z s. 41–42 ($\\omega(R + l/2) = V_r$). Dlatego zadanie pyta o koło zewnętrzne: wynik nie zależy od tej niejednoznaczności.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 41
+      },
+      {
+        "doc": "W02",
+        "page": 42
+      },
+      {
+        "doc": "W02",
+        "page": 47
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-029",
+    "topic": "Podstawy",
+    "type": "multi",
+    "points": 2,
+    "prompt": "Które zdania o robocie z napędem różnicowym (rozstaw kół l) są prawdziwe? Zaznacz wszystkie poprawne.",
+    "options": [
+      "Gdy V_l = V_r, prędkość kątowa ω = 0 i robot jedzie prosto (R dąży do nieskończoności).",
+      "Gdy V_l = −V_r, promień R = 0 i robot obraca się w miejscu.",
+      "Gdy V_l = 0, a V_r > 0, promień R = l/2, czyli robot obraca się wokół lewego koła.",
+      "Gdy V_l = V_r, robot obraca się w miejscu.",
+      "Prędkość kątowa nie zależy od rozstawu kół."
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Ze wzorów ze slajdu 42: $\\omega = (V_r - V_l)/l$ i $R = \\frac{l}{2}\\frac{V_l + V_r}{V_r - V_l}$. Równe prędkości dają $\\omega = 0$; przeciwne dają licznik 0, więc $R = 0$; dla $V_l = 0$ mamy $R = \\frac{l}{2}\\cdot\\frac{V_r}{V_r} = l/2$. Rozstaw $l$ jest w mianowniku wzoru na $\\omega$.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-030",
+    "topic": "Podstawy",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Robot z napędem różnicowym jedzie po łuku o promieniu $R = 2$ m z prędkością kątową $\\omega = 0{,}5$ rad/s. Oblicz przesunięcie $dx$ w lokalnym układzie odniesienia po czasie $dt = 1$ s (oznaczenia jak na wykładzie: $dx = R - R\\cos(d\\Theta)$).",
+    "answer": 0.245,
+    "tolerance": 0.005,
+    "unit": "m",
+    "explanation": "Slajd 43: $d\\Theta = \\omega\\,dt = 0{,}5$ rad. $dx = R - R\\cos(d\\Theta) = 2(1 - \\cos 0{,}5) = 2(1 - 0{,}8776) \\approx 0{,}245$ m. Dla porównania $dy = R\\sin(d\\Theta) = 2\\sin 0{,}5 \\approx 0{,}959$ m.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 43
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-031",
+    "topic": "Podstawy",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Robot z napędem różnicowym stoi w punkcie $(x, y) = (1, 2)$ m z orientacją $\\theta = 30^\\circ$. Jedzie po łuku o promieniu $R = 0{,}8$ m. Oblicz współrzędną $ICC_y$ chwilowego środka obrotu w globalnym układzie odniesienia.",
+    "answer": 2.693,
+    "tolerance": 0.01,
+    "unit": "m",
+    "explanation": "Slajd 44: $ICC = [x - R\\sin\\theta,\\ y + R\\cos\\theta]$. $ICC_y = 2 + 0{,}8\\cos 30^\\circ = 2 + 0{,}8\\cdot 0{,}866 \\approx 2{,}693$ m. Dla kompletu: $ICC_x = 1 - 0{,}8\\cdot 0{,}5 = 0{,}6$ m.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 44
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-032",
+    "topic": "Podstawy",
+    "type": "numeric",
+    "points": 3,
+    "prompt": "Robot z napędem różnicowym startuje z pozy $x = 0$, $y = 0$, $\\theta = 0$. Rozstaw kół $l = 0{,}2$ m, prędkości $V_l = 0{,}1$ m/s, $V_r = 0{,}3$ m/s. Korzystając z równania obrotu wokół ICC, oblicz współrzędną $x'$ robota po czasie $\\delta t = \\pi/2$ s $\\approx 1{,}571$ s.",
+    "answer": 0.2,
+    "tolerance": 0.005,
+    "unit": "m",
+    "explanation": "$\\omega = (0{,}3 - 0{,}1)/0{,}2 = 1$ rad/s, $R = 0{,}1\\cdot\\frac{0{,}4}{0{,}2} = 0{,}2$ m, $ICC = [0 - 0{,}2\\sin 0,\\ 0 + 0{,}2\\cos 0] = [0;\\ 0{,}2]$. Kąt obrotu $\\omega\\delta t = \\pi/2$. Ze slajdu 45: $x' = \\cos(\\pi/2)\\cdot(0 - 0) - \\sin(\\pi/2)\\cdot(0 - 0{,}2) + 0 = 0{,}2$ m, $y' = 0{,}2$ m, $\\theta' = \\pi/2$. Robot przejechał ćwierć okręgu w lewo.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 42
+      },
+      {
+        "doc": "W02",
+        "page": 44
+      },
+      {
+        "doc": "W02",
+        "page": 45
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-033",
+    "topic": "Sterowanie",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Na slajdach „Teoria” robot w chwili $t = 3$ ma stan $c = [3, 0, 0]$ i sterowanie $u = [V_l, V_r] = [-1, 1]$, a w chwili $t = 4$ ma stan $[3, 0, \\pi/2]$. Przyjmij, że $u$ to prędkości kół w m/s, a $t$ w sekundach. Jaki rozstaw kół $l$ ma ten robot?",
+    "answer": 1.273,
+    "tolerance": 0.01,
+    "unit": "m",
+    "explanation": "Obrót w miejscu o $\\pi/2$ trwa 1 s, więc $\\omega = \\pi/2$ rad/s. Ze slajdu 42: $l = \\frac{V_r - V_l}{\\omega} = \\frac{2}{\\pi/2} = \\frac{4}{\\pi} \\approx 1{,}27$ m.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 42
+      },
+      {
+        "doc": "W02",
+        "page": 51
+      },
+      {
+        "doc": "W02",
+        "page": 52
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-034",
+    "topic": "Sterowanie",
+    "type": "cloze-text",
+    "points": 2,
+    "prompt": "Robot teoretyczny z wykładu ma stan $c = [x, y, a]$ i sterowanie $u = [v_l, v_r]$. Startuje z $c = [0, 0, 0]$. Sterowanie $u = [-1, 1]$ przez 1 s obraca go w miejscu o $+\\pi/2$ (jak na slajdach), a $u = [1, 1]$ to jazda prosto 1 m/s. Wykonuje kolejno: $[1, 1]$ przez 2 s, $[-1, 1]$ przez 1 s, $[1, 1]$ przez 3 s, $[-1, 1]$ przez 1 s, $[1, 1]$ przez 1,5 s. Podaj stan końcowy według dead reckoningu.",
+    "text": "x = {0} m, y = {1} m, a = {2} rad (podaj jako π lub liczbę).",
+    "answers": [
+      [
+        "0.5",
+        "0,5",
+        ".5"
+      ],
+      [
+        "3",
+        "3.0",
+        "3,0"
+      ],
+      [
+        "π",
+        "pi",
+        "3.14",
+        "3,14",
+        "3.1416",
+        "3,1416"
+      ]
+    ],
+    "explanation": "Jazda 2 m w prawo daje [2, 0, 0]. Obrót daje a = π/2. Jazda 3 m w górę daje [2, 3, π/2]. Drugi obrót daje a = π. Jazda 1,5 m w lewo daje [0,5; 3; π]. Ten sam schemat jest na slajdach 48–55. W praktyce (s. 57) robot nie trafi dokładnie w ten punkt.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 48
+      },
+      {
+        "doc": "W02",
+        "page": 53
+      },
+      {
+        "doc": "W02",
+        "page": 55
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-035",
+    "topic": "Sterowanie",
+    "type": "single",
+    "points": 1,
+    "prompt": "Rysunek pokazuje wynik wielokrotnego wykonania tego samego planu ruchu (czarna linia). Co przedstawiają czerwone chmury punktów i dlaczego rosną?",
+    "image": "W02/p057",
+    "options": [
+      "Możliwe rzeczywiste położenia robota; błędy wykonania sterowania kumulują się z przebytą drogą.",
+      "Odczyty lidara; im dalej od startu, tym więcej przeszkód.",
+      "Przeszkody wykryte przez robota; rosną, bo robot zbliża się do ścian.",
+      "Szum pomiaru GPS, który maleje z czasem."
+    ],
+    "answer": 0,
+    "explanation": "Slajd 57 („Praktyka”) pokazuje, gdzie naprawdę kończy się robot sterowany samym dead reckoningiem. Rozrzut rośnie, bo każdy krok dodaje błąd. Slajd 58 nazywa to głównym problemem robotyki mobilnej: niedokładnością.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 56
+      },
+      {
+        "doc": "W02",
+        "page": 57
+      },
+      {
+        "doc": "W02",
+        "page": 58
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-036",
+    "topic": "Sterowanie",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Co wykład mówi o „głównym problemie robotyki mobilnej”? Zaznacz wszystkie poprawne.",
+    "options": [
+      "Problemem jest niedokładność.",
+      "Nie da się dokładnie wykonać sterowania.",
+      "Planowanie sterowania w długim horyzoncie czasowym nie ma sensu.",
+      "Dead reckoning daje dokładną pozycję, jeśli plan jest wystarczająco długi.",
+      "Wystarczy dokładnie zmierzyć rozstaw kół, a błąd położenia zniknie."
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Slajd 58: „Niedokładność. Nie jest możliwe dokładne wykonanie sterowania. Planowanie sterowania w długim horyzoncie czasowym nie ma sensu.” Dlatego robot mobilny potrzebuje sterowania w układzie zamkniętym.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 58
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-037",
+    "topic": "Sterowanie",
+    "type": "cloze-select",
+    "points": 1,
+    "prompt": "Uzupełnij definicję z wykładu.",
+    "text": "Celem sterowania jest {0} systemu do pożądanego stanu i {1} go w tym stanie.",
+    "explanation": "Slajd 59: sterowanie (regulacja) to proces, który wymaga regulatora (algorytmu) i systemu (robota z otoczeniem). Jego celem jest doprowadzenie systemu do pożądanego stanu i utrzymanie go w tym stanie.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 59
+      }
+    ],
+    "blanks": [
+      {
+        "options": [
+          "doprowadzenie",
+          "obserwacja",
+          "modelowanie",
+          "wyłączenie"
+        ],
+        "answer": "doprowadzenie"
+      },
+      {
+        "options": [
+          "utrzymanie",
+          "opuszczenie",
+          "zmierzenie",
+          "zapamiętanie"
+        ],
+        "answer": "utrzymanie"
+      }
+    ],
+    "shuffleOptions": true
+  },
+  {
+    "id": "gen-pod-038",
+    "topic": "Sterowanie",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Które przykłady wykład podaje dla sterowania w układzie otwartym? Zaznacz wszystkie poprawne.",
+    "options": [
+      "pralka",
+      "zmywarka",
+      "winda",
+      "manipulator przemysłowy",
+      "robot EV3 śledzący linię czujnikiem światła",
+      "robot zatrzymujący się przed ścianą na podstawie pomiaru odległości"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Slajd 60: pralka, zmywarka, winda („choć nie zawsze”), a w robotyce manipulatory przemysłowe. Robot mobilny w układzie otwartym kumuluje błędy. Line follower i robot przed ścianą mierzą stan, więc działają w układzie zamkniętym.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 60
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-039",
+    "topic": "Sterowanie",
+    "type": "self",
+    "points": 3,
+    "prompt": "Narysuj schemat sterowania w układzie zamkniętym. Podpisz bloki i sygnały na strzałkach.",
+    "draw": true,
+    "modelAnswer": "<b>Bloki:</b> regulator, system, sensor.<br><b>Sygnały:</b> wejście <i>pożądany stan</i> → regulator → <i>sterowanie</i> → system → wyjście <i>stan</i>. Wyjście trafia do sensora, który przekazuje <i>pomiar stanu</i> z powrotem do regulatora (sprzężenie zwrotne).<br>Bez gałęzi sensor → regulator otrzymasz układ otwarty (s. 60).",
+    "refImages": [
+      "W02/p061"
+    ],
+    "explanation": "Slajd 61: w układzie zamkniętym (closed loop control, regulacja) sterowanie zależy od stanu pożądanego, stanu regulatora (opcjonalnie) i zmierzonego stanu systemu.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 60
+      },
+      {
+        "doc": "W02",
+        "page": 61
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-040",
+    "topic": "Sterowanie",
+    "type": "cloze-select",
+    "points": 1,
+    "prompt": "Wybierz brakujące słowa, aby otrzymać kluczową zasadę sterowania w układzie zamkniętym.",
+    "text": "Sterowanie ma {0} do stanu pożądanego, a nie starać się ten stan {1} osiągnąć.",
+    "blanks": [
+      {
+        "options": [
+          "zmierzać",
+          "przeskakiwać",
+          "nie dopuszczać"
+        ],
+        "answer": "zmierzać"
+      },
+      {
+        "options": [
+          "od razu",
+          "stopniowo",
+          "kiedyś"
+        ],
+        "answer": "od razu"
+      }
+    ],
+    "explanation": "Slajd 62: „Sterowanie ma zmierzać do stanu pożądanego, a nie starać się ten stan od razu osiągnąć”. Pomiar w każdej iteracji koryguje sterowanie.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 62
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-041",
+    "topic": "Sterowanie",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Które zdania o błędzie w układzie zamkniętym są zgodne z wykładem? Zaznacz wszystkie poprawne.",
+    "options": [
+      "Błąd to kluczowy problem sterowania w układzie zamkniętym.",
+      "Błędy generuje zarówno system, jak i sensor.",
+      "Błąd da się utrzymać w znanych granicach.",
+      "Sprzężenie zwrotne usuwa błąd całkowicie.",
+      "Błędy generuje wyłącznie sensor."
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Slajd 63: kluczowym problemem jest błąd; generują go system i sensor; da się go utrzymać w znanych granicach, ale nie usunąć.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 63
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-042",
+    "topic": "Sterowanie",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "Regulator to algorytm generowania sterowania na podstawie wejścia, czyli {0} (wartości pożądanej systemu), oraz pomiaru, czyli zmierzonego {1} systemu. Regulator działa w pętli {2} i jest taktowany częstotliwością {3}.",
+    "answers": [
+      "nastawy",
+      "stanu",
+      "nieskończonej",
+      "pomiaru"
+    ],
+    "distractors": [
+      "sterowania",
+      "otwartej",
+      "skończonej",
+      "błędu",
+      "zegara procesora"
+    ],
+    "explanation": "Slajd 64: regulator liczy sterowanie z nastawy i pomiaru. Slajd 65: działa w pętli nieskończonej, taktowanej częstotliwością pomiaru.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 64
+      },
+      {
+        "doc": "W02",
+        "page": 65
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-043",
+    "topic": "Sterowanie",
+    "type": "order",
+    "points": 1,
+    "prompt": "Na slajdzie z planem wykładów sterowanie pokazano jako cykl czterech etapów. Ułóż je w kolejności.",
+    "items": [
+      "SEE",
+      "BELIEVE",
+      "THINK",
+      "ACT"
+    ],
+    "orderLabel": "kolejność w cyklu, zaczynając od SEE",
+    "explanation": "W01 s. 27 pokazuje cykl SEE → BELIEVE → THINK → ACT → SEE. W W02 s. 66 abstrakcyjna architektura sterownika jest uproszczona do See → Think → Act.",
+    "refs": [
+      {
+        "doc": "W01",
+        "page": 27
+      },
+      {
+        "doc": "W02",
+        "page": 66
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-044",
+    "topic": "Sterowanie",
+    "type": "single",
+    "points": 1,
+    "prompt": "Algorytm 1 z wykładu ustawia prędkość V robota przed ścianą instrukcjami <code>if m &lt; d …</code>, <code>if m &gt; d …</code>, <code>if m == d …</code>. Czym różni się od niego algorytm 2?",
+    "options": [
+      "Te same warunki wykonuje w pętli nieskończonej (repeat forever).",
+      "Prędkość jest proporcjonalna do błędu e.",
+      "Używa członu całkującego.",
+      "Nie korzysta z pomiaru m."
+    ],
+    "answer": 0,
+    "explanation": "Slajd 69: algorytm 1 sprawdza pomiar tylko raz. Slajd 70: algorytm 2 robi to samo w pętli „repeat forever”, więc reaguje na zmiany. Dopiero algorytm 3 (s. 71) ustawia V proporcjonalnie do błędu.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 69
+      },
+      {
+        "doc": "W02",
+        "page": 70
+      },
+      {
+        "doc": "W02",
+        "page": 71
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-045",
+    "topic": "Sterowanie",
+    "type": "numeric",
+    "points": 1,
+    "prompt": "Robot ma się zatrzymać w odległości $d = 0{,}8$ m od ściany. Używa algorytmu 3 z wykładu: $e = m - d$, $V = \\text{const}\\cdot e$, przy $\\text{const} = 0{,}5\\ \\text{s}^{-1}$. Czujnik zmierzył $m = 1{,}2$ m. Oblicz V.",
+    "answer": 0.2,
+    "tolerance": 0.005,
+    "unit": "m/s",
+    "explanation": "Slajd 71 (na slajdzie wartość zadana jest oznaczona $s$): $e = 1{,}2 - 0{,}8 = 0{,}4$ m, $V = 0{,}5\\cdot 0{,}4 = 0{,}2$ m/s. Im bliżej celu, tym mniejsza prędkość. To regulator proporcjonalny.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 71
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-046",
+    "topic": "Sterowanie",
+    "type": "single",
+    "points": 1,
+    "prompt": "Wykład porównuje regulację temperatury grzejnikiem z regulatorem on-off i z regulatorem proporcjonalnym. Czym różni się przebieg przy regulatorze P?",
+    "options": [
+      "Moc grzejnika zmienia się płynnie, zależnie od różnicy temperatur, a temperatura waha się słabiej wokół zadanej.",
+      "Moc przełącza się między dwoma poziomami, a temperatura ma duże przeregulowania.",
+      "Temperatura od razu osiąga wartość zadaną i już się nie zmienia.",
+      "Moc grzejnika jest stała przez cały czas."
+    ],
+    "answer": 0,
+    "explanation": "Slajd 72: przy on-off moc skacze między „włączony” i „wyłączony”, a temperatura mocno oscyluje. Slajd 73: przy regulatorze P moc maleje płynnie, gdy temperatura zbliża się do zadanej, więc wahania są mniejsze.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 72
+      },
+      {
+        "doc": "W02",
+        "page": 73
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-047",
+    "topic": "Sterowanie",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj człon regulatora PID do błędu, na który reaguje, i do jego wzoru.",
+    "pairs": [
+      [
+        "P (proporcjonalny)",
+        "błąd aktualny: Kp · e(t)"
+      ],
+      [
+        "I (całkujący)",
+        "błąd przeszły: Ki · ∫ e(τ) dτ"
+      ],
+      [
+        "D (różniczkujący)",
+        "błąd przyszły: Kd · de(t)/dt"
+      ]
+    ],
+    "distractors": [
+      "błąd pomiaru sensora: Ks · m(t)",
+      "błąd modelu: Km · A·c(t)"
+    ],
+    "explanation": "Slajd 75: Proportional to błąd aktualny ($K_p e(t)$), Integral to błąd przeszły ($K_i\\int_0^t e(\\tau)d\\tau$), Derivative to błąd przyszły ($K_d\\,de/dt$). Sumę członów podaje się na proces.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 74
+      },
+      {
+        "doc": "W02",
+        "page": 75
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-048",
+    "topic": "Sterowanie",
+    "type": "self",
+    "points": 3,
+    "prompt": "Narysuj schemat blokowy regulatora PID w pętli sprzężenia zwrotnego. Podpisz sygnały i wpisz wzory członów.",
+    "draw": true,
+    "modelAnswer": "Setpoint (+) i Output (−) wchodzą do węzła sumacyjnego Σ, który daje <i>Error</i> e(t).<br>Error rozgałęzia się na trzy równoległe bloki: <b>P</b>: K<sub>p</sub>·e(t), <b>I</b>: K<sub>i</sub>·∫<sub>0</sub><sup>t</sup> e(τ)dτ, <b>D</b>: K<sub>d</sub>·de(t)/dt.<br>Wyjścia bloków sumuje drugi węzeł Σ (+, +, +), który daje sygnał sterujący dla bloku <b>Process</b>. Output procesu wraca do pierwszego Σ ze znakiem minus.",
+    "refImages": [
+      "W02/p075",
+      "L1/p004"
+    ],
+    "explanation": "Schemat ze slajdu 75 i z konspektu L1 (s. 4): uchyb = nastawa − wyjście, trzy człony równolegle, suma steruje procesem.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 75
+      },
+      {
+        "doc": "L1",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-049",
+    "topic": "Sterowanie",
+    "type": "multi",
+    "points": 2,
+    "prompt": "Wykres pokazuje odpowiedź układu na skok wartości zadanej (Reference) dla trzech wzmocnień K. Które wnioski są poprawne? Zaznacz wszystkie poprawne.",
+    "image": "W02/p076",
+    "options": [
+      "Przy K = 0,5 wyjście dochodzi do wartości zadanej powoli i bez przeregulowania.",
+      "Przy K = 1,6 przeregulowanie jest największe, a oscylacje stopniowo gasną.",
+      "Wraz ze wzrostem K odpowiedź jest szybsza, ale rośnie przeregulowanie.",
+      "Przy K = 1,6 oscylacje rosną i układ traci stabilność.",
+      "K = 0,5 najszybciej osiąga wartość zadaną."
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Slajd 76: czerwona krzywa (K = 0,5) rośnie powoli, bez przeregulowania. Zielona (K = 1,1) jest szybka, z małym przeregulowaniem (ok. 1,15). Fioletowa (K = 1,6) dochodzi do ok. 1,6, a jej oscylacje maleją z czasem. Dobór wzmocnienia to kompromis między szybkością a przeregulowaniem.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 76
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-050",
+    "topic": "Sterowanie",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Robot podąża za prostą ze stałą prędkością V. Używa regulatora PD z wykładu: $\\omega = P\\cdot s + D\\cdot\\alpha$, gdzie $s$ to odległość od prostej, a $\\alpha$ to kąt między kierunkiem ruchu a prostą. Dane: $P = 2{,}0\\ (\\mathrm{m}\\cdot\\mathrm{s})^{-1}$, $s = 0{,}15$ m, $D = 1{,}5\\ \\text{s}^{-1}$, $\\alpha = -0{,}1$ rad. Oblicz $\\omega$.",
+    "answer": 0.15,
+    "tolerance": 0.005,
+    "unit": "rad/s",
+    "explanation": "Slajd 80: $\\omega = 2{,}0\\cdot 0{,}15 + 1{,}5\\cdot(-0{,}1) = 0{,}30 - 0{,}15 = 0{,}15$ rad/s. Tutaj człon $D\\cdot\\alpha$ ma znak przeciwny do $P\\cdot s$, więc zmniejsza skręt. Dzięki temu robot nie przestrzeli prostej tak mocno jak z samym członem P (s. 79).",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 78
+      },
+      {
+        "doc": "W02",
+        "page": 80
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-051",
+    "topic": "Sterowanie",
+    "type": "single",
+    "points": 1,
+    "prompt": "Robot podąża za prostą ze stałą prędkością, a jego prędkość kątowa to ω = P·s (s to odległość od prostej). Co się dzieje i jak to poprawić według wykładu?",
+    "options": [
+      "Robot przecina prostą i oscyluje wokół niej; trzeba dodać człon D·α zależny od kąta α między kierunkiem ruchu a prostą.",
+      "Robot nigdy nie dojeżdża do prostej; trzeba zwiększyć V.",
+      "Robot zatrzymuje się na prostej; trzeba dodać człon całkujący.",
+      "Robot jedzie idealnie wzdłuż prostej; poprawka nie jest potrzebna."
+    ],
+    "answer": 0,
+    "explanation": "Slajd 79: sam człon P daje trajektorię, która przecina prostą i oscyluje wokół niej. Slajd 80: regulator PD dodaje człon D·α, który uwzględnia, jak szybko robot zbliża się do prostej.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 78
+      },
+      {
+        "doc": "W02",
+        "page": 79
+      },
+      {
+        "doc": "W02",
+        "page": 80
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-052",
+    "topic": "Sterowanie",
+    "type": "match",
+    "points": 1,
+    "prompt": "Problem odwróconego wahadła na wózku: dopasuj wielkości do ich roli w modelu z wykładu.",
+    "pairs": [
+      [
+        "M, m, l (masa wózka, masa wahadła, długość)",
+        "stałe"
+      ],
+      [
+        "θ, dθ = ω, V",
+        "zmienne"
+      ],
+      [
+        "F (siła działająca na wózek)",
+        "sterowanie"
+      ]
+    ],
+    "distractors": [
+      "nastawa regulatora",
+      "zakłócenie"
+    ],
+    "explanation": "Slajd 82: stałe M, m, l; zmienne θ, dθ = ω, V; sterowanie F. To przykład regulatora trudniejszego niż PID z poprzednich slajdów (warianty IP-2segments, IP-3segments).",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 82
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-053",
+    "topic": "Laby",
+    "type": "single",
+    "points": 1,
+    "prompt": "Dlaczego w L1 robot z jednym punktowym czujnikiem światła odbitego śledzi brzeg linii, a nie samą linię?",
+    "options": [
+      "Na granicy linii i podłoża czujnik daje wartości pośrednie, więc z odczytu wiadomo, w którą stronę zjechał robot.",
+      "Czujnik nie widzi czarnego koloru.",
+      "Brzeg linii odbija światło ultradźwiękowe.",
+      "Na środku linii czujnik się przegrzewa."
+    ],
+    "answer": 0,
+    "explanation": "Konspekt L1 (s. 2): pomiar na granicy linii i podłoża daje wartości pośrednie. Na środku linii odczyt jest taki sam po obu stronach, więc robot nie wiedziałby, w którą stronę skręcić.",
+    "refs": [
+      {
+        "doc": "L1",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-054",
+    "topic": "Laby",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa o regulatorach śledzenia linii z L1.",
+    "text": "Regulator dwupozycyjny porównuje odczyt ze stałym {0}: powyżej niego robot skręca w stronę linii, poniżej w przeciwną. Regulator trójpozycyjny dla pewnego zakresu odczytów {1}. Regulator proporcjonalny uzależnia {2} od zmierzonej wartości, co daje płynny ruch.",
+    "blanks": [
+      {
+        "options": [
+          "progiem",
+          "całką",
+          "kątem α"
+        ],
+        "answer": "progiem"
+      },
+      {
+        "options": [
+          "utrzymuje kierunek robota",
+          "zatrzymuje robota",
+          "cofa robota"
+        ],
+        "answer": "utrzymuje kierunek robota"
+      },
+      {
+        "options": [
+          "promień skrętu",
+          "napięcie baterii",
+          "częstotliwość pomiaru"
+        ],
+        "answer": "promień skrętu"
+      }
+    ],
+    "explanation": "Konspekt L1, s. 3: dwupozycyjny używa stałego progu (np. 50%), trójpozycyjny ma środkowy zakres „Go Straight”, a P uzależnia promień skrętu od odczytu (s. 3–4, wykres „Proportional Line Follower”).",
+    "refs": [
+      {
+        "doc": "L1",
+        "page": 3
+      },
+      {
+        "doc": "L1",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-055",
+    "topic": "Laby",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa o unikaniu kolizji w L1.",
+    "text": "Zderzak podłączony do dwóch czujników to rzadki przypadek czujnika, który zwraca wartość {0}. Po wykryciu kolizji robot ma się nieco cofnąć i skręcić w stronę, po której jest {1}. Czujnik {2} wykrywa przeszkodę z wyprzedzeniem, więc robot może przed nią {3}.",
+    "blanks": [
+      {
+        "options": [
+          "dokładną",
+          "zaszumioną",
+          "przybliżoną"
+        ],
+        "answer": "dokładną"
+      },
+      {
+        "options": [
+          "więcej miejsca",
+          "linia",
+          "ściana"
+        ],
+        "answer": "więcej miejsca"
+      },
+      {
+        "options": [
+          "ultradźwiękowy",
+          "światła odbitego",
+          "dotyku"
+        ],
+        "answer": "ultradźwiękowy"
+      },
+      {
+        "options": [
+          "zwolnić",
+          "przyspieszyć",
+          "zawrócić w miejscu"
+        ],
+        "answer": "zwolnić"
+      }
+    ],
+    "explanation": "Konspekt L1, s. 2, p. 4: zderzak z dwoma czujnikami zwraca wartość dokładną; robot ma „odbijać się” od przeszkód (cofnąć się i skręcić tam, gdzie więcej miejsca), a ultradźwiękowy czujnik odległości pozwala zwolnić przed przeszkodą.",
+    "refs": [
+      {
+        "doc": "L1",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-056",
+    "topic": "Laby",
+    "type": "order",
+    "points": 1,
+    "prompt": "Ułóż kroki przerabiania regulatora P na regulator PD według konspektu L1.",
+    "items": [
+      "zrób kopię programu z regulatorem P",
+      "dodaj pamięć poprzedniej wartości odczytu",
+      "wyznacz zmianę odczytu i pomnóż ją przez stałą",
+      "zsumuj człony P i D w wartości decyzji (skrętu)",
+      "dobierz współczynniki (wagi) obu członów"
+    ],
+    "orderLabel": "od pierwszego kroku",
+    "explanation": "Konspekt L1, s. 4: regulator PD powstaje z kopii regulatora P: pamięć poprzedniej wartości, zmiana × stała, suma P i D. Na końcu najważniejsze są współczynniki, czyli wagi poszczególnych elementów.",
+    "refs": [
+      {
+        "doc": "L1",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-057",
+    "topic": "Laby",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Line follower EV3 z L1 używa regulatora PD: $e = \\text{odczyt} - 45$, $\\text{skręt} = K_p\\cdot e + K_d\\cdot(e - e_{\\text{poprz}})$. Dane: $K_p = 1{,}5$, $K_d = 4$, poprzedni odczyt 48%, obecny 43%. Oblicz wartość skrętu.",
+    "answer": -23,
+    "tolerance": 0.01,
+    "unit": "",
+    "explanation": "$e_{\\text{poprz}} = 48 - 45 = 3$, $e = 43 - 45 = -2$. Człon P: $1{,}5\\cdot(-2) = -3$. Człon D: $4\\cdot(-2 - 3) = -20$. Suma: $-23$. Szybka zmiana odczytu daje duży człon D; konspekt L1 nazywa go kluczowym, bo przewiduje przyszłe zmiany.",
+    "refs": [
+      {
+        "doc": "L1",
+        "page": 4
+      },
+      {
+        "doc": "W02",
+        "page": 75
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-058",
+    "topic": "Laby",
+    "type": "self",
+    "points": 2,
+    "prompt": "Narysuj charakterystyki (skręt w funkcji odczytu czujnika światła, zakres 40–50) dla regulatora dwupozycyjnego, trójpozycyjnego i proporcjonalnego z L1.",
+    "draw": true,
+    "modelAnswer": "Oś pozioma: odczyt czujnika (40…50), oś pionowa: skręt (góra: Turn Right, dół: Turn Left).<br><b>Dwupozycyjny:</b> funkcja schodkowa o dwóch poziomach: dla niskich odczytów Turn Right, dla wysokich Turn Left, skok przy progu.<br><b>Trójpozycyjny:</b> trzy poziomy: Turn Right, środkowy odcinek na zerze (Go Straight), Turn Left.<br><b>Proporcjonalny:</b> prosta malejąca od Turn Right przy 40 do Turn Left przy 50, przechodząca przez zero (Go Straight) w środku zakresu.",
+    "refImages": [
+      "L1/p003",
+      "L1/p004"
+    ],
+    "explanation": "Wykresy „2-Level”, „3-Level” i „Proportional Line Follower” z konspektu L1 (s. 3–4).",
+    "refs": [
+      {
+        "doc": "L1",
+        "page": 3
+      },
+      {
+        "doc": "L1",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-059",
+    "topic": "Laby",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj element aplikacji FiraAccelerometer z L3 do jego roli.",
+    "pairs": [
+      [
+        "onSensorChanged()",
+        "wywoływana przy każdej zmianie odczytu czujnika; tu umieszcza się główny kod ćwiczeń"
+      ],
+      [
+        "onKeyDown()",
+        "uruchamia ruch robota po wciśnięciu przycisku Volume-up"
+      ],
+      [
+        "sendSpeedCommand()",
+        "wysyła do robota prędkości lewego i prawego koła"
+      ],
+      [
+        "BluetoothCommandService",
+        "obsługa komunikacji; tej klasy nie należy zmieniać"
+      ]
+    ],
+    "distractors": [
+      "oblicza kinematykę odwrotną ramienia"
+    ],
+    "explanation": "Konspekt L3, s. 2: onSensorChanged() początkowo loguje przyspieszenie w 3 osiach i tam trafia kod ćwiczeń; onKeyDown() reaguje na przycisk; sendSpeedCommand() wysyła prędkości kół (robot jedzie do kolejnego rozkazu); BluetoothCommandService i DeviceListActivity zostają bez zmian.",
+    "refs": [
+      {
+        "doc": "L3",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-060",
+    "topic": "Laby",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Uzupełnij informacje o robocie z L3.",
+    "text": "Roboty ligi FIRA Mirosot to sześciany o boku {0} mm z {1} niezależnymi silnikami. Drużyna liczy 3, 5 lub 11 robotów sterowanych zdalnie przez jeden komputer. Komenda Miabota [=15,30] ustawia prędkość koła lewego na {2}, a prawego na {3}.",
+    "explanation": "Konspekt L3, s. 1: roboty Mirosot to sześciany o boku 75 mm z dwoma niezależnymi silnikami (napęd różnicowy). S. 2: w komendzie [=15,30] pierwsza liczba to prędkość koła lewego, druga prawego.",
+    "refs": [
+      {
+        "doc": "L3",
+        "page": 1
+      },
+      {
+        "doc": "L3",
+        "page": 2
+      }
+    ],
+    "blanks": [
+      {
+        "answer": "75",
+        "accept": []
+      },
+      {
+        "options": [
+          "jednym",
+          "dwoma",
+          "trzema",
+          "czterema"
+        ],
+        "answer": "dwoma"
+      },
+      {
+        "answer": "15",
+        "accept": []
+      },
+      {
+        "answer": "30",
+        "accept": []
+      }
+    ],
+    "shuffleOptions": true
+  },
+  {
+    "id": "gen-pod-061",
+    "topic": "Laby",
+    "type": "cloze-select",
+    "points": 1,
+    "prompt": "Wybierz brakujące słowa o zadaniach z L3.",
+    "text": "W zadaniu balansowania telefon leży {0} na robocie, mierzy wychylenie platformy, a sterownik kieruje robota {1}. W zadaniu „zdalna kierownica” sterowanie włącza przycisk {2}, a położenie telefonu w chwili włączenia to pozycja, w której robot {3}.",
+    "blanks": [
+      {
+        "options": [
+          "płasko",
+          "pionowo",
+          "do góry nogami"
+        ],
+        "answer": "płasko"
+      },
+      {
+        "options": [
+          "„pod górę”",
+          "„w dół”",
+          "wzdłuż krawędzi"
+        ],
+        "answer": "„pod górę”"
+      },
+      {
+        "options": [
+          "Volume-up",
+          "Power",
+          "Home"
+        ],
+        "answer": "Volume-up"
+      },
+      {
+        "options": [
+          "się zatrzymuje",
+          "jedzie najszybciej",
+          "obraca się w miejscu"
+        ],
+        "answer": "się zatrzymuje"
+      }
+    ],
+    "explanation": "Konspekt L3, s. 3: p. 3 balansowanie: telefon płasko na robocie, robot jedzie „pod górę”; p. 4 zdalna kierownica: aktywacja przyciskiem Volume-up i zapamiętanie położenia telefonu jako pozycji zatrzymania robota.",
+    "refs": [
+      {
+        "doc": "L3",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-062",
+    "topic": "Laby",
+    "type": "numeric",
+    "points": 1,
+    "prompt": "W L7 procedura <code>frame_E</code> zawiera linię <code>7040 1 servo</code> (Maestro Scripting Language). Jaką wartość Target dla serwa 1 pokaże zakładka „Status” w Maestro Control Center?",
+    "answer": 1760,
+    "tolerance": 0,
+    "unit": "",
+    "explanation": "Konspekt L7, s. 3: wartości pozycji w skrypcie są 4 razy większe niż w zakładce „Status” (pozycja 1234 w Status to 4936 w skrypcie). Zatem 7040 / 4 = 1760.",
+    "refs": [
+      {
+        "doc": "L7",
+        "page": 3
+      },
+      {
+        "doc": "L7",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-063",
+    "topic": "Laby",
+    "type": "single",
+    "points": 1,
+    "prompt": "Która linia w Maestro Scripting Language ustawia serwo 4 w pozycji, którą zakładka „Status” pokazuje jako 1500?",
+    "options": [
+      "<code>6000 4 servo</code>",
+      "<code>4 6000 servo</code>",
+      "<code>servo 4 6000</code>",
+      "<code>1500 4 servo</code>"
+    ],
+    "answer": 0,
+    "explanation": "Konspekt L7, s. 3: język jest stosowy, więc argumenty podaje się przed poleceniem: najpierw pozycja, potem numer kanału, na końcu servo. Pozycja w skrypcie to 4 × 1500 = 6000.",
+    "refs": [
+      {
+        "doc": "L7",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-064",
+    "topic": "Laby",
+    "type": "multi",
+    "points": 2,
+    "prompt": "Ramię Lynxmotion z L7 a pojęcia z wykładu. Które zdania są prawdziwe? Zaznacz wszystkie poprawne.",
+    "options": [
+      "Ramię ma 6 serwomechanizmów (kanały 0–5), więc jego przestrzeń konfiguracji to C ⊂ ℝ⁶.",
+      "Pozycje nad klawiszami cymbałków ustala się ręcznie suwakami i zapisuje jako klatki sekwencji, bez rozwiązywania IK.",
+      "Ramię to manipulator, więc istnieje funkcja f: C → W wyznaczająca położenie efektora z położeń serw.",
+      "Maestro Control Center sam rozwiązuje kinematykę odwrotną dla zadanego punktu.",
+      "W skrypcie Maestro argumenty podaje się po nazwie polecenia."
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "L7: 6 serw, sekwencje nagrywa się przyciskiem „Save Frame” w zakładce Sequence, a pozycje ustawia w zakładce „Status”. Z wykładu (W02, s. 23): manipulator o n stopniach swobody ma C ⊂ ℝⁿ i funkcję f: C → W. Maestro nie liczy IK, a argumenty w skrypcie idą przed poleceniem.",
+    "refs": [
+      {
+        "doc": "L7",
+        "page": 2
+      },
+      {
+        "doc": "L7",
+        "page": 3
+      },
+      {
+        "doc": "W02",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-065",
+    "topic": "Laby",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Przykład melodii z L7 wykonuje w pętli <code>begin … repeat</code>: <code>frame_Idle</code>, potem trzy razy: ustawienie ramienia nad klawiszem (<code>frame_G</code> lub <code>frame_E</code>), <code>300 delay</code> i <code>hit</code>. Procedura <code>hit</code> to: <code>4000 3 servo</code>, <code>100 delay</code>, <code>5500 3 servo</code>, <code>300 delay</code>. Ile milisekund trwa jedno przejście pętli? Przyjmij, że polecenia <code>servo</code> nie zajmują czasu.",
+    "answer": 2100,
+    "tolerance": 0,
+    "unit": "ms",
+    "explanation": "Jedno hit to 100 + 300 = 400 ms. Każda nuta: 300 ms opóźnienia + 400 ms = 700 ms. Trzy nuty (G, E, E): 3 · 700 = 2100 ms. Procedury frame_* zawierają same polecenia servo, bez delay.",
+    "refs": [
+      {
+        "doc": "L7",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-066",
+    "topic": "Podstawy",
+    "type": "single",
+    "points": 1,
+    "prompt": "Co według wykładu może zawierać stan robota, gdy patrzymy na niego dynamicznie, a nie statycznie?",
+    "options": [
+      "także prędkość liniową i kątową, a nie tylko położenie i orientację",
+      "wyłącznie położenie środka masy",
+      "tylko odczyty czujników z ostatniej sekundy",
+      "listę wszystkich przeszłych sterowań"
+    ],
+    "answer": 0,
+    "explanation": "Slajd 31: ten sam system można opisać statycznie lub dynamicznie, a stan robota może zawierać prędkość liniową i kątową. Przykład kulki (s. 36) pokazuje to samo: stan [p, v] zamiast [p].",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 31
+      },
+      {
+        "doc": "W02",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-067",
+    "topic": "Sterowanie",
+    "type": "self",
+    "points": 2,
+    "prompt": "Zapisz pseudokod regulatora proporcjonalnego, który zatrzymuje robota w odległości d od ściany. Masz pomiar odległości m i sterujesz prędkością V. Wyjaśnij, czym ten algorytm jest lepszy od wersji z warunkami if.",
+    "draw": false,
+    "modelAnswer": "<code>repeat forever:<br>&nbsp;&nbsp;e = m − d<br>&nbsp;&nbsp;V = const · e</code><br>Prędkość maleje, gdy robot zbliża się do celu, więc robot dojeżdża płynnie. Wersja z <code>if m &lt; d / m &gt; d / m == d</code> ustawia tylko ±1 albo 0. Robot jedzie wtedy pełną prędkością aż do celu i przestrzeliwuje, a warunek m == d prawie nigdy nie jest spełniony dokładnie, więc robot oscyluje.",
+    "refImages": [
+      "W02/p071"
+    ],
+    "explanation": "Slajdy 69–71: algorytmy 1 i 2 przełączają prędkość skokowo; algorytm 3 ustawia V proporcjonalnie do błędu e (regulator P).",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 69
+      },
+      {
+        "doc": "W02",
+        "page": 70
+      },
+      {
+        "doc": "W02",
+        "page": 71
+      }
+    ]
+  },
+  {
+    "id": "gen-pod-068",
+    "topic": "Podstawy",
+    "type": "cloze-select",
+    "points": 1,
+    "prompt": "Uzupełnij definicje.",
+    "text": "Stan to wektor o długości równej {0} rozważanej przestrzeni. Zbiór wszystkich możliwych stanów systemu to przestrzeń {1}.",
+    "explanation": "Slajd 11: stan to ilościowa informacja, która jednoznacznie określa umiejscowienie systemu; jest wektorem o długości równej wymiarowości przestrzeni. Slajd 12: przestrzeń stanów to zbiór wszystkich możliwych stanów; liczba jej niezależnych parametrów to wymiarowość.",
+    "refs": [
+      {
+        "doc": "W02",
+        "page": 11
+      },
+      {
+        "doc": "W02",
+        "page": 12
+      }
+    ],
+    "blanks": [
+      {
+        "options": [
+          "wymiarowości",
+          "objętości",
+          "liczbie czujników",
+          "liczbie efektorów"
+        ],
+        "answer": "wymiarowości"
+      },
+      {
+        "options": [
+          "stanów",
+          "konfiguracji",
+          "roboczą",
+          "euklidesową"
+        ],
+        "answer": "stanów"
+      }
+    ],
+    "shuffleOptions": true
+  }
+]

@@ -1,0 +1,2204 @@
+[
+  {
+    "id": "gen-nav-001",
+    "topic": "Nawigacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Robot ma dojechać do sali w drugim skrzydle budynku. Tej sali nie widzi z miejsca, w którym stoi. Jakiego algorytmu sterującego potrzebuje?",
+    "options": [
+      "Behawioralnego: zestaw reguł reagujących na bieżące odczyty",
+      "Deliberatywnego: z modelem środowiska i planem",
+      "Bezstanowego algorytmu Follow-wall",
+      "Algorytmu Go-and-avoid z dodatkowym czujnikiem"
+    ],
+    "answer": 1,
+    "explanation": "Algorytmy deliberatywne stosuje się, gdy potrzebny jest stan z przeszłości albo wiedza o nieobserwowanym środowisku. Robot musi więc mieć model środowiska i zaplanować w nim akcje.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 4
+      },
+      {
+        "doc": "W05",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-002",
+    "topic": "Nawigacja",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Które cechy wykład przypisuje algorytmom behawioralnym? Zaznacz wszystkie poprawne.",
+    "options": [
+      "Są proste w projektowaniu (zestaw reguł i zasady ich wyzwalania)",
+      "Są odporne",
+      "Są bezstanowe",
+      "Budują model środowiska",
+      "Planują akcje w modelu",
+      "Rozwiązują każdy problem nawigacji"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Slajd o algorytmach behawioralnych wymienia: proste w projektowaniu, odporne, bezstanowe, ale „nie są w stanie rozwiązać wszystkich problemów”. Model i plan to cechy algorytmów deliberatywnych.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 4
+      },
+      {
+        "doc": "W05",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-003",
+    "topic": "Nawigacja",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "Algorytmy {0} są oparte o reguły i reagują na aktualny stan środowiska. Algorytmy {1} budują {2} środowiska i planują w nim akcje. Stosuje się je, gdy potrzebny jest stan z {3} albo wiedza o {4} środowisku.",
+    "answers": [
+      "behawioralne",
+      "deliberatywne",
+      "model",
+      "przeszłości",
+      "nieobserwowanym"
+    ],
+    "distractors": [
+      "hybrydowe",
+      "topologiczne",
+      "przyszłości",
+      "obserwowanym",
+      "histogram"
+    ],
+    "explanation": "Podział z wykładu: behawioralne to reguły i reakcja na bieżący stan; deliberatywne to stan, model i plan. Deliberatywne są potrzebne, gdy liczy się przeszłość lub nieobserwowana część środowiska.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 4
+      },
+      {
+        "doc": "W05",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-004",
+    "topic": "Nawigacja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Nawigację opisują trzy pytania. „Gdzie jestem?” dotyczy {0}. „Gdzie powinienem być?” dotyczy {1}. „Jak się tam dostanę?” dotyczy {2}.",
+    "blanks": [
+      {
+        "options": [
+          "lokalizacji",
+          "definiowania celu",
+          "planowania trasy"
+        ],
+        "answer": "lokalizacji"
+      },
+      {
+        "options": [
+          "lokalizacji",
+          "definiowania celu",
+          "planowania trasy"
+        ],
+        "answer": "definiowania celu"
+      },
+      {
+        "options": [
+          "lokalizacji",
+          "definiowania celu",
+          "planowania trasy"
+        ],
+        "answer": "planowania trasy"
+      }
+    ],
+    "explanation": "Definicja nawigacji z wykładu: kierowanie obiektu do celu przez ustalanie lokalizacji i planowanie trasy. Mapa ma odpowiadać na te same trzy pytania: lokalizacja w mapie, cel w mapie, planowanie ruchu w mapie.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 10
+      },
+      {
+        "doc": "W05",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-005",
+    "topic": "Nawigacja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Nawigacja behawioralna jest {0} i sprawdza się np. {1}. Nawigacja oparta o mapę jest {2} i sprawdza się np. {3}.",
+    "blanks": [
+      {
+        "options": [
+          "lokalna, odporna i wydajna",
+          "skalowalna i kosztowna",
+          "globalna i optymalna"
+        ],
+        "answer": "lokalna, odporna i wydajna"
+      },
+      {
+        "options": [
+          "wewnątrz jednego pomieszczenia",
+          "wewnątrz całego budynku",
+          "na trasie między miastami"
+        ],
+        "answer": "wewnątrz jednego pomieszczenia"
+      },
+      {
+        "options": [
+          "lokalna, odporna i wydajna",
+          "skalowalna i kosztowna",
+          "bezstanowa i tania"
+        ],
+        "answer": "skalowalna i kosztowna"
+      },
+      {
+        "options": [
+          "wewnątrz jednego pomieszczenia",
+          "wewnątrz całego budynku",
+          "przy omijaniu jednej przeszkody"
+        ],
+        "answer": "wewnątrz całego budynku"
+      }
+    ],
+    "explanation": "Slajd „Rodzaje nawigacji” ma dwa dymki: behawioralna to „lokalna, odporna, wydajna, np. wewnątrz jednego pomieszczenia”, oparta o mapę to „skalowalna, kosztowna, np. wewnątrz całego budynku”.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-006",
+    "topic": "Nawigacja",
+    "type": "self",
+    "points": 2,
+    "prompt": "Narysuj warstwową architekturę sterownika robota mobilnego z wykładu. Zaznacz wszystkie bloki i kierunki przepływu informacji.",
+    "draw": true,
+    "modelAnswer": "<b>Trzy warstwy, od góry:</b><br>1. planowanie strategiczne w oparciu o model<br>2. nawigacja behawioralna pomiędzy krokami planu<br>3. sprzęt<br>Sąsiednie warstwy łączą strzałki w obie strony (w dół polecenia, w górę informacja zwrotna).<br><b>Z boku pionowy blok „lokalizacja”</b>: dostaje dane ze sprzętu i przekazuje wynik do planowania strategicznego oraz do nawigacji behawioralnej.",
+    "refImages": [
+      "W05/p013",
+      "W05/p156"
+    ],
+    "explanation": "Wykład pokazuje, że nawigację behawioralną i opartą o mapę często łączy się w sterownik warstwowy. Ten schemat wraca kilka razy jako mapa tematów wykładu.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 13
+      },
+      {
+        "doc": "W05",
+        "page": 156
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-007",
+    "topic": "Nawigacja",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj algorytm nawigacji behawioralnej do jego reguł.",
+    "pairs": [
+      [
+        "Go-and-avoid",
+        "Jedź do celu. Gdy na drodze jest przeszkoda, jedź wzdłuż niej."
+      ],
+      [
+        "Follow-wall",
+        "Jeśli obok jest przeszkoda, jedź wzdłuż niej. Jeśli nie ma, jedź do celu."
+      ],
+      [
+        "Bug",
+        "Jedź do celu. Gdy na drodze jest przeszkoda, jedź wzdłuż niej, aż znajdziesz najbliższy punkt do celu."
+      ]
+    ],
+    "distractors": [
+      "Wyznacz najkrótszą ścieżkę w grafie i jedź po jej węzłach.",
+      "Rozrzuć hipotezy położenia i usuń te poniżej progu."
+    ],
+    "explanation": "Reguły pochodzą wprost ze slajdów o Go-and-avoid, Follow-wall i Bug. Pozostałe opisy dotyczą planowania trasy i filtru cząstek, czyli metod opartych o model.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 21
+      },
+      {
+        "doc": "W05",
+        "page": 24
+      },
+      {
+        "doc": "W05",
+        "page": 28
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-008",
+    "topic": "Nawigacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Rysunek pokazuje porażkę algorytmu Go-and-avoid: robot zapętla się we wnęce. Który algorytm z wykładu dojedzie w tej sytuacji do celu bez mapy?",
+    "image": "W05/p022",
+    "options": [
+      "Bug",
+      "Go-and-avoid z wyższą prędkością",
+      "Zbliżanie do celu po łuku",
+      "Żaden, do tego potrzebny jest SLAM"
+    ],
+    "answer": 0,
+    "explanation": "Bug objeżdża całą przeszkodę, zapamiętuje punkt najbliższy celowi i stamtąd odjeżdża. Na slajdzie z tą samą przeszkodą w kształcie C Bug dociera do celu. Wymaga pamięci, ale nie modelu.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 22
+      },
+      {
+        "doc": "W05",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-009",
+    "topic": "Nawigacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Dlaczego robot na rysunku nigdy nie dojedzie do celu?",
+    "image": "W05/p025",
+    "options": [
+      "Przy wolnostojącej ścianie robot zawsze ma przeszkodę obok, więc bez końca jedzie wzdłuż niej i nie wraca do jazdy do celu",
+      "Cel jest zamknięty ścianami i nie da się do niego dojechać",
+      "Robot zgłosił nieosiągalność celu i się zatrzymał",
+      "Robot nie ma mapy rastrowej, więc nie widzi celu"
+    ],
+    "answer": 0,
+    "explanation": "To porażka Follow-wall: przy wolnostojącej ścianie zawsze „obok jest przeszkoda”, więc druga reguła (jedź do celu) nigdy się nie uruchamia. Cel jest osiągalny, a zgłaszanie nieosiągalności to cecha Bug.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 24
+      },
+      {
+        "doc": "W05",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-010",
+    "topic": "Nawigacja",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Zaznacz wszystkie poprawne zdania o algorytmie Bug.",
+    "options": [
+      "Wymaga pamięci",
+      "Nie wymaga modelu środowiska",
+      "Po okrążeniu przeszkody odjeżdża z punktu najbliższego celowi",
+      "W wersji rozszerzonej potrafi zgłosić, że cel jest nieosiągalny",
+      "Wymaga mapy rastrowej budynku",
+      "Zawsze jedzie najkrótszą możliwą trasą"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Slajd: „Wymaga pamięci, ale nie modelu”. Robot okrąża przeszkodę i odjeżdża z najbliższego punktu. Dodatkowa reguła: gdy jesteś w najbliższym punkcie, a droga dalej jest zablokowana, zgłoś nieosiągalność. Trasa Bug nie jest najkrótsza, bo robot objeżdża całą przeszkodę.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 28
+      },
+      {
+        "doc": "W05",
+        "page": 30
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-011",
+    "topic": "Nawigacja",
+    "type": "cloze-select",
+    "points": 1,
+    "prompt": "Wpisz brakujące słowa.",
+    "text": "Dodatkowa reguła algorytmu Bug: gdy na drodze jest przeszkoda, a robot jest w {0} punkcie do celu, zgłoś {1} celu.",
+    "explanation": "Reguła ze slajdu o robocie zamkniętym w pomieszczeniu. Go-and-avoid krąży tam w nieskończoność („Nigdy nie dowiemy się, że się nie da!”), a Bug po pełnym okrążeniu wie, że nie ma lepszego punktu.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 23
+      },
+      {
+        "doc": "W05",
+        "page": 30
+      }
+    ],
+    "blanks": [
+      {
+        "options": [
+          "najbliższym",
+          "najdalszym",
+          "pierwszym",
+          "losowym"
+        ],
+        "answer": "najbliższym"
+      },
+      {
+        "options": [
+          "nieosiągalność",
+          "kolizję",
+          "osiągnięcie",
+          "zgubienie"
+        ],
+        "answer": "nieosiągalność"
+      }
+    ],
+    "shuffleOptions": true
+  },
+  {
+    "id": "gen-nav-012",
+    "topic": "Nawigacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Rysunek pokazuje dwa sposoby zbliżania do celu. Co robi robot po prawej stronie?",
+    "image": "W05/p019",
+    "options": [
+      "Bez obrotu w miejscu jedzie po łuku; na rysunku zaznaczono kąt między jego kierunkiem a linią do celu",
+      "Najpierw obraca się w miejscu, a potem jedzie prosto do celu",
+      "Jedzie wzdłuż ściany, aż zobaczy cel",
+      "Losuje kierunek i sprawdza, czy odległość do celu maleje"
+    ],
+    "answer": 0,
+    "explanation": "Po lewej robot obraca się w miejscu i jedzie prosto (trasa lekko faluje). Po prawej jedzie gładkim łukiem, a na rysunku zaznaczono kąt między kierunkiem robota a linią do celu.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-013",
+    "topic": "Nawigacja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Mapy metryczne reprezentują {0} między modelowanymi elementami, a mapy topologiczne reprezentują {1}. Mapy metryczne służą głównie do {2}, a mapy topologiczne do {3}.",
+    "blanks": [
+      {
+        "options": [
+          "odległości",
+          "relacje",
+          "prawdopodobieństwa"
+        ],
+        "answer": "odległości"
+      },
+      {
+        "options": [
+          "odległości",
+          "relacje",
+          "współrzędne"
+        ],
+        "answer": "relacje"
+      },
+      {
+        "options": [
+          "lokalnego, precyzyjnego przemieszczania i lokalizacji",
+          "planowania strategicznego",
+          "zamykania pętli"
+        ],
+        "answer": "lokalnego, precyzyjnego przemieszczania i lokalizacji"
+      },
+      {
+        "options": [
+          "lokalnego, precyzyjnego przemieszczania i lokalizacji",
+          "planowania strategicznego",
+          "unikania kolizji"
+        ],
+        "answer": "planowania strategicznego"
+      }
+    ],
+    "explanation": "Slajd „Rodzaje map”: metryczne to odległości, topologiczne to relacje. Dymki: metryczne do lokalnego, precyzyjnego przemieszczania i lokalizacji, topologiczne do planowania strategicznego. Połączenie obu to mapy hybrydowe.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 37
+      },
+      {
+        "doc": "W05",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-014",
+    "topic": "Nawigacja",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj opis mapy metrycznej z wykładu do jej nazwy.",
+    "pairs": [
+      [
+        "Lista cienkich odcinków",
+        "mapa wektorowa"
+      ],
+      [
+        "Siatka komórek o wartości 0.0 albo 1.0",
+        "occupancy grid"
+      ],
+      [
+        "Siatka komórek w odcieniach szarości o wartościach 0.0–1.0",
+        "likelihood field"
+      ]
+    ],
+    "distractors": [
+      "diagram Voronoi",
+      "graf widoczności",
+      "mapa topologiczna"
+    ],
+    "explanation": "Mapa ciągła (wektorowa) to lista odcinków. Mapy dyskretne (rastrowe) dzielą przestrzeń na komórki: occupancy grid ma legendę binarną 0.0/1.0, a likelihood field ciągłą skalę prawdopodobieństwa 0.0–1.0.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 41
+      },
+      {
+        "doc": "W05",
+        "page": 42
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-015",
+    "topic": "Nawigacja",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "Mapa ciągła, czyli {0}, to lista {1}. Mapa dyskretna, czyli {2}, dzieli przestrzeń na komórki. Punkty charakterystyczne mogą być naturalne albo {3}. Przykładem sztucznego znacznika jest {4}.",
+    "answers": [
+      "wektorowa",
+      "odcinków",
+      "rastrowa",
+      "sztuczne",
+      "kod QR"
+    ],
+    "distractors": [
+      "topologiczna",
+      "pomieszczeń",
+      "hybrydowa",
+      "narożnik ściany",
+      "diagram Voronoi"
+    ],
+    "explanation": "Wykład: mapy metryczne dzielą się na ciągłe (wektorowe, lista odcinków) i dyskretne (rastrowe: occupancy grid, likelihood field). Landmarki są naturalne lub sztuczne, unikatowe lub nie; na slajdzie jako sztuczne znaczniki pokazano kod QR i znacznik wizyjny.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 41
+      },
+      {
+        "doc": "W05",
+        "page": 42
+      },
+      {
+        "doc": "W05",
+        "page": 43
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-016",
+    "topic": "Nawigacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Czym prawy rysunek różni się od lewego dolnego?",
+    "image": "W05/p044",
+    "options": [
+      "Komórki mają różny rozmiar: duże w wolnej przestrzeni, drobne przy krawędziach przeszkód",
+      "Komórki są drobne w wolnej przestrzeni, a duże przy przeszkodach",
+      "Wszystkie komórki są dwa razy większe",
+      "Komórki odpowiadają pomieszczeniom budynku"
+    ],
+    "answer": 0,
+    "explanation": "To adaptacyjny rozmiar rastra (Siegwart). Drobny raster jest potrzebny tylko tam, gdzie jest krawędź przeszkody. W pustej przestrzeni wystarczą duże komórki, więc mapa ma mniej komórek.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 44
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-017",
+    "topic": "Nawigacja",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj mapę hybrydową do opisu.",
+    "pairs": [
+      [
+        "Graf widoczności",
+        "Odcinki łączą start, goal i wierzchołki przeszkód, które się nawzajem widzą."
+      ],
+      [
+        "Diagram Voronoi",
+        "Krzywe biegną w równej odległości od przeszkód i ścian, a na nich leżą węzły."
+      ],
+      [
+        "Dekompozycja wertykalna (komórkowa)",
+        "Pionowe linie dzielą przestrzeń na ponumerowane komórki, połączone w graf sąsiedztwa."
+      ]
+    ],
+    "distractors": [
+      "Każda komórka siatki ma wartość 0 albo 1.",
+      "Węzły to pomieszczenia, krawędzie to relacje accessible i adjacent."
+    ],
+    "explanation": "Opisy rysunków ze slajdów „Mapy hybrydowe” (Siegwart): graf widoczności, diagramy Voronoi, dekompozycja wertykalna, czyli komórkowa. Dystraktory opisują occupancy grid i mapę topologiczną.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 45
+      },
+      {
+        "doc": "W05",
+        "page": 46
+      },
+      {
+        "doc": "W05",
+        "page": 47
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-018",
+    "topic": "Nawigacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Co reprezentuje węzeł grafu narysowanego w dolnej części slajdu?",
+    "image": "W05/p047",
+    "options": [
+      "Komórkę wolnej przestrzeni wydzieloną pionowymi liniami",
+      "Wierzchołek przeszkody",
+      "Kolejną pozycję robota zapisaną podczas jazdy",
+      "Landmark wykryty przez lidar"
+    ],
+    "answer": 0,
+    "explanation": "W dekompozycji wertykalnej pionowe linie przez wierzchołki przeszkód dzielą wolną przestrzeń na ponumerowane komórki. Graf łączy komórki sąsiednie, a trasa 7–8–9–10–14–15 przechodzi przez kolejne komórki.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 47
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-019",
+    "topic": "Nawigacja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "W modelu grafowym pomieszczenia to {0} i przejścia, a przejście to relacja {1}. W mapie hybrydowej opartej o model grafowy rodzaje krawędzi to {2} i przejścia. Każde pomieszczenie ma m.in. funkcję, listę ścian, {3} i obiekty.",
+    "blanks": [
+      {
+        "options": [
+          "ściany",
+          "landmarki",
+          "komórki rastra"
+        ],
+        "answer": "ściany"
+      },
+      {
+        "options": [
+          "dostępności",
+          "sąsiedztwa",
+          "widoczności"
+        ],
+        "answer": "dostępności"
+      },
+      {
+        "options": [
+          "pomieszczenia",
+          "drzwi",
+          "korytarze"
+        ],
+        "answer": "pomieszczenia"
+      },
+      {
+        "options": [
+          "elementy charakterystyczne",
+          "macierz kowariancji",
+          "wartości wavefront"
+        ],
+        "answer": "elementy charakterystyczne"
+      }
+    ],
+    "explanation": "Slajd „Model grafowy”: pomieszczenia to ściany i przejścia, przejście to relacja dostępności. Slajd „Mapa hybrydowa”: rodzaje krawędzi to pomieszczenia i przejścia, a pomieszczenie ma funkcję, listę ścian, elementy charakterystyczne, obiekty.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 51
+      },
+      {
+        "doc": "W05",
+        "page": 54
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-020",
+    "topic": "Nawigacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Na grafie topologicznym linia ciągła oznacza <i>accessible</i>, a przerywana <i>adjacent</i>. Jaka relacja łączy Room A z Corridor?",
+    "image": "W05/p048",
+    "options": [
+      "Tylko adjacent: pomieszczenia sąsiadują, ale nie ma między nimi przejścia",
+      "Tylko accessible",
+      "Accessible i adjacent",
+      "Żadna"
+    ],
+    "answer": 0,
+    "explanation": "Między Room A a Corridor jest tylko linia przerywana. Do Room A wchodzi się przez Room B, dlatego para Room A–Room B ma obie relacje. Mapa topologiczna opisuje relacje, nie odległości.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 48
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-021",
+    "topic": "Nawigacja",
+    "type": "order",
+    "points": 1,
+    "prompt": "Ułóż kroki algorytmu generowania mapy topologicznej z mapy ścian.",
+    "orderLabel": "od pierwszego do ostatniego",
+    "items": [
+      "Przedłuż każdą ścianę do pierwszego przecięcia",
+      "Usuń duplikaty",
+      "Pogrupuj ściany według sąsiedztwa",
+      "Połącz niepotrzebnie podzielone obszary"
+    ],
+    "explanation": "Kolejność ze slajdu „Generowanie map topologicznych”. Wynikiem jest podział planu na prostokątne obszary, czyli pomieszczenia.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 49
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-022",
+    "topic": "Nawigacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Wykład pokazuje dwa modele grafowe tego samego planu i mówi: „Można to zrobić dobrze lub lepiej”. Który jest lepszy?",
+    "options": [
+      "Węzły przy przejściach (po obu stronach drzwi), krawędzie wewnątrz pomieszczeń i przez drzwi",
+      "Jeden węzeł w środku każdego pomieszczenia",
+      "Węzeł w każdej komórce rastra",
+      "Węzeł w każdym narożniku ściany"
+    ],
+    "answer": 0,
+    "explanation": "Graf „środki pomieszczeń” jest na slajdzie przekreślony. Lepszy graf ma węzły przy drzwiach; z niego korzysta też mapa hybrydowa, w której krawędzie to pomieszczenia i przejścia.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 51
+      },
+      {
+        "doc": "W05",
+        "page": 52
+      },
+      {
+        "doc": "W05",
+        "page": 54
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-023",
+    "topic": "Lokalizacja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Lokalizacja to ustalanie {0} robota w {1} mapie. Lokalizacja {2} śledzi pozycję na podstawie odczytów z sensorów, poprzedniej pozycji i poprzedniego sterowania. Lokalizacja {3} ustala pozycję tylko na podstawie odczytów z sensorów.",
+    "blanks": [
+      {
+        "options": [
+          "pozycji i orientacji",
+          "prędkości i przyspieszenia",
+          "celu i trasy"
+        ],
+        "answer": "pozycji i orientacji"
+      },
+      {
+        "options": [
+          "znanej",
+          "nieznanej",
+          "budowanej na bieżąco"
+        ],
+        "answer": "znanej"
+      },
+      {
+        "options": [
+          "lokalna",
+          "globalna"
+        ],
+        "answer": "lokalna"
+      },
+      {
+        "options": [
+          "lokalna",
+          "globalna"
+        ],
+        "answer": "globalna"
+      }
+    ],
+    "explanation": "Definicja ze slajdu „Lokalizacja”. Gdy mapa jest nieznana i budowana na bieżąco, mamy już problem SLAM.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 57
+      },
+      {
+        "doc": "W05",
+        "page": 123
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-024",
+    "topic": "Lokalizacja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Robot stoi przed drzwiami. Wiadomo, że $P(\\mathit{open}) = 0.4$. Detektor drzwi zwrócił pomiar $z$, dla którego $P(z\\mid\\mathit{open}) = 0.7$ i $P(z\\mid\\neg\\mathit{open}) = 0.2$. Oblicz $P(\\mathit{open}\\mid z)$.",
+    "answer": 0.7,
+    "tolerance": 0.01,
+    "unit": "",
+    "explanation": "Reguła Bayesa z mianownikiem z prawdopodobieństwa całkowitego: $P(\\mathit{open}\\mid z)=\\frac{0.7\\cdot0.4}{0.7\\cdot0.4+0.2\\cdot0.6}=\\frac{0.28}{0.40}=0.7$. Pomiar podniósł prawdopodobieństwo z 0.4 do 0.7.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 62
+      },
+      {
+        "doc": "W05",
+        "page": 63
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-025",
+    "topic": "Lokalizacja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Po pierwszym pomiarze $P(\\mathit{open}\\mid z_1)=0.7$. Drugi pomiar $z_2$ ma $P(z_2\\mid\\mathit{open})=0.3$ i $P(z_2\\mid\\neg\\mathit{open})=0.6$. Pomiary są niezależne przy znanym stanie drzwi. Oblicz $P(\\mathit{open}\\mid z_1,z_2)$ (dokładność 0.01).",
+    "answer": 0.538,
+    "tolerance": 0.01,
+    "unit": "",
+    "explanation": "Rekursywna reguła Bayesa: poprzedni wynik staje się priorem. $\\frac{0.3\\cdot0.7}{0.3\\cdot0.7+0.6\\cdot0.3}=\\frac{0.21}{0.39}\\approx0.54$. Pomiar $z_2$ obniża prawdopodobieństwo, że drzwi są otwarte.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 64
+      },
+      {
+        "doc": "W05",
+        "page": 65
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-026",
+    "topic": "Lokalizacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "We wnioskowaniu o drzwiach potrzebna jest wartość $P(z\\mid\\mathit{open})$. Skąd ją wziąć?",
+    "options": [
+      "Z modelu sensora, czyli ze znanego rozkładu błędu sensora",
+      "Z mapy topologicznej budynku",
+      "Z filtru cząstek po zakończeniu lokalizacji",
+      "Ze stałej normalizującej η"
+    ],
+    "answer": 0,
+    "explanation": "Slajd „Modele sensorów”: jeśli znamy rozkład błędu sensora, możemy wyznaczyć prawdopodobieństwo określonego odczytu w określonej sytuacji, np. zmierzenia danej odległości w danym miejscu mapy.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 66
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-027",
+    "topic": "Lokalizacja",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj człon reguły Bayesa $f(x\\mid d)=\\frac{f(d\\mid x)\\,f(x)}{f(d)}$ do jego znaczenia w lokalizacji.",
+    "pairs": [
+      [
+        "prior",
+        "Poprzedni rozkład prawdopodobieństwa lokalizacji"
+      ],
+      [
+        "likelihood",
+        "Prawdopodobieństwo zaobserwowania zmierzonego pomiaru w lokalizacji robota"
+      ],
+      [
+        "posterior",
+        "Nowy rozkład prawdopodobieństwa lokalizacji po kolejnym pomiarze"
+      ],
+      [
+        "evidence",
+        "Stała skalująca wynik do PDF"
+      ]
+    ],
+    "distractors": [
+      "Wariancja szumu procesu",
+      "Macierz zmiany stanu"
+    ],
+    "explanation": "Opisy pochodzą z dymków na slajdzie: posterior = likelihood × prior / evidence. Evidence to $\\alpha=\\int P(d\\mid x)P(x)\\,dx$.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 74
+      },
+      {
+        "doc": "W05",
+        "page": 75
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-028",
+    "topic": "Lokalizacja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące elementy.",
+    "text": "Rekursywna reguła Bayesa zakłada, że pomiar $z_n$ {0}. Wtedy $P(x\\mid z_1,\\ldots,z_n)=\\eta\\cdot$ {1} $\\cdot P(x\\mid z_1,\\ldots,z_{n-1})$, gdzie $\\eta$ to {2}.",
+    "blanks": [
+      {
+        "options": [
+          "nie zależy od wcześniejszych pomiarów (przy znanym x)",
+          "jest zawsze dokładny",
+          "ma rozkład jednostajny"
+        ],
+        "answer": "nie zależy od wcześniejszych pomiarów (przy znanym x)"
+      },
+      {
+        "options": [
+          "P(zₙ | x)",
+          "P(x | zₙ)",
+          "P(zₙ)"
+        ],
+        "answer": "P(zₙ | x)"
+      },
+      {
+        "options": [
+          "stała normalizująca",
+          "wzmocnienie Kalmana",
+          "wariancja pomiaru"
+        ],
+        "answer": "stała normalizująca"
+      }
+    ],
+    "explanation": "Przy niezależności pomiarów nowy posterior to likelihood nowego pomiaru razy poprzedni posterior, przeskalowane przez η. Rozpisane do końca daje $\\eta_{1\\ldots n}\\prod_i P(z_i\\mid x)P(x)$.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 64
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-029",
+    "topic": "Lokalizacja",
+    "type": "numeric",
+    "points": 1,
+    "prompt": "Robot stoi w miejscu i 4 razy mierzy odległość od znanej ściany. Każdy pomiar ma błąd o rozkładzie normalnym z odchyleniem standardowym $\\sigma = 0.2$ m. Jakie jest odchylenie standardowe oszacowania położenia po wszystkich 4 pomiarach?",
+    "answer": 0.1,
+    "tolerance": 0.005,
+    "unit": "m",
+    "explanation": "Po $n$ pomiarach rozkład ma średnią z pomiarów i wariancję $\\sigma^2/n$. Tu $0.04/4=0.01\\ \\mathrm{m^2}$, więc odchylenie wynosi $0.1$ m. Wariancja niezmiennie maleje.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 78
+      },
+      {
+        "doc": "W05",
+        "page": 79
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-030",
+    "topic": "Lokalizacja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Dwa niezależne oszacowania położenia robota: $N(3.0\\ \\mathrm{m},\\ 0.04\\ \\mathrm{m^2})$ i $N(3.6\\ \\mathrm{m},\\ 0.08\\ \\mathrm{m^2})$. Iloczyn tych rozkładów (po normalizacji) jest rozkładem normalnym. Ile wynosi jego wartość oczekiwana?",
+    "answer": 3.2,
+    "tolerance": 0.01,
+    "unit": "m",
+    "explanation": "$\\mu_{fg}=\\frac{\\mu_f\\sigma_g^2+\\mu_g\\sigma_f^2}{\\sigma_f^2+\\sigma_g^2}=\\frac{3.0\\cdot0.08+3.6\\cdot0.04}{0.12}=3.2$ m. Wynik leży bliżej oszacowania o mniejszej wariancji. Wariancja wyniku: $\\frac{0.04\\cdot0.08}{0.12}\\approx0.027\\ \\mathrm{m^2}$.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 77
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-031",
+    "topic": "Lokalizacja",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Zaznacz wszystkie poprawne zdania o iloczynie dwóch rozkładów normalnych f i g (po normalizacji).",
+    "options": [
+      "Wynik jest rozkładem normalnym",
+      "Średnia wyniku leży bliżej średniej rozkładu o mniejszej wariancji",
+      "Wariancja wyniku jest mniejsza od mniejszej z wariancji f i g",
+      "Wariancja wyniku to suma wariancji f i g",
+      "Średnia wyniku to zawsze średnia arytmetyczna średnich f i g"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "„Matemagia rozkładu normalnego”: średnia jest ważona wariancjami, a $\\sigma_{fg}^2=\\frac{\\sigma_f^2\\sigma_g^2}{\\sigma_f^2+\\sigma_g^2}$. Suma wariancji pojawia się w kroku predykcji, nie przy łączeniu pomiarów. Średnia arytmetyczna wychodzi tylko przy równych wariancjach.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 77
+      },
+      {
+        "doc": "W05",
+        "page": 78
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-032",
+    "topic": "Lokalizacja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Gdy robot się przemieszcza, błąd jego lokalizacji {0}. Gdy obserwuje znany element mapy, błąd {1}. W kroku predykcji wariancje {2}. W kroku korekty {3} wariancji się sumują.",
+    "blanks": [
+      {
+        "options": [
+          "rośnie",
+          "maleje",
+          "się nie zmienia"
+        ],
+        "answer": "rośnie"
+      },
+      {
+        "options": [
+          "rośnie",
+          "maleje",
+          "się nie zmienia"
+        ],
+        "answer": "maleje"
+      },
+      {
+        "options": [
+          "się sumują",
+          "się mnożą",
+          "się odejmują"
+        ],
+        "answer": "się sumują"
+      },
+      {
+        "options": [
+          "odwrotności",
+          "pierwiastki",
+          "kwadraty"
+        ],
+        "answer": "odwrotności"
+      }
+    ],
+    "explanation": "Predykcja: $\\sigma_{t+1}^2=\\sigma_t^2+\\sigma_x^2$. Korekta: $\\frac{1}{\\sigma_{t+2}^2}=\\frac{1}{\\sigma_d^2}+\\frac{1}{\\sigma_{t+1}^2}$. Ruch zwiększa niepewność, pomiar znanego elementu ją zmniejsza.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 80
+      },
+      {
+        "doc": "W05",
+        "page": 82
+      },
+      {
+        "doc": "W05",
+        "page": 85
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-033",
+    "topic": "Lokalizacja",
+    "type": "numeric",
+    "points": 1,
+    "prompt": "Położenie robota ma rozkład normalny z odchyleniem standardowym 3 cm. Robot przejeżdża $\\Delta x$, a niepewność przemieszczenia ma rozkład $N(0,\\sigma_x^2)$ z $\\sigma_x = 4$ cm. Jakie jest odchylenie standardowe położenia po ruchu (przed jakimkolwiek pomiarem)?",
+    "answer": 5,
+    "tolerance": 0.05,
+    "unit": "cm",
+    "explanation": "W kroku predykcji wariancje się sumują: $\\sigma_{t+1}^2=3^2+4^2=25\\ \\mathrm{cm^2}$, więc $\\sigma_{t+1}=5$ cm. Średnia przesuwa się o $\\Delta x$.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 81
+      },
+      {
+        "doc": "W05",
+        "page": 82
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-034",
+    "topic": "Lokalizacja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Po predykcji położenie robota to $N(2.00\\ \\mathrm{m},\\ 0.09\\ \\mathrm{m^2})$. Ściana stoi w $x_m = 5.00$ m. Robot mierzy odległość do ściany $d = 2.80$ m z wariancją $\\sigma_d^2 = 0.03\\ \\mathrm{m^2}$. Oblicz położenie po korekcie.",
+    "answer": 2.15,
+    "tolerance": 0.01,
+    "unit": "m",
+    "explanation": "Pomiar wskazuje położenie $x_m-d=2.20$ m. Korekta to średnia ważona wariancjami: $\\frac{0.03\\cdot2.00+0.09\\cdot2.20}{0.03+0.09}=2.15$ m. Równoważnie $K=\\frac{0.09}{0.12}=0.75$ i $2.00+0.75\\cdot0.20=2.15$ m. Nowa wariancja: $\\left(\\frac{1}{0.03}+\\frac{1}{0.09}\\right)^{-1}=0.0225\\ \\mathrm{m^2}$.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 84
+      },
+      {
+        "doc": "W05",
+        "page": 85
+      },
+      {
+        "doc": "W05",
+        "page": 86
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-035",
+    "topic": "Lokalizacja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Równania filtru Kalmana 1D w notacji kalmanfilter.net. Predykcja stanu $\\hat{x}_{n,n-1}=10.0$ m, jej niepewność $p_{n,n-1}=4\\ \\mathrm{m^2}$. Pomiar $z_n=12.0$ m ma niepewność $r_n=1\\ \\mathrm{m^2}$. Oblicz $\\hat{x}_{n,n}$.",
+    "answer": 11.6,
+    "tolerance": 0.01,
+    "unit": "m",
+    "explanation": "$K_n=\\frac{p_{n,n-1}}{p_{n,n-1}+r_n}=\\frac{4}{5}=0.8$. $\\hat{x}_{n,n}=\\hat{x}_{n,n-1}+K_n(z_n-\\hat{x}_{n,n-1})=10+0.8\\cdot2=11.6$ m. Niepewność: $p_{n,n}=(1-K_n)p_{n,n-1}=0.8\\ \\mathrm{m^2}$.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 90
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-036",
+    "topic": "Lokalizacja",
+    "type": "self",
+    "points": 2,
+    "prompt": "Narysuj ogólny schemat działania filtru Kalmana (wg kalmanfilter.net): wejścia, bloki wewnątrz filtru, wyjścia i pętlę. Przy każdym bloku zapisz, co oblicza w wersji 1D.",
+    "draw": true,
+    "modelAnswer": "<b>Wejścia:</b> INITIALIZE (początkowy stan $\\hat{x}_{0,0}$ i jego niepewność $p_{0,0}$) oraz MEASURE (zmierzona wartość $z_n$ i niepewność pomiaru $r_n$).<br><b>Wewnątrz filtru:</b><br>1. UPDATE: liczy wzmocnienie $K_n=\\frac{p_{n,n-1}}{p_{n,n-1}+r_n}$, nowy stan $\\hat{x}_{n,n}=\\hat{x}_{n,n-1}+K_n(z_n-\\hat{x}_{n,n-1})$ i niepewność $p_{n,n}=(1-K_n)p_{n,n-1}$.<br>2. PREDICT: z modelu dynamiki liczy $\\hat{x}_{n+1,n}$ (np. stała prędkość: $\\hat{x}_{n+1,n}=\\hat{x}_{n,n}+\\Delta t\\,\\dot{\\hat{x}}_{n,n}$) i $p_{n+1,n}=p_{n,n}+q_n$.<br>3. Unit Delay ($n\\to n-1$): predykcja wraca do UPDATE w następnym kroku.<br><b>Wyjścia (z UPDATE):</b> estymata stanu i jej niepewność.<br>INITIALIZE wchodzi do PREDICT tylko raz, na starcie.",
+    "refImages": [
+      "W05/p088",
+      "W05/p089",
+      "W05/p090"
+    ],
+    "explanation": "Schemat z kalmanfilter.net pokazany na wykładzie w trzech wersjach: ogólnej, z krokami i z równaniami.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 88
+      },
+      {
+        "doc": "W05",
+        "page": 89
+      },
+      {
+        "doc": "W05",
+        "page": 90
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-037",
+    "topic": "Lokalizacja",
+    "type": "match",
+    "points": 3,
+    "prompt": "Dopasuj symbol z równań wielowymiarowego filtru Kalmana do jego znaczenia.",
+    "pairs": [
+      [
+        "F",
+        "Macierz zmiany stanu"
+      ],
+      [
+        "G",
+        "Macierz przeliczająca sterowanie na zmianę stanu"
+      ],
+      [
+        "P",
+        "Macierz kowariancji (niepewność estymaty)"
+      ],
+      [
+        "Q",
+        "Diagonalna macierz niepewności wykonania sterowania"
+      ],
+      [
+        "H",
+        "Macierz obserwacji: przekształca stan w odczyt (model sensorów)"
+      ],
+      [
+        "R",
+        "Diagonalna macierz niepewności pomiaru"
+      ],
+      [
+        "K",
+        "Wzmocnienie Kalmana (Kalman Gain)"
+      ]
+    ],
+    "distractors": [
+      "Wektor sterowania",
+      "Macierz sąsiedztwa grafu"
+    ],
+    "explanation": "Objaśnienia ze slajdów o wielowymiarowym filtrze: $\\hat{x}_{n+1,n}=F\\hat{x}_{n,n}+Gu_n$, $P_{n+1,n}=FP_{n,n}F^T+Q$, $K_n=P_{n,n-1}H^T(HP_{n,n-1}H^T+R_n)^{-1}$.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 92
+      },
+      {
+        "doc": "W05",
+        "page": 93
+      },
+      {
+        "doc": "W05",
+        "page": 94
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-038",
+    "topic": "Lokalizacja",
+    "type": "order",
+    "points": 2,
+    "prompt": "Ułóż równania wielowymiarowego filtru Kalmana w kolejności wykonywania, zaczynając od chwili po podaniu estymaty początkowej $\\hat{x}_{0,0}, P_{0,0}$.",
+    "orderLabel": "od pierwszego do ostatniego",
+    "items": [
+      "$\\hat{x}_{n+1,n}=F\\hat{x}_{n,n}+Gu_n$",
+      "$P_{n+1,n}=FP_{n,n}F^T+Q$",
+      "$K_n=P_{n,n-1}H^T(HP_{n,n-1}H^T+R_n)^{-1}$",
+      "$\\hat{x}_{n,n}=\\hat{x}_{n,n-1}+K_n(z_n-H\\hat{x}_{n,n-1})$",
+      "$P_{n,n}=(I-K_nH)P_{n,n-1}(I-K_nH)^T+K_nR_nK_n^T$"
+    ],
+    "explanation": "Estymata początkowa wchodzi do Time Update (Predict): ekstrapolacja stanu, potem niepewności. Potem Measurement Update (Correct): wzmocnienie Kalmana, aktualizacja stanu pomiarem, aktualizacja niepewności. Cykl się powtarza.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 91
+      },
+      {
+        "doc": "W05",
+        "page": 95
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-039",
+    "topic": "Lokalizacja",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Które obserwacje z wykładu pokazują, że założenie rozkładu normalnego bywa błędne? Zaznacz wszystkie poprawne.",
+    "options": [
+      "Czujnik odległości ustawiony 300 cm od przeszkody często zwraca wartość maksymalną, a reszta odczytów jest szeroko rozrzucona",
+      "Chmura możliwych położeń po ruchu po łuku jest wygięta wzdłuż łuku",
+      "W lokalizacji globalnej rozkład położenia ma kilka maksimów",
+      "Po kolejnych pomiarach wariancja maleje",
+      "W predykcji wariancje się sumują"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Slajdy „Ograniczenia filtru Kalmana” pokazują nienormalne odczyty sensora i niegaussowskie chmury po ruchu. Lokalizacja globalna daje rozkład wielomodalny. Malejąca wariancja i suma wariancji to wnioski właśnie z założenia normalności.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 96
+      },
+      {
+        "doc": "W05",
+        "page": 97
+      },
+      {
+        "doc": "W05",
+        "page": 101
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-040",
+    "topic": "Lokalizacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Lokalizacja globalna daje wiele hipotez i złożony PDF. Którą metodę wykład stosuje w tej sytuacji?",
+    "options": [
+      "Filtr cząstek",
+      "Jednowymiarowy filtr Kalmana",
+      "Extended Kalman Filter",
+      "Unscented Kalman Filter"
+    ],
+    "answer": 0,
+    "explanation": "Slajd „Lokalizacja globalna: filtr cząstek” następuje po przykładzie z wieloma hipotezami. Filtr Kalmana zakłada rozkład normalny, a EKF i UKF wykład opisuje jako warianty dla modeli nieliniowych.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 100
+      },
+      {
+        "doc": "W05",
+        "page": 101
+      },
+      {
+        "doc": "W05",
+        "page": 102
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-041",
+    "topic": "Lokalizacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "W drugim wierszu rysunku robot wykrył drzwi. Dlaczego rozkład położenia ma trzy maksima?",
+    "image": "W05/p101",
+    "options": [
+      "W korytarzu są trzy drzwi i każde pasuje do tego pomiaru",
+      "Robot wykonał trzy pomiary",
+      "Filtr Kalmana zawsze daje trzy hipotezy",
+      "Robot przejechał trzy metry"
+    ],
+    "answer": 0,
+    "explanation": "Robot zna mapę (trzy drzwi), ale nie wie, przy których stoi. Pomiar „widzę drzwi” jest tak samo prawdopodobny przy każdych drzwiach. Dopiero ruch i kolejne wykrycie drzwi zostawiają jedno wyraźne maksimum.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 101
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-042",
+    "topic": "Lokalizacja",
+    "type": "order",
+    "points": 2,
+    "prompt": "Ułóż kroki filtru cząstek (Monte Carlo Localization) w kolejności z wykładu.",
+    "orderLabel": "od pierwszego do ostatniego",
+    "items": [
+      "Wylosuj nowe hipotezy lokalizacji robota",
+      "Wykonaj odczyt",
+      "Oblicz prawdopodobieństwo każdej z możliwych lokalizacji",
+      "Usuń lokalizacje niemożliwe (poniżej progu)",
+      "Przemieść hipotezy zgodnie z modelem ruchu"
+    ],
+    "explanation": "Kroki ze slajdu „Lokalizacja globalna: filtr cząstek”, powtórzone przy MCL. Najbardziej prawdopodobna hipoteza jest bieżącą lokalizacją robota.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 102
+      },
+      {
+        "doc": "W05",
+        "page": 120
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-043",
+    "topic": "Lokalizacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Obraz pochodzi z animacji metody lokalizacji na mapie zajętości budynku. Co przedstawiają czerwone punkty?",
+    "image": "W05/p105",
+    "options": [
+      "Hipotezy położenia robota (cząstki)",
+      "Landmarki wykryte przez kamerę",
+      "Komórki zajęte przez przeszkody",
+      "Kolejne pozycje robota zapisane przez odometrię"
+    ],
+    "answer": 0,
+    "explanation": "To Monte Carlo Localization (CMU). Na początku cząstki są rozsiane po całej wolnej przestrzeni. Po kolejnych skanach i usunięciu słabych hipotez tworzą skupiska, aż zostaje jedno w miejscu robota.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 103
+      },
+      {
+        "doc": "W05",
+        "page": 105
+      },
+      {
+        "doc": "W05",
+        "page": 109
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-044",
+    "topic": "Lokalizacja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "W MCL kroki „wykonaj odczyt” i „oblicz prawdopodobieństwo” to {0} stanu. Krok „przemieść hipotezy zgodnie z modelem ruchu” to {1} stanu. Dlatego MCL też jest filtrem {2}.",
+    "blanks": [
+      {
+        "options": [
+          "korekta",
+          "predykcja",
+          "inicjalizacja"
+        ],
+        "answer": "korekta"
+      },
+      {
+        "options": [
+          "korekta",
+          "predykcja",
+          "inicjalizacja"
+        ],
+        "answer": "predykcja"
+      },
+      {
+        "options": [
+          "bayesowskim",
+          "Kalmana",
+          "medianowym"
+        ],
+        "answer": "bayesowskim"
+      }
+    ],
+    "explanation": "Slajd „To też jest filtr Bayesowski!”: korekta stanu na podstawie odczytu i predykcja stanu na podstawie sterowania, w pętli. Ten sam schemat ma filtr Kalmana.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 99
+      },
+      {
+        "doc": "W05",
+        "page": 121
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-045",
+    "topic": "Lokalizacja",
+    "type": "cloze-drag",
+    "points": 3,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "Filtr Kalmana zakłada {0} rozkład błędów. Dla modeli nieliniowych stosuje się wersję rozszerzoną, czyli {1}, albo wersję unscented, czyli {2}. Rozkład z wieloma hipotezami w lokalizacji {3} reprezentuje się za pomocą {4}.",
+    "answers": [
+      "normalny",
+      "EKF",
+      "UKF",
+      "globalnej",
+      "filtru cząstek"
+    ],
+    "distractors": [
+      "jednostajny",
+      "Poissona",
+      "lokalnej",
+      "wavefrontu",
+      "algorytmu A*"
+    ],
+    "explanation": "Założenie normalności leży u podstaw filtru Kalmana. Inne filtry bayesowskie z wykładu: Extended Kalman Filter, Unscented Kalman Filter i filtr cząstek, który służy do lokalizacji globalnej.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 96
+      },
+      {
+        "doc": "W05",
+        "page": 100
+      },
+      {
+        "doc": "W05",
+        "page": 102
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-046",
+    "topic": "Lokalizacja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Rozwiń skróty: wpisz brakujące słowa po angielsku.",
+    "text": "SLAM: {0} Localization and {1}. MCL: {2} Localization. EKF: {3} Kalman Filter.",
+    "explanation": "SLAM to jednoczesna lokalizacja i budowa mapy. MCL to lokalizacja filtrem cząstek. EKF to rozszerzony filtr Kalmana dla modeli nieliniowych.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 100
+      },
+      {
+        "doc": "W05",
+        "page": 120
+      },
+      {
+        "doc": "W05",
+        "page": 123
+      }
+    ],
+    "blanks": [
+      {
+        "options": [
+          "Simultaneous",
+          "Sequential",
+          "Stochastic",
+          "Sensor-based"
+        ],
+        "answer": "Simultaneous"
+      },
+      {
+        "options": [
+          "Mapping",
+          "Motion",
+          "Matching",
+          "Modeling"
+        ],
+        "answer": "Mapping"
+      },
+      {
+        "options": [
+          "Monte Carlo",
+          "Markov",
+          "Multi-Hypothesis",
+          "Map-based"
+        ],
+        "answer": "Monte Carlo"
+      },
+      {
+        "options": [
+          "Extended",
+          "Ensemble",
+          "Exact",
+          "Enhanced"
+        ],
+        "answer": "Extended"
+      }
+    ],
+    "shuffleOptions": true
+  },
+  {
+    "id": "gen-nav-047",
+    "topic": "Lokalizacja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Dlaczego powrót do wcześniej widzianego znacznika (zamknięcie pętli) zmniejsza niepewność całej mapy w SLAM?",
+    "options": [
+      "Błąd położenia robota jest skorelowany z błędami mapy, więc korekta pozycji robota poprawia też wcześniej dodane znaczniki",
+      "Robot wraca do punktu startu, gdzie GPS daje dokładną pozycję",
+      "Odometria przestaje się mylić po pierwszym okrążeniu",
+      "Zamknięcie pętli usuwa z mapy znaczniki o dużej niepewności"
+    ],
+    "answer": 0,
+    "explanation": "W SLAM ścieżka i mapa są nieznane, a ich błędy są skorelowane. Pierwszy znacznik ma małą niepewność, więc jego ponowne rozpoznanie koryguje pozycję robota, a przez korelację także znaczniki dodane po drodze.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 124
+      },
+      {
+        "doc": "W05",
+        "page": 128
+      },
+      {
+        "doc": "W05",
+        "page": 129
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-048",
+    "topic": "Lokalizacja",
+    "type": "order",
+    "points": 2,
+    "prompt": "Ułóż etapy algorytmu SLAM z wykładu. Zacznij od przemieszczenia, skończ na gałęzi, która buduje mapę.",
+    "orderLabel": "od pierwszego do ostatniego",
+    "items": [
+      "Przemieszczenie",
+      "Zmiana pozycji",
+      "Czujniki",
+      "Ekstrakcja cech",
+      "Dopasowanie cech",
+      "Korekta pozycji i mapy",
+      "Zamykanie pętli",
+      "Budowanie mapy"
+    ],
+    "explanation": "Schemat „Etapy algorytmu SLAM”. Po korekcie pozycji i mapy algorytm albo wraca do przemieszczenia, albo zamyka pętlę i buduje mapę, a potem wraca do przemieszczenia.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 130
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-049",
+    "topic": "Lokalizacja",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj wariant SLAM do opisu.",
+    "pairs": [
+      [
+        "EKF-SLAM",
+        "Stan to pozycja robota i wszystkich znaczników z jedną macierzą kowariancji. Złożoność kwadratowa."
+      ],
+      [
+        "FastSLAM",
+        "Cząstki to hipotezy trajektorii. Każdy landmark w każdej trajektorii ma osobny EKF."
+      ],
+      [
+        "GraphSLAM",
+        "Pozycje to węzły, pomiary to krawędzie. Optymalizacja minimalizuje sumę błędów wszystkich pomiarów."
+      ]
+    ],
+    "distractors": [
+      "Cząstki to hipotezy położenia w znanej, gotowej mapie.",
+      "Fala rozchodzi się od celu i numeruje komórki."
+    ],
+    "explanation": "Opisy ze slajdów o EKF-SLAM, FastSLAM i GraphSLAM. Dystraktory opisują MCL (mapa znana) i Wavefront.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 133
+      },
+      {
+        "doc": "W05",
+        "page": 134
+      },
+      {
+        "doc": "W05",
+        "page": 135
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-050",
+    "topic": "Lokalizacja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "EKF-SLAM na płaszczyźnie: robot ma pozycję $(x, y, \\theta)$, a każdy z 15 znaczników ma położenie $(m_x, m_y)$. Ile elementów ma macierz kowariancji Σ całego stanu?",
+    "answer": 1089,
+    "tolerance": 0,
+    "unit": "",
+    "explanation": "Wektor stanu ma $3+2\\cdot15=33$ elementy, więc Σ ma wymiar $33\\times33=1089$ elementów. Rozmiar rośnie kwadratowo z liczbą znaczników, dlatego EKF-SLAM ogranicza wielkość środowiska.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 133
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-051",
+    "topic": "Lokalizacja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Rodzaj cech w SLAM zależy od czujników. Z lidaru wyodrębnia się np. {0}, a w obrazie z kamery szuka się obiektów podobnych wizualnie metodami takimi jak {1}. Problem SLAM uważa się za {2}. Dokładność mapy i lokalizacji zmierza do nieskończoności przy liczbie pomiarów zmierzającej do nieskończoności, a dokładność pomiarów {3}. Kluczowe jest poprawne {4}.",
+    "blanks": [
+      {
+        "options": [
+          "ściany i ich narożniki",
+          "kolory pikseli",
+          "wartości heurystyki"
+        ],
+        "answer": "ściany i ich narożniki"
+      },
+      {
+        "options": [
+          "SIFT, SURF",
+          "BFS, A*",
+          "EKF, UKF"
+        ],
+        "answer": "SIFT, SURF"
+      },
+      {
+        "options": [
+          "rozwiązany",
+          "nierozwiązywalny",
+          "otwarty"
+        ],
+        "answer": "rozwiązany"
+      },
+      {
+        "options": [
+          "nie ma znaczenia",
+          "decyduje o zbieżności",
+          "musi rosnąć z czasem"
+        ],
+        "answer": "nie ma znaczenia"
+      },
+      {
+        "options": [
+          "identyfikowanie znaczników",
+          "strojenie macierzy Q",
+          "losowanie cząstek"
+        ],
+        "answer": "identyfikowanie znaczników"
+      }
+    ],
+    "explanation": "Slajdy o ekstrakcji cech i podsumowanie SLAM. Pozostałym wyzwaniem jest kompromis między wydajnością a jakością algorytmów.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 131
+      },
+      {
+        "doc": "W05",
+        "page": 136
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-052",
+    "topic": "Laby",
+    "type": "single",
+    "points": 1,
+    "prompt": "Na laboratorium z robotem JetRacer Pro (L17) przed zajęciami trzeba było poznać idee dwóch algorytmów SLAM. Których?",
+    "options": [
+      "EKF SLAM i Graph SLAM",
+      "FastSLAM i MCL",
+      "Wavefront i A*",
+      "UKF i filtr medianowy"
+    ],
+    "answer": 0,
+    "explanation": "Konspekt L17 odsyła do filmów o EKF SLAM (pierwsze 15 minut) i Graph SLAM. Robot jeździ po torze z markerów w kształcie okręgu o średnicy ok. 1,5 m.",
+    "refs": [
+      {
+        "doc": "L17",
+        "page": 1
+      },
+      {
+        "doc": "L17",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-053",
+    "topic": "Laby",
+    "type": "match",
+    "points": 2,
+    "prompt": "Laboratorium z robotem OmniDrive (L18) wyróżnia trzy rodzaje błędów pomiaru. Dopasuj błąd do sposobu radzenia sobie z nim.",
+    "pairs": [
+      [
+        "Błąd systematyczny (bias)",
+        "Jednorazowa kalibracja: odjęcie offsetu"
+      ],
+      [
+        "Szum losowy",
+        "Filtracja; w filtrze Kalmana opisuje go wariancja R"
+      ],
+      [
+        "Pomiary odstające (outliers)",
+        "Wykrycie i odrzucenie przed fuzją (bramkowanie innowacji)"
+      ]
+    ],
+    "distractors": [
+      "Zwiększenie liczby cząstek",
+      "Zamknięcie pętli w SLAM"
+    ],
+    "explanation": "Konspekt L18: bias to stałe przesunięcie (np. odległość montażowa czujnika od środka), szum ma rozkład $N(0,\\sigma^2)$, a outliery to błędy grube, np. brak echa albo refleks.",
+    "refs": [
+      {
+        "doc": "L18",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-054",
+    "topic": "Laby",
+    "type": "single",
+    "points": 1,
+    "prompt": "Po co na laboratorium L18 łączy się odometrię z pomiarem odległości od ściany w filtrze Kalmana?",
+    "options": [
+      "Odometria jest płynna, ale dryfuje; dalmierz nie dryfuje, ale jest zaszumiony; filtr łączy zalety obu",
+      "Odometria jest dokładniejsza od dalmierza, więc dalmierz tylko ją potwierdza",
+      "Dalmierz działa tylko podczas obrotu robota",
+      "Filtr Kalmana zastępuje kalibrację enkoderów"
+    ],
+    "answer": 0,
+    "explanation": "Konspekt L18: odometria działa w pętli otwartej i ma narastający dryf. Czujnik odległości daje pomiar bezwzględny, ale z szumem i zakłóceniami. Filtr Kalmana daje optymalną estymatę i jej wariancję.",
+    "refs": [
+      {
+        "doc": "L18",
+        "page": 2
+      },
+      {
+        "doc": "L18",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-055",
+    "topic": "Laby",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące symbole i słowa (filtr Kalmana 1D z L18).",
+    "text": "Predykcja: $\\bar{x}=x+\\Delta x$, $\\bar{P}=P+$ {0}. W korekcie wzmocnienie to $K=\\bar{P}/(\\bar{P}+X)$, gdzie X to {1}. Jeśli $R\\gg\\bar{P}$, to $K\\to$ {2} i filtr podąża za {3}. Każda korekta {4} wariancję.",
+    "blanks": [
+      {
+        "options": [
+          "Q",
+          "R",
+          "K"
+        ],
+        "answer": "Q"
+      },
+      {
+        "options": [
+          "Q",
+          "R",
+          "K"
+        ],
+        "answer": "R"
+      },
+      {
+        "options": [
+          "0",
+          "1",
+          "∞"
+        ],
+        "answer": "0"
+      },
+      {
+        "options": [
+          "odometrią",
+          "pomiarem"
+        ],
+        "answer": "odometrią"
+      },
+      {
+        "options": [
+          "zmniejsza",
+          "zwiększa",
+          "zostawia bez zmian"
+        ],
+        "answer": "zmniejsza"
+      }
+    ],
+    "explanation": "Q to szum procesu (tempo wzrostu niepewności odometrii), R to wariancja szumu pomiaru. Duże R oznacza małe zaufanie do odczytu: $K\\to0$ i $x\\approx\\bar{x}$. Po korekcie $P=(1-K)\\bar{P}<\\bar{P}$.",
+    "refs": [
+      {
+        "doc": "L18",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-056",
+    "topic": "Laby",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Filtr Kalmana 1D z L18. Przed krokiem wariancja estymaty wynosi $P=0.02\\ \\mathrm{m^2}$, szum procesu $Q=0.01\\ \\mathrm{m^2}$, wariancja pomiaru dalmierza $R=0.01\\ \\mathrm{m^2}$. Robot wykonuje predykcję, a potem korektę. Ile wynosi wariancja $P$ po korekcie?",
+    "answer": 0.0075,
+    "tolerance": 0.0002,
+    "unit": "m²",
+    "explanation": "$\\bar{P}=0.02+0.01=0.03$. $K=\\frac{0.03}{0.03+0.01}=0.75$. $P=(1-K)\\bar{P}=0.25\\cdot0.03=0.0075\\ \\mathrm{m^2}$.",
+    "refs": [
+      {
+        "doc": "L18",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-057",
+    "topic": "Planowanie",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Co według wykładu może być stanem w planowaniu trasy? Zaznacz wszystkie poprawne.",
+    "options": [
+      "Komórka mapy rastrowej",
+      "Węzeł grafu widoczności, diagramu Voronoi lub dekompozycji",
+      "Sztuczny znacznik w środowisku",
+      "Pomieszczenie w mapie topologicznej",
+      "Element macierzy kowariancji",
+      "Wzmocnienie Kalmana"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Lista ze slajdu „Stany, przejścia, koszty”: komórki rastra, węzły map hybrydowych, sztuczne znaczniki, znaczniki z mapy zbudowanej algorytmem, pomieszczenia mapy topologicznej.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 140
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-058",
+    "topic": "Planowanie",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Przejścia w grafie stanów oznaczają {0}. W modelu rastrowym komórki mapy to {1}, a przejście do sąsiedniej wolnej komórki ma koszt {2}.",
+    "blanks": [
+      {
+        "options": [
+          "możliwość zmiany stanu, którą robot umie wykonać",
+          "odległość od najbliższej przeszkody",
+          "prawdopodobieństwo zajętości komórki"
+        ],
+        "answer": "możliwość zmiany stanu, którą robot umie wykonać"
+      },
+      {
+        "options": [
+          "stany",
+          "krawędzie",
+          "landmarki"
+        ],
+        "answer": "stany"
+      },
+      {
+        "options": [
+          "1",
+          "0",
+          "∞"
+        ],
+        "answer": "1"
+      }
+    ],
+    "explanation": "Slajdy o modelu rastrowym: wolne komórki stają się węzłami grafu połączonymi z 4 sąsiadami, a przy krawędziach widnieje koszt 1. Przejście to możliwość zmiany stanu: robot „umie” to zrobić.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 141
+      },
+      {
+        "doc": "W05",
+        "page": 143
+      },
+      {
+        "doc": "W05",
+        "page": 144
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-059",
+    "topic": "Planowanie",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Siatka 5×6 (w1–w5 to wiersze od góry, k1–k6 to kolumny od lewej), 4-sąsiedztwo, koszt kroku 1. Przeszkody zajmują komórki k2–k5 w wierszu w2 oraz k2–k5 w wierszu w4. Cel g leży w (w5, k6), start w (w1, k1). Wypełnij siatkę algorytmem Wavefront. Jaka wartość trafi do komórki startowej?",
+    "answer": 9,
+    "tolerance": 0,
+    "unit": "kroków",
+    "explanation": "Fala startuje od celu (0) i co krok dodaje 1 sąsiadom. Wiersz w5 od prawej: 1, 2, 3, 4, 5 (w5,k1). Kolumna k1 w górę: 6 (w4), 7 (w3), 8 (w2), 9 (w1). Górą też wychodzi 9: kolumna k6 w górę 1, 2, 3, 4 (w1,k6), potem wiersz w1 w lewo 5…9. Start ma więc wartość 9.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 145
+      },
+      {
+        "doc": "W05",
+        "page": 147
+      },
+      {
+        "doc": "W05",
+        "page": 148
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-060",
+    "topic": "Planowanie",
+    "type": "single",
+    "points": 1,
+    "prompt": "Algorytm Wavefront wypełnił siatkę wartościami. Jak robot wyznacza z niej trasę ze startu?",
+    "options": [
+      "W każdym kroku przechodzi do sąsiedniej komórki o najmniejszej wartości, aż dojdzie do celu",
+      "Przechodzi do sąsiada o największej wartości",
+      "Jedzie prosto do celu i omija przeszkody regułą Follow-wall",
+      "Losuje sąsiada z prawdopodobieństwem proporcjonalnym do wartości"
+    ],
+    "answer": 0,
+    "explanation": "Fala rozchodzi się od celu, więc wartość komórki to liczba kroków do celu. Na slajdzie sąsiedzi s mają 8, 10 i 10, a najkrótsza droga prowadzi przez komórkę z 8.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 145
+      },
+      {
+        "doc": "W05",
+        "page": 148
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-061",
+    "topic": "Planowanie",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Graf nieskierowany z wagami w metrach: A–B 4, A–C 2, B–C 1, B–D 5, C–D 8, C–E 10, D–E 2, D–F 6, E–F 3. Algorytm Dijkstry szuka najkrótszej drogi z A do F. Jaka jest jej długość?",
+    "answer": 13,
+    "tolerance": 0,
+    "unit": "m",
+    "explanation": "Odległości od A: C = 2, B = 3 (przez C), D = 8 (A–C–B–D), E = 10 (przez D), F = min(8+6, 10+3) = 13. Najkrótsza droga: A–C–B–D–E–F.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 149
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-062",
+    "topic": "Planowanie",
+    "type": "multi",
+    "points": 1,
+    "prompt": "Zaznacz wszystkie poprawne zdania o algorytmie A*.",
+    "options": [
+      "$f(n)=g(n)+h(n)$",
+      "$g(n)$ to koszt dotarcia od startu do węzła n",
+      "$h(n)$ to oszacowanie kosztu dotarcia z n do celu",
+      "Jako następny analizuje węzeł o najmniejszym $f(n)$",
+      "Heurystyka powinna przeszacowywać koszt, żeby szybciej znaleźć cel",
+      "Jako następny analizuje węzeł o największym $g(n)$"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Slajd „Algorytmy A*”: A* przeszukuje graf w kolejności wartości oszacowania i wybiera wierzchołek o minimalnym f(n). Heurystyka musi być optymistyczna, czyli nie może przeszacować kosztu.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 152
+      },
+      {
+        "doc": "W05",
+        "page": 153
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-063",
+    "topic": "Planowanie",
+    "type": "single",
+    "points": 1,
+    "prompt": "Slajd pokazuje kolejne etapy A*. W pierwszym panelu sąsiedzi startu mają f = 5 (lewy) i f = 7 (prawy). Dlaczego w trzecim panelu algorytm zaczyna rozwijać prawą gałąź?",
+    "image": "W05/p155",
+    "options": [
+      "Najmniejsze f po lewej stronie wzrosło do 9, a prawa gałąź ma f = 7",
+      "Lewa gałąź dotarła do przeszkody i A* musi zawrócić",
+      "A* rozwija gałęzie na zmianę, po jednym kroku",
+      "Prawa gałąź ma mniejsze h, czyli leży bliżej celu"
+    ],
+    "answer": 0,
+    "explanation": "A* wybiera węzeł o minimalnym f(n) = g(n) + h(n). W drugim panelu najlepsza lewa komórka ma już f = 9, więc prawy sąsiad startu z f = 7 staje się tańszy, choć jego h = 6 jest większe. Gdy po prawej f rośnie do 11, A* wraca na lewo i w czwartym panelu lewa ścieżka (8, 9, 10) dochodzi do celu.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 152
+      },
+      {
+        "doc": "W05",
+        "page": 155
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-064",
+    "topic": "Planowanie",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa i wyrażenia.",
+    "text": "Heurystyka A* musi być {0}, czyli nie może {1} kosztu dotarcia do celu. Musi też spełniać nierówność $h(n) \\le$ {2}, gdzie $d(n,m)$ to koszt przejścia z n do m.",
+    "blanks": [
+      {
+        "options": [
+          "optymistyczna",
+          "pesymistyczna",
+          "losowa"
+        ],
+        "answer": "optymistyczna"
+      },
+      {
+        "options": [
+          "przeszacować",
+          "niedoszacować",
+          "zmieniać"
+        ],
+        "answer": "przeszacować"
+      },
+      {
+        "options": [
+          "d(n,m) + h(m)",
+          "d(n,m) − h(m)",
+          "h(m)"
+        ],
+        "answer": "d(n,m) + h(m)"
+      }
+    ],
+    "explanation": "Warunki ze slajdu „Heurystyka A*”: heurystyka musi być optymistyczna, czyli nie może przeszacować kosztu dotarcia do celu, i musi spełniać nierówność $h(n) \\le d(n,m) + h(m)$.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 153
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-065",
+    "topic": "Planowanie",
+    "type": "single",
+    "points": 1,
+    "prompt": "Na liście otwartej A* są trzy węzły: P (g = 4, h = 6), R (g = 7, h = 2), S (g = 2, h = 9). Który węzeł A* rozwinie jako następny?",
+    "options": [
+      "R",
+      "P",
+      "S",
+      "Ten, który trafił na listę najwcześniej"
+    ],
+    "answer": 0,
+    "explanation": "f = g + h: P = 10, R = 9, S = 11. A* wybiera węzeł o najmniejszym f, czyli R, choć ma największe g.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 152
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-066",
+    "topic": "Planowanie",
+    "type": "single",
+    "points": 1,
+    "prompt": "Który opis odpowiada definicji algorytmu A* ze slajdu?",
+    "options": [
+      "Algorytm poszukiwania najkrótszej ścieżki w grafie, wykorzystujący funkcję heurystyki, czyli oszacowanie kosztu dotarcia do celu",
+      "Algorytm, który numeruje komórki falą rozchodzącą się od celu",
+      "Algorytm lokalizacji, który losuje hipotezy położenia i usuwa te poniżej progu",
+      "Algorytm, który jedzie do celu, a przy przeszkodzie jedzie wzdłuż niej"
+    ],
+    "answer": 0,
+    "explanation": "Definicja ze slajdu „Algorytmy A*”: przeszukuje graf w kolejności wartości oszacowania i wybiera wierzchołek o minimalnym f(n). Pozostałe opisy to Wavefront, filtr cząstek i Go-and-avoid.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 145
+      },
+      {
+        "doc": "W05",
+        "page": 152
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-067",
+    "topic": "Nawigacja",
+    "type": "self",
+    "points": 2,
+    "prompt": "Narysuj obok siebie pętlę algorytmu behawioralnego i pętlę algorytmu deliberatywnego. Zaznacz, gdzie w pętli deliberatywnej pojawia się model, a gdzie plan.",
+    "draw": true,
+    "modelAnswer": "<b>Behawioralny:</b> see → think → act → (z powrotem do) see.<br><b>Deliberatywny:</b> see → believe → think → act → see.<br>Z kroku <i>believe</i> wychodzi <b>model</b> (aktualizacja modelu środowiska), z kroku <i>think</i> powstaje <b>plan</b>, który trafia do <i>act</i>.",
+    "refImages": [
+      "W05/p005",
+      "W05/p006"
+    ],
+    "explanation": "Algorytm deliberatywny wymaga modelu środowiska, metody jego aktualizacji, algorytmu planowania, oceny planu i wykonania planu. Behawioralny reaguje regułami na bieżący odczyt.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 5
+      },
+      {
+        "doc": "W05",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-068",
+    "topic": "Nawigacja",
+    "type": "self",
+    "points": 2,
+    "prompt": "Między robotem a celem stoi przeszkoda w kształcie litery C, otwarta w stronę robota. Narysuj trasę algorytmu Bug i zaznacz punkt, z którego robot odjeżdża do celu.",
+    "draw": true,
+    "modelAnswer": "Robot jedzie prosto do celu i wjeżdża we wnękę. Przy przeszkodzie jedzie wzdłuż jej krawędzi i <b>okrąża cały obrys</b>, zapamiętując punkt najbliższy celowi. Po powrocie do miejsca pierwszego kontaktu wraca do <b>punktu najbliższego celowi</b> (na zewnętrznej krawędzi od strony celu) i stamtąd jedzie prosto do celu.",
+    "refImages": [
+      "W05/p029"
+    ],
+    "explanation": "Go-and-avoid w tej sytuacji zapętla się we wnęce. Bug dzięki pamięci najbliższego punktu wydostaje się i dojeżdża do celu.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 22
+      },
+      {
+        "doc": "W05",
+        "page": 28
+      },
+      {
+        "doc": "W05",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "gen-nav-069",
+    "topic": "Lokalizacja",
+    "type": "self",
+    "points": 2,
+    "prompt": "Zapisz równania jednowymiarowego filtru Kalmana wyprowadzone na wykładzie z reguły Bayesa (robot mierzy odległość d do ściany w $x_m$). Nazwij oba kroki i powiedz, co dzieje się w każdym z wariancją.",
+    "draw": false,
+    "modelAnswer": "<b>Predykcja</b> (zmiana stanu na podstawie sterowania): $x_{t+1}=x_t+\\Delta x$, $\\sigma_{t+1}^2=\\sigma_t^2+\\sigma_x^2$. Wariancja rośnie.<br><b>Korekta</b> (na podstawie odczytu): $x_{t+2}=\\frac{\\sigma_d^2 x_{t+1}+\\sigma_{t+1}^2(x_m-d)}{\\sigma_d^2+\\sigma_{t+1}^2}$, $\\frac{1}{\\sigma_{t+2}^2}=\\frac{1}{\\sigma_d^2}+\\frac{1}{\\sigma_{t+1}^2}$. Wariancja maleje.<br>To jednowymiarowy filtr Kalmana dla układu bez przyspieszeń.",
+    "refImages": [
+      "W05/p086"
+    ],
+    "explanation": "Predykcja to splot z niepewnością ruchu (suma wariancji), korekta to iloczyn dwóch rozkładów normalnych.",
+    "refs": [
+      {
+        "doc": "W05",
+        "page": 82
+      },
+      {
+        "doc": "W05",
+        "page": 85
+      },
+      {
+        "doc": "W05",
+        "page": 86
+      }
+    ]
+  }
+]

@@ -1,0 +1,2012 @@
+[
+  {
+    "id": "gen-lok-001",
+    "topic": "Lokomocja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Uzupełnij definicje z wykładu.",
+    "text": "Lokomocja to ogół metod zmieniania swojej {0}. Lokalizacja to zbiór informacji opisujących w {1} sposób położenie w przestrzeni (fizycznej, {2}).",
+    "explanation": "Na s. 3 lokomocja to ogół metod przemieszczania się, czyli zmieniania swojej lokalizacji. Na s. 4 lokalizacja to zbiór informacji opisujących w wyczerpujący sposób położenie w przestrzeni fizycznej lub roboczej.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 3
+      },
+      {
+        "doc": "W03",
+        "page": 4
+      }
+    ],
+    "blanks": [
+      {
+        "options": [
+          "lokalizacji",
+          "prędkości",
+          "orientacji",
+          "konfiguracji"
+        ],
+        "answer": "lokalizacji"
+      },
+      {
+        "options": [
+          "wyczerpujący",
+          "przybliżony",
+          "względny",
+          "jakościowy"
+        ],
+        "answer": "wyczerpujący"
+      },
+      {
+        "options": [
+          "roboczej",
+          "konfiguracji",
+          "stanów",
+          "euklidesowej"
+        ],
+        "answer": "roboczej"
+      }
+    ],
+    "shuffleOptions": true
+  },
+  {
+    "id": "gen-lok-002",
+    "topic": "Lokomocja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Robot kołowy o masie 25 kg przejechał 400 m i zużył 19,62 kJ energii. Oblicz jego koszt przemieszczania $\\mathrm{COT} = \\frac{E}{m \\cdot d \\cdot g}$. Przyjmij $g = 9{,}81\\ \\mathrm{m/s^2}$.",
+    "answer": 0.2,
+    "tolerance": 0.005,
+    "unit": "(bez jednostki)",
+    "explanation": "COT = 19 620 J / (25 kg · 400 m · 9,81 m/s²) = 19 620 / 98 100 = 0,2. COT jest bezwymiarowy, bo J = kg·m²/s² i jednostki się skracają. Wzór jest na s. 5, a oś wykresu na s. 6 to E/(mgd).",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 5
+      },
+      {
+        "doc": "W03",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-003",
+    "topic": "Lokomocja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Robot kroczący o masie 80 kg ma COT = 1,5. Ile energii zużyje, przechodząc 50 m? Przyjmij $g = 9{,}81\\ \\mathrm{m/s^2}$. Podaj wynik w kJ.",
+    "answer": 58.86,
+    "tolerance": 0.1,
+    "unit": "kJ",
+    "explanation": "Ze wzoru COT = E/(m·d·g) wynika E = COT · m · d · g = 1,5 · 80 · 50 · 9,81 = 58 860 J = 58,86 kJ (s. 5).",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-004",
+    "topic": "Lokomocja",
+    "type": "match",
+    "points": 3,
+    "prompt": "Dopasuj konfigurację kół (widok z góry, jak na wykładzie) do stopnia mobilności δm i sterowalności δs. Manewrowalność to $\\delta_M = \\delta_m + \\delta_s$.",
+    "pairs": [
+      [
+        "Omnidirectional (3 koła wielokierunkowe)",
+        "δm = 3, δs = 0"
+      ],
+      [
+        "Differential (2 koła stałe i kółko podporowe)",
+        "δm = 2, δs = 0"
+      ],
+      [
+        "Omni-Steer (2 koła wielokierunkowe i 1 koło skrętne)",
+        "δm = 2, δs = 1"
+      ],
+      [
+        "Tricycle (2 koła stałe i 1 koło skrętne)",
+        "δm = 1, δs = 1"
+      ],
+      [
+        "Two-Steer (1 koło wielokierunkowe i 2 koła skrętne)",
+        "δm = 1, δs = 2"
+      ]
+    ],
+    "distractors": [
+      "δm = 0, δs = 3"
+    ],
+    "explanation": "Tabela na s. 18. Manewrowalność to liczba kontrolowanych kierunków obrotu elementów styku z podłożem i łączy napęd (δm) ze skrętem (δs). Np. Tricycle ma δM = 1 + 1 = 2, a Two-Steer δM = 1 + 2 = 3.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-005",
+    "topic": "Lokomocja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Robot jest holonomiczny, gdy może {0} kontrolować każdy stopień swobody w przestrzeni {1}. Według wykładu holonomiczne są głównie roboty {2} oraz roboty lądowe z kołami {3}.",
+    "blanks": [
+      {
+        "options": [
+          "niezależnie",
+          "jednocześnie",
+          "pośrednio"
+        ],
+        "answer": "niezależnie"
+      },
+      {
+        "options": [
+          "roboczej",
+          "konfiguracyjnej kół",
+          "barw HSV"
+        ],
+        "answer": "roboczej"
+      },
+      {
+        "options": [
+          "latające (drony)",
+          "kroczące",
+          "gąsienicowe"
+        ],
+        "answer": "latające (drony)"
+      },
+      {
+        "options": [
+          "wielokierunkowymi",
+          "skrętnymi",
+          "sprzężonymi"
+        ],
+        "answer": "wielokierunkowymi"
+      }
+    ],
+    "explanation": "Definicja z s. 19: robot jest holonomiczny, gdy może niezależnie kontrolować każdy stopień swobody w przestrzeni roboczej. Są to głównie drony i roboty lądowe z kołami wielokierunkowymi (omni, mecanum).",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-006",
+    "topic": "Lokomocja",
+    "type": "multi",
+    "points": 2,
+    "prompt": "Które roboty lądowe są holonomiczne na płaszczyźnie? Zaznacz wszystkie poprawne.",
+    "options": [
+      "DJI RoboMaster EP z czterema kołami mecanum",
+      "Robot z trzema kołami omni (Omni-3)",
+      "Samochód z napędem Ackermanna",
+      "Robot z dwukołowym napędem różnicowym i kółkiem podporowym",
+      "Robot gąsienicowy",
+      "Czterokołowy robot z napędem różnicowym"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "Robot holonomiczny niezależnie steruje ruchem w x, w y i obrotem (s. 19). Koła mecanum i omni pozwalają jechać bokiem i jednocześnie się obracać (s. 42–45, L11 s. 1). Napęd różnicowy, gąsienice i Ackermann nie przesuną robota bokiem bez manewrowania.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 19
+      },
+      {
+        "doc": "W03",
+        "page": 44
+      },
+      {
+        "doc": "L11",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-007",
+    "topic": "Lokomocja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Robot z dwukołowym napędem różnicowym ma rozstaw kół $l = 0{,}4\\ \\mathrm{m}$. Lewe koło jedzie z prędkością $V_l = 0{,}3\\ \\mathrm{m/s}$, prawe z $V_r = 0{,}5\\ \\mathrm{m/s}$. Oblicz promień skrętu $R$ mierzony do środka robota.",
+    "answer": 0.8,
+    "tolerance": 0.01,
+    "unit": "m",
+    "explanation": "Ze wzoru z s. 21: R = (l/2) · (V_l + V_r)/(V_r − V_l) = 0,2 · 0,8 / 0,2 = 0,8 m. Prędkość kątowa wynosi ω = (V_r − V_l)/l = 0,5 rad/s.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-008",
+    "topic": "Lokomocja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Pojazd z napędem Ackermanna ma rozstaw osi $L = 2{,}5\\ \\mathrm{m}$ i skręca koła o kąt $\\delta = 30^\\circ$. Oblicz promień skrętu $R$.",
+    "answer": 4.33,
+    "tolerance": 0.01,
+    "unit": "m",
+    "explanation": "Ze wzoru z s. 36: R = L / tan δ = 2,5 / tan 30° = 2,5 / 0,577 ≈ 4,33 m. Przy v = 5 m/s prędkość kątowa wyniesie ω = (v/L) · tan δ ≈ 1,15 rad/s.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 36
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-009",
+    "topic": "Lokomocja",
+    "type": "match",
+    "points": 3,
+    "prompt": "Dopasuj układ napędowy do cechy podanej na wykładzie.",
+    "pairs": [
+      [
+        "Dwukołowy napęd różnicowy",
+        "Potrzebny punkt podparcia, więc tarcie i brak odporności na przeszkody terenowe"
+      ],
+      [
+        "Balansujący dwukołowy napęd różnicowy",
+        "Potrzebny regulator i dynamiczny model ruchu"
+      ],
+      [
+        "Trójkołowy napęd różnicowy z pasywnym kołem skrętnym",
+        "Jakość koła skrętnego silnie wpływa na zgodność modelu z rzeczywistością"
+      ],
+      [
+        "Napęd Ackermanna",
+        "Trywialne sterowanie, ale złożona mechanika"
+      ],
+      [
+        "Jedno koło",
+        "Ekstremalnie złożone sterowanie, brak odporności na przeszkody"
+      ],
+      [
+        "Napęd gąsienicowy",
+        "Bardzo łatwe sterowanie i wybitna odporność na przeszkody terenowe"
+      ]
+    ],
+    "distractors": [
+      "Jazda w dowolnym kierunku bez obracania korpusu"
+    ],
+    "explanation": "Cechy pochodzą ze slajdów 21 (dwukołowy), 23 (balansujący), 24 (trójkołowy), 35 (Ackermann), 38 (jedno koło) i 40 (gąsienice). Jazdę w dowolnym kierunku bez obrotu dają koła omni i mecanum.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 21
+      },
+      {
+        "doc": "W03",
+        "page": 35
+      },
+      {
+        "doc": "W03",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-010",
+    "topic": "Lokomocja",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "Gdy czterokołowy robot z napędem różnicowym skręca, okręgi torów przedniej i tylnej pary kół {0}. Koła nie są styczne do swoich torów, więc pojawia się {1} poprzeczny. Dlatego model ruchu jest {2}, ale robot jest {3} na przeszkody terenowe.",
+    "answers": [
+      "nie pokrywają się",
+      "poślizg",
+      "złożony",
+      "odporny"
+    ],
+    "distractors": [
+      "pokrywają się",
+      "dryf",
+      "nieskomplikowany",
+      "nieodporny",
+      "moment"
+    ],
+    "explanation": "Animacja na s. 26–33 pokazuje, że przednia i tylna para kół wyznaczają różne okręgi, a koła ślizgają się bokiem przy skręcie. Na s. 25: łatwe sterowanie, złożony model ruchu (poślizg przy skręcaniu), odporny na przeszkody.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 25
+      },
+      {
+        "doc": "W03",
+        "page": 31
+      },
+      {
+        "doc": "W03",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-011",
+    "topic": "Lokomocja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Wykład pokazuje dwie konfiguracje kół omni: Omni-3 i {0}. W modelu ruchu robota Omni-3 parametr $d$ to odległość koła od {1}. W kole mecanum rolki są ustawione pod kątem $\\gamma = \\pm${2}. Platforma „Kuka mecanum” ma {3} koła.",
+    "blanks": [
+      {
+        "options": [
+          "Omni-4",
+          "Omni-6",
+          "Omni-2"
+        ],
+        "answer": "Omni-4"
+      },
+      {
+        "options": [
+          "środka robota",
+          "sąsiedniego koła",
+          "podłoża"
+        ],
+        "answer": "środka robota"
+      },
+      {
+        "options": [
+          "45°",
+          "90°",
+          "30°"
+        ],
+        "answer": "45°"
+      },
+      {
+        "options": [
+          "4",
+          "3",
+          "6"
+        ],
+        "answer": "4"
+      }
+    ],
+    "explanation": "S. 42: koła omni w konfiguracjach Omni-3 i Omni-4. S. 43: d to odległość koła od środka, stąd człon dω w prędkości każdego koła. S. 45: kąty rolek γ1 = γ4 = 45°, γ2 = γ3 = −45°, platforma ma cztery koła (s. 44).",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 42
+      },
+      {
+        "doc": "W03",
+        "page": 43
+      },
+      {
+        "doc": "W03",
+        "page": 45
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-012",
+    "topic": "Lokomocja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Platforma z czterema kołami mecanum (numeracja jak na wykładzie) ma prędkości obwodowe kół $u_1 = 0{,}4$, $u_2 = -0{,}2$, $u_3 = -0{,}2$, $u_4 = 0{,}4\\ \\mathrm{m/s}$. Z kinematyki prostej $v_{xb} = \\frac{u_1+u_2+u_3+u_4}{4}$ i $v_{yb} = \\frac{u_1-u_2-u_3+u_4}{4}$ oblicz wartość prędkości robota $v = \\sqrt{v_{xb}^2 + v_{yb}^2}$.",
+    "answer": 0.316,
+    "tolerance": 0.005,
+    "unit": "m/s",
+    "explanation": "v_xb = 0,4/4 = 0,1 m/s, v_yb = 1,2/4 = 0,3 m/s, więc v = √(0,01 + 0,09) ≈ 0,316 m/s. Licznik ω = (−u1 + u2 − u3 + u4) wynosi 0, więc robot jedzie po skosie bez obrotu (s. 45).",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 45
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-013",
+    "topic": "Lokomocja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Uzupełnij zdania.",
+    "text": "Roboty wielonożne mają najczęściej najwyżej {0} nóg, bo więcej się nie opłaca. Poruszają się ze stabilnością {1}, a typowym chodem jest chód {2}.",
+    "explanation": "Slajd 50: najczęściej stosuje się maksymalnie 6 nóg (więcej nie jest opłacalne), stabilność statyczna, chód trójpodporowy.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 50
+      }
+    ],
+    "blanks": [
+      {
+        "options": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "answer": "6"
+      },
+      {
+        "options": [
+          "statyczną",
+          "dynamiczną"
+        ],
+        "answer": "statyczną"
+      },
+      {
+        "options": [
+          "trójpodporowy",
+          "kłus",
+          "galop",
+          "inochód"
+        ],
+        "answer": "trójpodporowy"
+      }
+    ],
+    "shuffleOptions": true
+  },
+  {
+    "id": "gen-lok-014",
+    "topic": "Lokomocja",
+    "type": "self",
+    "points": 2,
+    "prompt": "Narysuj z góry robota sześcionożnego w chodzie trójpodporowym. Pokaż dwie kolejne fazy: nogi oparte o podłoże (pełne kółka) i nogi przenoszone (puste kółka ze strzałką). Zaznacz trójkąt podparcia.",
+    "modelAnswer": "<p>Nogi tworzą dwie trójki: <b>lewa przednia, prawa środkowa, lewa tylna</b> oraz <b>prawa przednia, lewa środkowa, prawa tylna</b>.</p><p>Faza 1: pierwsza trójka stoi na podłożu i tworzy trójkąt podparcia, nad którym leży środek masy. Druga trójka jest w powietrzu i przesuwa się do przodu.</p><p>Faza 2: role się zamieniają. Druga trójka stoi, pierwsza jest przenoszona.</p><p>W każdej chwili robota podpierają 3 nogi, więc jest stabilny statycznie.</p>",
+    "draw": true,
+    "refImages": [
+      "W03/p050",
+      "L5/p001"
+    ],
+    "explanation": "Rysunek z s. 50 i schemat z L5 pokazują naprzemienne przenoszenie dwóch trójek nóg. Każda trójka to przednia i tylna noga z jednej strony oraz środkowa z drugiej.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 50
+      },
+      {
+        "doc": "L5",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-015",
+    "topic": "Laby",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa (L5, Bioloid King Spider).",
+    "text": "Chód trójpodporowy to {0} chód sześcionogów, który jednocześnie zapewnia im {1}. Noga oparta o podłoże jest w fazie {2} (propel phase), a noga w powietrzu w fazie {3} (swing phase). Robot King Spider ma {4} stopni swobody.",
+    "blanks": [
+      {
+        "options": [
+          "najszybszy",
+          "najwolniejszy",
+          "najbardziej energooszczędny"
+        ],
+        "answer": "najszybszy"
+      },
+      {
+        "options": [
+          "stabilność",
+          "holonomiczność",
+          "fazę lotu"
+        ],
+        "answer": "stabilność"
+      },
+      {
+        "options": [
+          "podporowej",
+          "przenoszenia",
+          "lotu"
+        ],
+        "answer": "podporowej"
+      },
+      {
+        "options": [
+          "przenoszenia",
+          "podporowej",
+          "balansowania"
+        ],
+        "answer": "przenoszenia"
+      },
+      {
+        "options": [
+          "18",
+          "6",
+          "12"
+        ],
+        "answer": "18"
+      }
+    ],
+    "explanation": "Konspekt L5 (s. 1): chód trójpodporowy jest najszybszym chodem sześcionogów, który jednocześnie zapewnia im stabilność. Legenda rysunku: On Ground (Propel Phase) i In air (Swing Phase). King Spider ma 18 serw, czyli 18 stopni swobody (s. 2).",
+    "refs": [
+      {
+        "doc": "L5",
+        "page": 1
+      },
+      {
+        "doc": "L5",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-016",
+    "topic": "Laby",
+    "type": "single",
+    "points": 1,
+    "prompt": "W L15 programujesz kłus (trot) czworonożnego robota XGO. Które nogi robot przenosi jednocześnie w kłusie?",
+    "options": [
+      "Jedną nogę naraz, pozostałe trzy podpierają",
+      "Dwie nogi po przekątnej (np. lewą przednią i prawą tylną)",
+      "Dwie nogi z tej samej strony ciała",
+      "Wszystkie cztery naraz, w fazie lotu"
+    ],
+    "answer": 1,
+    "explanation": "W kłusie na zmianę poruszają się pary nóg po przekątnej. Na rysunku „changeover walking” z s. 52 przenoszone (białe) nogi zawsze leżą po przekątnej. Robot ma wtedy tylko 2 punkty podparcia, więc potrzebuje stabilności dynamicznej.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 52
+      },
+      {
+        "doc": "L15",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-017",
+    "topic": "Lokomocja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Sześcionóg w chodzie trójpodporowym ma stabilność {0}. Czworonóg w kłusie i galopie potrzebuje stabilności {1}. W galopie jest faza „free fly”, w której podłoża dotyka {2} nóg. Dwukołowy robot balansujący też potrzebuje stabilności {3} i regulatora.",
+    "blanks": [
+      {
+        "options": [
+          "statyczną",
+          "dynamiczną"
+        ],
+        "answer": "statyczną"
+      },
+      {
+        "options": [
+          "dynamicznej",
+          "statycznej"
+        ],
+        "answer": "dynamicznej"
+      },
+      {
+        "options": [
+          "0",
+          "2",
+          "4"
+        ],
+        "answer": "0"
+      },
+      {
+        "options": [
+          "dynamicznej",
+          "statycznej"
+        ],
+        "answer": "dynamicznej"
+      }
+    ],
+    "explanation": "S. 50: roboty wielonożne mają stabilność statyczną. S. 52: czworonogi, kłus i galop wymagają stabilności dynamicznej, a w fazie „free fly” galopu żadna noga nie podpiera. S. 23: robot balansujący wymaga regulatora (stateczność dynamiczna).",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 50
+      },
+      {
+        "doc": "W03",
+        "page": 52
+      },
+      {
+        "doc": "W03",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-018",
+    "topic": "Lokomocja",
+    "type": "match",
+    "points": 3,
+    "prompt": "Dopasuj humanoida do opisu z wykładu.",
+    "pairs": [
+      [
+        "NAO (2008)",
+        "Pierwszy masowo produkowany, przystępny cenowo humanoid edukacyjny"
+      ],
+      [
+        "Robonaut (2011)",
+        "Pierwszy humanoid wysłany w przestrzeń kosmiczną"
+      ],
+      [
+        "Atlas hydrauliczny (2013)",
+        "Napęd hydrauliczny, skoki, salta i bieg po trudnym terenie"
+      ],
+      [
+        "Tesla Optimus (2022)",
+        "Kamery zamiast drogich lidarów, plan skrajnie taniej produkcji masowej"
+      ],
+      [
+        "Unitree G1 (2024)",
+        "Przełom cenowy i rekordowe prędkości biegu"
+      ],
+      [
+        "1X NEO (2025)",
+        "Miękka tekstylna powłoka, do życia z ludźmi w domu"
+      ],
+      [
+        "Figure 03 (2025)",
+        "Planuje działania bez gotowych skryptów, czułe dłonie"
+      ]
+    ],
+    "explanation": "Opisy pochodzą ze slajdów 56–63, gdzie każdy humanoid z osi czasu ma osobny dymek z cechami.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 56
+      },
+      {
+        "doc": "W03",
+        "page": 59
+      },
+      {
+        "doc": "W03",
+        "page": 63
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-019",
+    "topic": "Lokomocja",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij nazwy firm do luk.",
+    "text": "Robota ASIMO rozwijała w latach 1986–2000 firma {0}. Produkcję przemysłowej wersji Atlasa w 2026 r. rozpoczęła firma {1}. Humanoid G1, którego w 2025 r. wyprodukowano ponad 6500 sztuk, robi firma {2}. Optimus to projekt firmy {3}, która buduje dla niego linie produkcyjne.",
+    "answers": [
+      "Honda",
+      "Boston Dynamics",
+      "Unitree",
+      "Tesla"
+    ],
+    "distractors": [
+      "Toyota",
+      "iRobot",
+      "DJI",
+      "KUKA",
+      "Figure"
+    ],
+    "explanation": "S. 54: rozwój Asimo od 1986 do 2000, a na wykresie COT (s. 6) robot jest podpisany „Honda ASIMO”. S. 64: Boston Dynamics Atlas, start produkcji wersji przemysłowej w 2026 r.; Unitree G1, ponad 6500 wyprodukowanych w 2025 r.; Tesla Optimus, budowa linii produkcyjnych.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 54
+      },
+      {
+        "doc": "W03",
+        "page": 64
+      },
+      {
+        "doc": "W03",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-020",
+    "topic": "Lokomocja",
+    "type": "order",
+    "points": 2,
+    "prompt": "Ułóż roboty humanoidalne według roku pokazania (oś czasu z wykładu).",
+    "items": [
+      "ASIMO (Honda)",
+      "NAO",
+      "Robonaut",
+      "Atlas hydrauliczny",
+      "Tesla Optimus",
+      "Unitree G1",
+      "1X NEO"
+    ],
+    "orderLabel": "od najwcześniejszego",
+    "explanation": "ASIMO 2000 (s. 54), NAO 2008, Robonaut 2011, Atlas hydrauliczny 2013, Optimus 2022, Unitree G1 2024, 1X NEO 2025 (s. 55–63).",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 54
+      },
+      {
+        "doc": "W03",
+        "page": 55
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-021",
+    "topic": "Lokomocja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Rysunek pokazuje robota kołowego i kroczącego na tych samych przeszkodach. Co oznaczają symbole „$” nad robotem kroczącym?",
+    "image": "W03/p012",
+    "options": [
+      "Robot kroczący pokonuje każdą przeszkodę, ale każdy jego ruch drogo kosztuje (energia, złożoność)",
+      "Robot kroczący nie radzi sobie z przeszkodami",
+      "Robot kroczący jest tańszy w budowie od kołowego",
+      "Robot kroczący porusza się szybciej od kołowego"
+    ],
+    "answer": 0,
+    "explanation": "Robot kołowy przewraca się na zboczu i nie wie, co dalej („?”, „!”), a kroczący przechodzi wszystkie przeszkody. Płaci za to kosztem: na wykresie COT (s. 6) roboty kroczące mają wyższy koszt przemieszczania niż maszyny kołowe.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 11
+      },
+      {
+        "doc": "W03",
+        "page": 12
+      },
+      {
+        "doc": "W03",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-022",
+    "topic": "Lokomocja",
+    "type": "self",
+    "points": 3,
+    "prompt": "Narysuj robota z dwukołowym napędem różnicowym jadącego po łuku. Zaznacz rozstaw kół $l$, prędkości $V_l$ i $V_r$, chwilowy środek obrotu i promień $R$. Zapisz wzory na $R$ i $\\omega$. Co się dzieje, gdy $V_l = V_r$, a co, gdy $V_l = -V_r$?",
+    "modelAnswer": "<p>Oba koła jadą po współśrodkowych okręgach wokół chwilowego środka obrotu, który leży na przedłużeniu osi kół.</p><p>$R = \\frac{l}{2}\\,\\frac{V_l + V_r}{V_r - V_l}$, $\\omega = \\frac{V_r - V_l}{l}$.</p><p>Gdy $V_l = V_r$: $\\omega = 0$, $R \\to \\infty$, robot jedzie prosto.</p><p>Gdy $V_l = -V_r$: $R = 0$, robot obraca się w miejscu.</p><p>Przyrosty położenia: $d\\Theta = \\omega\\,dt$, $dx = R - R\\cos d\\Theta$, $dy = R\\sin d\\Theta$.</p>",
+    "draw": true,
+    "refImages": [
+      "W03/p021",
+      "W03/p029"
+    ],
+    "explanation": "Wzory i geometria ruchu po łuku są na s. 21, a współśrodkowe okręgi torów kół na s. 29.",
+    "refs": [
+      {
+        "doc": "W03",
+        "page": 21
+      },
+      {
+        "doc": "W03",
+        "page": 29
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-023",
+    "topic": "Laby",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa (L11, DJI RoboMaster EP).",
+    "text": "Koła mecanum nazywa się też kołami {0}. Rolki są ustawione pod kątem, a koło ma zawsze {1} punkt styku z podłożem. Dzięki temu RoboMaster EP jest robotem {2}: jedzie w każdą stronę bez skręcania i obraca się wokół własnej osi. W kinematyce prostej z L11 prędkość $v_x$ to suma prędkości kątowych czterech kół pomnożona przez {3}.",
+    "blanks": [
+      {
+        "options": [
+          "szwedzkimi",
+          "holenderskimi",
+          "sferycznymi"
+        ],
+        "answer": "szwedzkimi"
+      },
+      {
+        "options": [
+          "jeden",
+          "dwa",
+          "trzy"
+        ],
+        "answer": "jeden"
+      },
+      {
+        "options": [
+          "holonomicznym",
+          "nieholonomicznym",
+          "balansującym"
+        ],
+        "answer": "holonomicznym"
+      },
+      {
+        "options": [
+          "R/4",
+          "4/R",
+          "R·(l1 + l2)"
+        ],
+        "answer": "R/4"
+      }
+    ],
+    "explanation": "L11 s. 1: robot holonomiczny dzięki kołom mecanum (szwedzkim), rolki pod kątem, zawsze jeden punkt styku z podłożem. L11 s. 2: macierz kinematyki prostej ma przed sobą R/4, a jej pierwszy wiersz to same jedynki.",
+    "refs": [
+      {
+        "doc": "L11",
+        "page": 1
+      },
+      {
+        "doc": "L11",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-024",
+    "topic": "Laby",
+    "type": "single",
+    "points": 1,
+    "prompt": "W L11 RoboMaster jedzie 10 razy po kwadracie z jazdą bokiem. Prędkości kół zadajesz blokiem „set wheel rotation speed” i czekasz stały czas. Po 10 okrążeniach robot nie wraca do punktu startu. Dlaczego?",
+    "options": [
+      "Sterowanie działa w pętli otwartej: poślizg rolek i nierówny rozruch kół dają małe błędy, które sumują się z każdym okrążeniem",
+      "Koła mecanum nie pozwalają jechać bokiem, więc robot zawsze skręca",
+      "Robot traci połączenie WiFi i przerywa ruch",
+      "Blok prędkości kół działa tylko dla wartości poniżej 10 rpm"
+    ],
+    "answer": 0,
+    "explanation": "Zadanie prędkości i czasu nie mierzy, gdzie robot faktycznie jest. Podobnie jak przy odometrii (W04 s. 18) obroty kół to nie przebyta droga, więc każdy bok kończy się małym błędem, a błędy się kumulują. Konspekt L11 (s. 3) każe to sprawdzić, oznaczając punkt początkowy, a potem porównać z blokiem „set chassis to translate”.",
+    "refs": [
+      {
+        "doc": "L11",
+        "page": 3
+      },
+      {
+        "doc": "W04",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "gen-lok-025",
+    "topic": "Laby",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "RoboMaster EP ma koła mecanum o promieniu $R = 5\\ \\mathrm{cm}$. Wszystkie cztery koła obracają się z prędkością 120 rpm. Z kinematyki prostej z L11, $v_x = \\frac{R}{4}(\\omega_1 + \\omega_2 + \\omega_3 + \\omega_4)$, oblicz prędkość robota $v_x$.",
+    "answer": 0.628,
+    "tolerance": 0.01,
+    "unit": "m/s",
+    "explanation": "120 rpm = 120 · 2π / 60 ≈ 12,57 rad/s. v_x = 0,05/4 · 4 · 12,57 ≈ 0,628 m/s. Gdy wszystkie koła kręcą się tak samo, v_y = 0 i ω_z = 0, więc robot jedzie prosto (L11 s. 2).",
+    "refs": [
+      {
+        "doc": "L11",
+        "page": 2
+      },
+      {
+        "doc": "L11",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "gen-per-001",
+    "topic": "Percepcja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Dalmierz mierzy odległości od 2 cm do 4 m. Oblicz jego zakres dynamiczny ze wzoru z wykładu: $10 \\cdot \\log_{10}(\\max/\\min)$.",
+    "answer": 23.0,
+    "tolerance": 0.1,
+    "unit": "dB",
+    "explanation": "max/min = 4 m / 0,02 m = 200, więc 10 · log10(200) ≈ 23,0 dB. Na s. 6 analogiczny przykład: amperomierz 2 mA–20 A ma 10 · log(10 000) = 40 dB.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "gen-per-002",
+    "topic": "Percepcja",
+    "type": "match",
+    "points": 3,
+    "prompt": "Dopasuj cechę sensora do definicji z wykładu.",
+    "pairs": [
+      [
+        "Zakres",
+        "Różnica między największą i najmniejszą mierzoną wartością"
+      ],
+      [
+        "Rozdzielczość",
+        "Najmniejsza różnica dwóch wartości sygnału, którą sensor wykazuje"
+      ],
+      [
+        "Częstotliwość",
+        "Liczba pomiarów w jednostce czasu (Hz, fps)"
+      ],
+      [
+        "Błąd pomiaru",
+        "Różnica między wartością zmierzoną a rzeczywistą"
+      ],
+      [
+        "Dokładność",
+        "Stopień zgodności zmierzonej wartości z wartością rzeczywistą"
+      ],
+      [
+        "Precyzja",
+        "Powtarzalność pomiaru w tych samych warunkach"
+      ]
+    ],
+    "distractors": [
+      "Czas od wysłania impulsu do odebrania echa"
+    ],
+    "explanation": "Definicje są na s. 6 (zakres), 7 (rozdzielczość), 8 (częstotliwość), 9 (błąd) i 13 (dokładność i precyzja). Czas od impulsu do echa to time of flight, a nie cecha sensora.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 6
+      },
+      {
+        "doc": "W04",
+        "page": 7
+      },
+      {
+        "doc": "W04",
+        "page": 13
+      }
+    ]
+  },
+  {
+    "id": "gen-per-003",
+    "topic": "Percepcja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Robot 20 razy mierzy odległość do ściany oddalonej o 1,00 m. Wszystkie wyniki mieszczą się w przedziale 1,21–1,23 m. Jak opisać ten sensor?",
+    "options": [
+      "Duża precyzja, mała dokładność",
+      "Duża dokładność, mała precyzja",
+      "Duża dokładność i duża precyzja",
+      "Mała dokładność i mała precyzja"
+    ],
+    "answer": 0,
+    "explanation": "Wyniki są skupione (rozrzut 2 cm), więc pomiar jest powtarzalny, czyli precyzyjny. Wszystkie leżą ok. 22 cm od wartości rzeczywistej, więc dokładność jest mała. Taki stały błąd to błąd systematyczny, np. efekt złej kalibracji (s. 10 i 13).",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 13
+      },
+      {
+        "doc": "W04",
+        "page": 10
+      }
+    ]
+  },
+  {
+    "id": "gen-per-004",
+    "topic": "Percepcja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Błąd wynikający ze złej kalibracji to błąd {0}. Można go wykryć, zmierzyć i {1}. Szum, którego nie da się przewidzieć, to błąd {2}. Ma on najczęściej rozkład {3}, a jego wielkość szacujemy, licząc {4} z wielu pomiarów w tych samych warunkach.",
+    "blanks": [
+      {
+        "options": [
+          "systematyczny",
+          "losowy"
+        ],
+        "answer": "systematyczny"
+      },
+      {
+        "options": [
+          "zniwelować",
+          "pominąć",
+          "wzmocnić"
+        ],
+        "answer": "zniwelować"
+      },
+      {
+        "options": [
+          "losowy",
+          "systematyczny"
+        ],
+        "answer": "losowy"
+      },
+      {
+        "options": [
+          "normalny",
+          "jednostajny",
+          "Poissona"
+        ],
+        "answer": "normalny"
+      },
+      {
+        "options": [
+          "odchylenie standardowe",
+          "medianę",
+          "zakres dynamiczny"
+        ],
+        "answer": "odchylenie standardowe"
+      }
+    ],
+    "explanation": "S. 10: błąd systematyczny można przewidzieć, wykryć, zmierzyć, modelować i zniwelować (np. błędna kalibracja). Błąd losowy to szum o rozkładzie najczęściej normalnym (s. 11). S. 12: szacuje się go odchyleniem standardowym wielu pomiarów.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 10
+      },
+      {
+        "doc": "W04",
+        "page": 11
+      },
+      {
+        "doc": "W04",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "gen-per-005",
+    "topic": "Percepcja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Enkodery optyczne mają dokładność bliską idealnej. Dlaczego mimo to odometria z enkoderów daje coraz większy błąd położenia?",
+    "options": [
+      "Enkoder mierzy obroty wału silnika, a nie przebytą drogę, więc poślizgu kół nie widać w pomiarze",
+      "Enkoder ma za małą częstotliwość, by liczyć obroty",
+      "Enkoder działa tylko na zewnątrz budynków",
+      "Enkoder mierzy pole magnetyczne, które zakłócają silniki"
+    ],
+    "answer": 0,
+    "explanation": "S. 18: enkodery optyczne mają dokładność bliską idealnej, ale mierzą obroty wału silnika, a nie przebytą drogę. Każdy poślizg lub luz daje błąd, a błędy położenia się sumują.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 17
+      },
+      {
+        "doc": "W04",
+        "page": 18
+      }
+    ]
+  },
+  {
+    "id": "gen-per-006",
+    "topic": "Percepcja",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "Kompas mierzy pole {0} Ziemi, wykorzystując efekt {1}. Żyroskop elektroniczny mierzy zmiany wibracji kryształu wywołane siłą {2}. Inklinometr mierzy wychylenie od kierunku {3}. Te czujniki razem z akcelerometrem często łączy się w jeden układ {4}.",
+    "answers": [
+      "magnetyczne",
+      "Halla",
+      "Coriolisa",
+      "grawitacji",
+      "IMU"
+    ],
+    "distractors": [
+      "Dopplera",
+      "elektryczne",
+      "odśrodkową",
+      "GPS",
+      "TDC"
+    ],
+    "explanation": "S. 20: kompas to czujnik pola magnetycznego Ziemi oparty na efekcie Halla. S. 24: żyroskopy w robotyce mierzą zmiany wibracji kryształu pod wpływem siły Coriolisa. S. 19: inklinometr mierzy wychylenie od kierunku grawitacji, a całość bywa jednym układem 9DOF/IMU.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 19
+      },
+      {
+        "doc": "W04",
+        "page": 20
+      },
+      {
+        "doc": "W04",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "gen-per-007",
+    "topic": "Laby",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "WIper z L16 liczy kąt obrotu, całkując prędkość kątową z żyroskopu (<code>robot.get_gyro()</code>). Żyroskop ma nieskorygowany stały błąd (bias) 0,5 °/s, a robot stoi nieruchomo. Jaki kąt pokaże <code>get_gyro()</code> po 2 minutach?",
+    "answer": 60,
+    "tolerance": 0.5,
+    "unit": "°",
+    "explanation": "Stały bias całkuje się liniowo: 0,5 °/s · 120 s = 60°. To dryf żyroskopu. Dlatego WIper przy inicjalizacji kalibruje bias, a robot musi wtedy stać nieruchomo (L16 s. 4). Na W04 s. 23 żyroskopy porównano właśnie pod względem dryfu (drift rate).",
+    "refs": [
+      {
+        "doc": "L16",
+        "page": 4
+      },
+      {
+        "doc": "L16",
+        "page": 6
+      },
+      {
+        "doc": "W04",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "gen-per-008",
+    "topic": "Percepcja",
+    "type": "order",
+    "points": 1,
+    "prompt": "Ułóż rodzaje żyroskopów według dryfu (wykres z wykładu, źródło Epson).",
+    "items": [
+      "Żyroskop laserowy pierścieniowy (ring laser)",
+      "Żyroskop światłowodowy (fiber-optic)",
+      "Żyroskop wibracyjny (vibration)"
+    ],
+    "orderLabel": "od najmniejszego dryfu",
+    "explanation": "Na s. 23 ring laser gyros zajmują obszar ok. 1°/rok–1°/dobę (prom kosmiczny, samoloty), fiber-optic ok. 1°/dobę–1°/h, a vibration gyros 1°/h–1°/min (telefony, aparaty, balans robotów). Mniejszy dryf idzie w parze z większym rozmiarem.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "gen-per-009",
+    "topic": "Percepcja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Uzupełnij zdania o GPS.",
+    "text": "Satelity GPS wysyłają informację o swojej {0} i o aktualnym {1}. Odbiornik na tej podstawie wykonuje {2}. W budynkach GPS nie działa, bo nie ma {3} i dokładność jest zbyt niska.",
+    "explanation": "S. 26: satelity wysyłają informację o swojej lokalizacji i aktualnym czasie, sensor wykonuje triangulację, a w budynkach brakuje zasięgu i dokładność jest za niska.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 26
+      }
+    ],
+    "blanks": [
+      {
+        "options": [
+          "lokalizacji",
+          "prędkości",
+          "masie",
+          "temperaturze"
+        ],
+        "answer": "lokalizacji"
+      },
+      {
+        "options": [
+          "czasie",
+          "kursie",
+          "zasięgu",
+          "błędzie"
+        ],
+        "answer": "czasie"
+      },
+      {
+        "options": [
+          "triangulację",
+          "odometrię",
+          "filtrację medianową",
+          "transformatę Hougha"
+        ],
+        "answer": "triangulację"
+      },
+      {
+        "options": [
+          "zasięgu",
+          "zasilania",
+          "mapy",
+          "kompasu"
+        ],
+        "answer": "zasięgu"
+      }
+    ],
+    "shuffleOptions": true
+  },
+  {
+    "id": "gen-per-010",
+    "topic": "Percepcja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Dalmierz laserowy mierzy czas przelotu układem TDC (Time-to-Digital Converter). Jeden stopień łańcucha opóźniającego ma opóźnienie 25 ps. W chwili sygnału STOP zbocze START dotarło do 12 stopni. Jaka jest odległość do obiektu? Przyjmij $c = 3 \\cdot 10^8\\ \\mathrm{m/s}$; zmierzony czas dotyczy drogi tam i z powrotem.",
+    "answer": 4.5,
+    "tolerance": 0.05,
+    "unit": "cm",
+    "explanation": "Δt = 12 · 25 ps = 300 ps. Odległość = c · Δt / 2 = 3·10⁸ · 300·10⁻¹² / 2 = 0,045 m = 4,5 cm (s. 29 i 36). Jeden stopień odpowiada 3,75 mm, dlatego czujniki ToF łączą TDC ze statystyką z wielu błysków (s. 37).",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 36
+      },
+      {
+        "doc": "W04",
+        "page": 29
+      },
+      {
+        "doc": "W04",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "gen-per-011",
+    "topic": "Percepcja",
+    "type": "multi",
+    "points": 2,
+    "prompt": "Które cechy wykład wymienia jako wady dalmierzy ultradźwiękowych? Zaznacz wszystkie poprawne.",
+    "options": [
+      "Błędy wielokrotnych odbić",
+      "Wzajemne zakłócanie się kilku czujników",
+      "Niska częstotliwość pomiarów",
+      "Rozdzielczość ok. 2 cm",
+      "Wysoka cena",
+      "Trudna obsługa",
+      "Potrzeba zegara ok. 150 GHz"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "S. 31: zalety to niska cena i łatwa obsługa. Wady to częstotliwość, rozdzielczość ~2 cm, zasięg do 15 m, błędy wielokrotnych odbić i wzajemne zakłócanie. Zegar 150 GHz dotyczy pomiaru czasu przelotu światła (s. 32).",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 31
+      },
+      {
+        "doc": "W04",
+        "page": 32
+      }
+    ]
+  },
+  {
+    "id": "gen-per-012",
+    "topic": "Percepcja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Sonar robota jest skierowany pod ostrym kątem na gładką ścianę. Czujnik często nie zwraca echa albo pokazuje odległość większą od rzeczywistej. Dlaczego?",
+    "image": "W04/p031",
+    "options": [
+      "Fala odbija się od gładkiej ściany jak od lustra i nie wraca do odbiornika albo wraca dopiero po kilku odbiciach od innych obiektów",
+      "Dźwięk porusza się z prędkością światła, więc echo przychodzi za wcześnie",
+      "Gładka ściana pochłania całe światło podczerwone",
+      "Stożek pomiarowy sonaru jest zbyt wąski, by trafić w ścianę"
+    ],
+    "answer": 0,
+    "explanation": "To odbicie zwierciadlane: ultradźwięki odbijają się od gładkiej powierzchni pod kątem równym kątowi padania. Przy ostrym kącie echo omija odbiornik, a jeśli wróci przez inne przeszkody, czas przelotu jest dłuższy. Wykład wymienia to jako błędy wielokrotnych odbić (s. 31).",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 31
+      }
+    ]
+  },
+  {
+    "id": "gen-per-013",
+    "topic": "Percepcja",
+    "type": "match",
+    "points": 3,
+    "prompt": "Dopasuj zasadę pomiaru odległości do czujnika.",
+    "pairs": [
+      [
+        "Pomiar przesunięcia fazowego modulacji lasera (~50 MHz)",
+        "Dalmierz laserowy fazowy"
+      ],
+      [
+        "Wykrywanie kropki lasera w obrazie kamery na obrotowej głowicy",
+        "RPLIDAR (lidar triangulacyjny)"
+      ],
+      [
+        "TDC i statystyka z wielu błysków podczerwieni 940 nm",
+        "Miniaturowy czujnik ToF (np. VL53L1X)"
+      ],
+      [
+        "Czas przelotu fali akustycznej",
+        "Dalmierz ultradźwiękowy"
+      ],
+      [
+        "Analiza deformacji rzutowanej siatki lub wzoru punktów",
+        "Kinect (światło strukturalizowane)"
+      ]
+    ],
+    "distractors": [
+      "Enkoder optyczny"
+    ],
+    "explanation": "Przesunięcie fazowe: s. 33. Lidar triangulacyjny RPLIDAR: s. 40. Czujnik ToF z TDC i 940 nm: s. 37 (w L16 to VL53L1X). Ultradźwięki: s. 30–31. Światło strukturalizowane i Kinect: s. 41.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 33
+      },
+      {
+        "doc": "W04",
+        "page": 37
+      },
+      {
+        "doc": "W04",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "gen-per-014",
+    "topic": "Percepcja",
+    "type": "match",
+    "points": 2,
+    "prompt": "Dopasuj czujnik do typowych parametrów podanych na wykładzie.",
+    "pairs": [
+      [
+        "Dalmierz ultradźwiękowy",
+        "Rozdzielczość ok. 2 cm, zasięg do 15 m, niska cena"
+      ],
+      [
+        "Skaner laserowy 2D (np. Hokuyo)",
+        "Rozdzielczość ok. 0,1 mm, σ ok. 1 mm, 720 pomiarów, 10 fps, kilka tysięcy zł"
+      ],
+      [
+        "Lidar triangulacyjny (RPLIDAR)",
+        "Zasięg kilka m, błąd losowy kilka mm, kilkaset zł"
+      ],
+      [
+        "Miniaturowy czujnik ToF",
+        "Zasięg 2–4 m, błąd losowy kilkadziesiąt mm, kilkadziesiąt zł"
+      ]
+    ],
+    "explanation": "Parametry pochodzą ze slajdów 31 (ultradźwięki), 35 (skaner 2D), 40 (lidar triangulacyjny) i 37 (ToF).",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 31
+      },
+      {
+        "doc": "W04",
+        "page": 35
+      },
+      {
+        "doc": "W04",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "gen-per-015",
+    "topic": "Percepcja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "W dalmierzu triangulacyjnym laser i kamera są {0}. Plamka lasera na obiekcie bliskim i dalekim trafia w {1} miejsca matrycy, więc z jej położenia w obrazie da się policzyć odległość. Kropka lasera musi być {2} dla kamery. RPLIDAR A1M8 z L12 działa na tej zasadzie i używa światła {3}.",
+    "blanks": [
+      {
+        "options": [
+          "przesunięte względem siebie o znaną odległość",
+          "umieszczone w jednym punkcie",
+          "skierowane w przeciwne strony"
+        ],
+        "answer": "przesunięte względem siebie o znaną odległość"
+      },
+      {
+        "options": [
+          "różne",
+          "te same"
+        ],
+        "answer": "różne"
+      },
+      {
+        "options": [
+          "widoczna",
+          "zasłonięta"
+        ],
+        "answer": "widoczna"
+      },
+      {
+        "options": [
+          "podczerwonego",
+          "ultrafioletowego",
+          "zielonego"
+        ],
+        "answer": "podczerwonego"
+      }
+    ],
+    "explanation": "S. 38–39: laser i kamera stoją obok siebie, a odbicie od obiektów w różnej odległości pada w różne miejsca matrycy. S. 40: laser i kamera na obrotowej głowicy, światło podczerwone, kropka musi być widoczna dla kamery. L12 wymaga znajomości triangulacji laserowej RPLIDAR A1M8.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 39
+      },
+      {
+        "doc": "W04",
+        "page": 40
+      },
+      {
+        "doc": "L12",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "gen-per-016",
+    "topic": "Percepcja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Której technologii wykład NIE wymienia jako sposobu pomiaru głębi w kamerach RGBD?",
+    "options": [
+      "Stereowizja",
+      "Projekcja światła strukturalizowanego",
+      "Przysłona odcinająca część błysku",
+      "Macierz TDC",
+      "Efekt Halla"
+    ],
+    "answer": 4,
+    "explanation": "S. 42 wymienia stereowizję, światło strukturalizowane, modulację częstotliwości światła z macierzowym pomiarem różnicy, przysłonę zamykaną po błysku i macierz TDC. Efekt Halla wykorzystuje kompas (s. 20).",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 42
+      },
+      {
+        "doc": "W04",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "gen-per-017",
+    "topic": "Percepcja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Sonar mierzy odległość do ściany w cm: 85,2; 84,9; 85,1; 85,4; 31,0; 85,0 (ostatni pomiar jest najnowszy). Oblicz średnią kroczącą z 5 ostatnich pomiarów.",
+    "answer": 74.28,
+    "tolerance": 0.01,
+    "unit": "cm",
+    "explanation": "(84,9 + 85,1 + 85,4 + 31,0 + 85,0) / 5 = 371,4 / 5 = 74,28 cm. Jeden błędny odczyt 31,0 zaniżył wynik o ok. 11 cm, podobnie jak wartość 17,2 na s. 51 dała średnią 62,08.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 51
+      },
+      {
+        "doc": "W04",
+        "page": 49
+      }
+    ]
+  },
+  {
+    "id": "gen-per-018",
+    "topic": "Percepcja",
+    "type": "numeric",
+    "points": 1,
+    "prompt": "Sonar mierzy odległość do ściany w cm: 85,2; 84,9; 85,1; 85,4; 31,0; 85,0 (ostatni pomiar jest najnowszy). Oblicz wynik filtru medianowego z okna 5 ostatnich próbek.",
+    "answer": 85.0,
+    "tolerance": 0.01,
+    "unit": "cm",
+    "explanation": "Posortowane okno: 31,0; 84,9; 85,0; 85,1; 85,4. Mediana to środkowa wartość, czyli 85,0 cm. Filtr medianowy usuwa pojedyncze „szpilki”, a średnia krocząca tylko je rozmywa (s. 54).",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 54
+      }
+    ]
+  },
+  {
+    "id": "gen-per-019",
+    "topic": "Laby",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "W L16 filtrujesz odczyty przedniego czujnika ToF wykładniczą średnią kroczącą: $s_t = \\alpha x_t + (1-\\alpha)\\,s_{t-1}$, $\\alpha = 0{,}4$. Filtr startuje od pierwszego odczytu: $s_0 = 320$ mm. Kolejne odczyty to 310, 150 i 300 mm. Oblicz $s_3$.",
+    "answer": 269.76,
+    "tolerance": 0.05,
+    "unit": "mm",
+    "explanation": "s1 = 0,4·310 + 0,6·320 = 316; s2 = 0,4·150 + 0,6·316 = 249,6; s3 = 0,4·300 + 0,6·249,6 = 269,76 mm. Wagi starszych próbek maleją wykładniczo (W04 s. 53), a filtr pamięta tylko poprzednią wartość.",
+    "refs": [
+      {
+        "doc": "L16",
+        "page": 3
+      },
+      {
+        "doc": "W04",
+        "page": 53
+      }
+    ]
+  },
+  {
+    "id": "gen-per-020",
+    "topic": "Percepcja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Wykres porównuje filtr medianowy i średnią kroczącą (okno 5 próbek). Dlaczego średnia krocząca w miejscu każdej pojedynczej szpilki tworzy prostokątny „schodek”?",
+    "image": "W04/p054",
+    "options": [
+      "Błędna próbka zostaje w oknie przez 5 kroków i przez cały ten czas przesuwa średnią o 1/5 swojego odchylenia",
+      "Średnia krocząca wzmacnia szum pięciokrotnie",
+      "Średnia krocząca odrzuca szpilki, ale opóźnia je o 5 próbek",
+      "Szpilka zmienia wagi średniej wykładniczo"
+    ],
+    "answer": 0,
+    "explanation": "Średnia z okna n daje każdej próbce wagę 1/n. Szpilka podnosi lub obniża wynik, dopóki nie wypadnie z okna, stąd prostokąt o szerokości okna. Mediana pomija pojedynczą skrajną wartość, więc jej przebieg jest gładki (s. 54).",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 54
+      },
+      {
+        "doc": "W04",
+        "page": 51
+      }
+    ]
+  },
+  {
+    "id": "gen-per-021",
+    "topic": "Percepcja",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa.",
+    "text": "Ściana w skanie lasera to zbiór {0} punktów. Prostą opisujemy parametrami $r$, czyli odległością prostej od {1}, oraz $\\alpha$, czyli kątem {2}. Metoda najmniejszych kwadratów minimalizuje sumę {3} odległości $d_i$ punktów od prostej. W wersji ważonej waga pomiaru wynosi $w_i =$ {4}.",
+    "blanks": [
+      {
+        "options": [
+          "współliniowych",
+          "losowych",
+          "równoodległych"
+        ],
+        "answer": "współliniowych"
+      },
+      {
+        "options": [
+          "robota (początku układu)",
+          "najdalszego punktu skanu"
+        ],
+        "answer": "robota (początku układu)"
+      },
+      {
+        "options": [
+          "normalnej do prostej względem osi x",
+          "między dwoma skrajnymi punktami"
+        ],
+        "answer": "normalnej do prostej względem osi x"
+      },
+      {
+        "options": [
+          "kwadratów",
+          "wartości bezwzględnych",
+          "pierwiastków"
+        ],
+        "answer": "kwadratów"
+      },
+      {
+        "options": [
+          "1/σ²",
+          "σ²",
+          "1/σ"
+        ],
+        "answer": "1/σ²"
+      }
+    ],
+    "explanation": "S. 57: ściana to zbiór współliniowych punktów. S. 60: szukamy r (odcinek prostopadły od robota do prostej) i α (kąt tego odcinka). S. 61–62: minimalizacja sumy kwadratów d_i, wagi w_i = 1/σ_i².",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 57
+      },
+      {
+        "doc": "W04",
+        "page": 60
+      },
+      {
+        "doc": "W04",
+        "page": 62
+      }
+    ]
+  },
+  {
+    "id": "gen-per-022",
+    "topic": "Percepcja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "Robot dopasował ścianę o parametrach $r = 1{,}5$ m i $\\alpha = 0^\\circ$. Lidar zwrócił punkt $m_i = (\\rho_i, \\theta_i) = (2\\ \\mathrm{m},\\ 30^\\circ)$. Oblicz odchyłkę punktu od prostej $d_i = \\rho_i \\cos(\\theta_i - \\alpha) - r$.",
+    "image": "W04/p060",
+    "answer": 0.232,
+    "tolerance": 0.002,
+    "unit": "m",
+    "explanation": "d_i = 2 · cos 30° − 1,5 = 1,732 − 1,5 ≈ 0,232 m. Prosta α = 0°, r = 1,5 to pionowa ściana x = 1,5 m, a punkt leży w x = 1,732 m (wzór z s. 61).",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 61
+      },
+      {
+        "doc": "W04",
+        "page": 60
+      }
+    ]
+  },
+  {
+    "id": "gen-per-023",
+    "topic": "Percepcja",
+    "type": "numeric",
+    "points": 2,
+    "prompt": "W transformacie Hougha punkt głosuje na proste $r = x\\cos\\theta + y\\sin\\theta$ (tak policzono tabelę na wykładzie). Punkt ma współrzędne $(x, y) = (30, 40)$. Na jaką wartość $r$ odda głos dla $\\theta = 60^\\circ$?",
+    "answer": 49.64,
+    "tolerance": 0.05,
+    "unit": "",
+    "explanation": "r = 30 · cos 60° + 40 · sin 60° = 15 + 34,64 = 49,64. Ten sam wzór daje tabelę z s. 66: punkt (40, 70) dla 30° ma 40 · 0,866 + 70 · 0,5 = 69,6.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 66
+      },
+      {
+        "doc": "W04",
+        "page": 65
+      }
+    ]
+  },
+  {
+    "id": "gen-per-024",
+    "topic": "Percepcja",
+    "type": "single",
+    "points": 1,
+    "prompt": "Trzy punkty głosują na proste pod kątami od 0° do 150° co 30°. Na podstawie tabel wskaż prostą, którą wykryje transformata Hougha.",
+    "image": "W04/p066",
+    "options": [
+      "Kąt 60°, r ≈ 81",
+      "Kąt 90°, r ≈ 60",
+      "Kąt 0°, r ≈ 57",
+      "Kąt 150°, r ≈ −20"
+    ],
+    "answer": 0,
+    "explanation": "Tylko dla 60° wszystkie trzy punkty dają prawie tę samą odległość (81,2; 80,5; 80,6). Te głosy trafiają do jednej komórki akumulatora i tworzą maksimum. Dla innych kątów odległości się różnią, więc głosy się rozpraszają (s. 65–66).",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 66
+      },
+      {
+        "doc": "W04",
+        "page": 65
+      }
+    ]
+  },
+  {
+    "id": "gen-per-025",
+    "topic": "Percepcja",
+    "type": "cloze-drag",
+    "points": 2,
+    "prompt": "Przeciągnij słowa do luk.",
+    "text": "W transformacie Hougha każdy punkt {0} na całą rodzinę prostych, które mogą przez niego przechodzić, np. co 1°. Głosy sumuje się w macierzy (akumulatorze) we współrzędnych {1} prostych. {2} w akumulatorze wskazują proste w obrazie. Lidar podaje dla każdego punktu odległość i {3}, więc przed głosowaniem trzeba przeliczyć współrzędne.",
+    "answers": [
+      "głosuje",
+      "biegunowych",
+      "Maksima",
+      "kąt"
+    ],
+    "distractors": [
+      "uśrednia",
+      "kartezjańskich",
+      "Minima",
+      "prędkość",
+      "sferycznych"
+    ],
+    "explanation": "S. 65: każdy punkt głosuje na rodzinę prostych, głosy są sumowane w macierzy współrzędnych biegunowych prostych, a punkty z największą liczbą głosów wskazują proste. Metodę można stosować do skanu 2D po przeliczeniu współrzędnych.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 65
+      },
+      {
+        "doc": "W04",
+        "page": 67
+      }
+    ]
+  },
+  {
+    "id": "gen-per-026",
+    "topic": "Percepcja",
+    "type": "multi",
+    "points": 2,
+    "prompt": "Zaznacz wszystkie prawdziwe zdania o transformacie Hougha.",
+    "options": [
+      "Wykrywa wiele linii naraz",
+      "Sortuje wykryte linie według jakości",
+      "Nie wymaga precyzyjnego modelowania sensorów",
+      "Ma uogólnienia do wykrywania innych kształtów",
+      "Wymaga znajomości wariancji σ² każdego pomiaru",
+      "Działa tylko na obrazach z kamery, nie na skanach lidaru"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "S. 69: istnieją uogólnienia na inne kształty, a w praktyce metoda jest częściej stosowana niż probabilistyczna, bo wykrywa wiele linii, sortuje je wg jakości i nie wymaga precyzyjnego modelowania sensorów. Wariancje σ² są potrzebne w ważonych najmniejszych kwadratach (s. 62). S. 65: Hougha można użyć dla skanu 2D.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 69
+      },
+      {
+        "doc": "W04",
+        "page": 65
+      }
+    ]
+  },
+  {
+    "id": "gen-per-027",
+    "topic": "Percepcja",
+    "type": "order",
+    "points": 2,
+    "prompt": "Ułóż etapy schematu przetwarzania obrazu (Image Processing Scheme) z wykładu.",
+    "items": [
+      "conditioning (np. progowanie, filtrowanie)",
+      "labeling/grouping (np. etykietowanie spójnych obszarów)",
+      "extracting (wyznaczanie właściwości)",
+      "matching (porównanie z modelem)"
+    ],
+    "orderLabel": "od obrazu z otoczenia do rozpoznania",
+    "explanation": "S. 70: environment → image → conditioning → simplified image → labeling/grouping → groups of pixel → extracting → properties → matching (z modelem) → cognition/action.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 70
+      }
+    ]
+  },
+  {
+    "id": "gen-per-028",
+    "topic": "Laby",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa (L4, wykrywanie kolorowych piłek).",
+    "text": "Metoda {0} wyznacza kolor w dotkniętym punkcie ekranu, konwertuje go do przestrzeni {1} i zapisuje zakres akceptowanych kolorów. Metoda <code>onCameraFrame</code> przetwarza każdą klatkę i wykrywa obszary pasujące kolorem za pomocą {2}. Decyzje o ruchu robota zapadają w metodzie {3}. Gdy na jednej piłce wykryto kilka blobów, konspekt radzi grupować je według {4}.",
+    "blanks": [
+      {
+        "options": [
+          "onTouch",
+          "onBlobs",
+          "sendSpeedCommand"
+        ],
+        "answer": "onTouch"
+      },
+      {
+        "options": [
+          "HSV",
+          "RGB",
+          "CMYK"
+        ],
+        "answer": "HSV"
+      },
+      {
+        "options": [
+          "findBlobs",
+          "onKeyDown",
+          "DeviceListActivity"
+        ],
+        "answer": "findBlobs"
+      },
+      {
+        "options": [
+          "onBlobs",
+          "onTouch",
+          "findBlobs"
+        ],
+        "answer": "onBlobs"
+      },
+      {
+        "options": [
+          "wielkości i położenia",
+          "jasności i nasycenia",
+          "kolejności wykrycia"
+        ],
+        "answer": "wielkości i położenia"
+      }
+    ],
+    "explanation": "L4 s. 2: onTouch wyznacza kolor dotkniętego punktu, konwertuje go do HSV i zapisuje zakres akceptowanych kolorów, a onCameraFrame wykrywa obszary przez findBlobs. L4 s. 3: sterowanie jest w onBlobs. L4 s. 4: kilka blobów na jednej piłce grupuje się lub ignoruje według wielkości i położenia.",
+    "refs": [
+      {
+        "doc": "L4",
+        "page": 2
+      },
+      {
+        "doc": "L4",
+        "page": 3
+      },
+      {
+        "doc": "L4",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "gen-per-029",
+    "topic": "Laby",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa (L9, AlphaBot2 w labiryncie).",
+    "text": "AlphaBot2 ma 8 czujników odległości: {0} dalmierz ultradźwiękowy, {1} binarne czujniki IR i {2} analogowych czujników IR. W labiryncie boczne czujniki pozwalają jechać wzdłuż ściany w {3} odległości. Algorytm z zadania ⑦ przeszukuje labirynt, trzymając się {4} ściany.",
+    "blanks": [
+      {
+        "options": [
+          "1",
+          "2",
+          "5"
+        ],
+        "answer": "1"
+      },
+      {
+        "options": [
+          "2",
+          "1",
+          "5"
+        ],
+        "answer": "2"
+      },
+      {
+        "options": [
+          "5",
+          "2",
+          "8"
+        ],
+        "answer": "5"
+      },
+      {
+        "options": [
+          "ustalonej",
+          "losowej",
+          "rosnącej"
+        ],
+        "answer": "ustalonej"
+      },
+      {
+        "options": [
+          "lewej lub prawej",
+          "najbliższej przedniej",
+          "najdalszej"
+        ],
+        "answer": "lewej lub prawej"
+      }
+    ],
+    "explanation": "L9 s. 2: 8 czujników odległości, czyli 1 ultradźwiękowy, 2 IR binarne i 5 IR analogowych. Boczne czujniki służą do wykrycia ściany i jazdy wzdłuż niej w ustalonej odległości, a zadanie ⑦ to przeszukiwanie wzdłuż lewej lub prawej ściany.",
+    "refs": [
+      {
+        "doc": "L9",
+        "page": 2
+      },
+      {
+        "doc": "L9",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "gen-per-030",
+    "topic": "Laby",
+    "type": "self",
+    "points": 2,
+    "prompt": "Opisz regułę decyzji robota w labiryncie dla algorytmu trzymania się prawej ściany (zadanie ⑦ z L9). Których czujników AlphaBot2 użyjesz do jazdy wzdłuż ściany, a których do wykrycia ściany przed robotem?",
+    "modelAnswer": "<p>Na każdym rozwidleniu robot sprawdza kierunki w kolejności: <b>w prawo, prosto, w lewo, zawróć</b>. Wybiera pierwszy wolny.</p><p>Między rozwidleniami jedzie wzdłuż prawej ściany w ustalonej odległości. Boczne analogowe czujniki IR (AnalogRead[3] i [4] po prawej, [0] i [1] po lewej) wykrywają ścianę i pozwalają oszacować ułożenie robota względem niej.</p><p>Ścianę przed robotem wykrywa dalmierz ultradźwiękowy (Ultrasonic) i binarne czujniki Infrared Left/Right z przodu.</p>",
+    "draw": false,
+    "refImages": [
+      "L9/p003",
+      "L9/p002"
+    ],
+    "explanation": "Konspekt L9 (s. 2) każe użyć bocznych czujników do jazdy wzdłuż ściany i zaimplementować przeszukiwanie wzdłuż lewej lub prawej ściany (link do Maze solving algorithm). Rozmieszczenie czujników jest na s. 3.",
+    "refs": [
+      {
+        "doc": "L9",
+        "page": 2
+      },
+      {
+        "doc": "L9",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "gen-per-031",
+    "topic": "Laby",
+    "type": "cloze-select",
+    "points": 2,
+    "prompt": "Wybierz brakujące słowa (L16, odkurzacz WIper).",
+    "text": "Aby WIper skręcił o 90° w lewo, wywołujesz <code>reset_gyro()</code> i obracasz robota, aż <code>get_gyro()</code> pokaże ok. {0}. Jadąc prosto po <code>reset_gyro()</code>, robot powinien utrzymywać odczyt bliski {1}. Funkcja <code>get_distances()</code> zwraca odległości z czujników ToF w {2}. Przed kolizją ostrzega czujnik {3}, a o samym uderzeniu informuje {4}.",
+    "blanks": [
+      {
+        "options": [
+          "+90",
+          "−90",
+          "0"
+        ],
+        "answer": "+90"
+      },
+      {
+        "options": [
+          "0",
+          "90",
+          "180"
+        ],
+        "answer": "0"
+      },
+      {
+        "options": [
+          "milimetrach",
+          "centymetrach",
+          "metrach"
+        ],
+        "answer": "milimetrach"
+      },
+      {
+        "options": [
+          "ToF",
+          "zderzak",
+          "żyroskop"
+        ],
+        "answer": "ToF"
+      },
+      {
+        "options": [
+          "zderzak (bumper)",
+          "ToF",
+          "żyroskop"
+        ],
+        "answer": "zderzak (bumper)"
+      }
+    ],
+    "explanation": "L16 s. 6: get_gyro() zwraca wycałkowany kąt w osi Z od ostatniego resetu, dodatni przy skręcie w lewo, a reset_gyro() zeruje kąt. L16 s. 5: get_distances() zwraca słownik odległości w mm. L16 s. 3: zderzaki wykrywają kolizję, a czujniki odległości przeszkodę przed kolizją.",
+    "refs": [
+      {
+        "doc": "L16",
+        "page": 6
+      },
+      {
+        "doc": "L16",
+        "page": 5
+      },
+      {
+        "doc": "L16",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "gen-per-032",
+    "topic": "Percepcja",
+    "type": "self",
+    "points": 2,
+    "prompt": "Naszkicuj sygnał z dalmierza: stała odległość ok. 100 cm z szumem, jedna szpilka do 130 cm, a potem skok do 65 cm. Na tym samym wykresie narysuj wynik średniej kroczącej i filtru medianowego (okno 5 próbek). Opisz różnice.",
+    "modelAnswer": "<p><b>Średnia krocząca</b>: gładka, ale w miejscu szpilki ma prostokątny „schodek” (ok. +6 cm przez 5 próbek, bo 30 cm / 5). Skok do 65 cm zamienia na rampę trwającą 5 próbek.</p><p><b>Filtr medianowy</b>: szpilka znika całkowicie. Skok do 65 cm zostaje ostry, ale wynik zmienia się dopiero przy trzeciej nowej próbce, gdy nowe wartości stanowią większość okna (opóźnienie 2 próbek).</p><p>Mediana usuwa pojedyncze błędne odczyty, a średnia tylko je rozmywa. Obie metody opóźniają reakcję na zmianę.</p>",
+    "draw": true,
+    "refImages": [
+      "W04/p054"
+    ],
+    "explanation": "Wykres z s. 54 pokazuje dokładnie tę sytuację: mediana z 5 próbek usuwa szpilki, a średnia krocząca daje w ich miejscu schodki. S. 51: średnia krocząca wygładza szum, ale opóźnia zmianę.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 54
+      },
+      {
+        "doc": "W04",
+        "page": 51
+      }
+    ]
+  },
+  {
+    "id": "gen-per-033",
+    "topic": "Laby",
+    "type": "self",
+    "points": 2,
+    "prompt": "W L12 JetBot ma lidar RPLIDAR, który zwraca pomiary jako pary (odległość, kąt). Opisz krok po kroku, jak transformatą Hougha znaleźć w skanie ścianę i wyznaczyć jej odległość od robota.",
+    "modelAnswer": "<ol><li>Przelicz każdy pomiar $(\\rho_i, \\theta_i)$ na $x_i = \\rho_i\\cos\\theta_i$, $y_i = \\rho_i\\sin\\theta_i$.</li><li>Przygotuj akumulator: oś kąta prostej (np. 0–179° co 1°) i oś odległości $r$ (np. co 1 cm).</li><li>Każdy punkt głosuje: dla każdego kąta $\\varphi$ policz $r = x_i\\cos\\varphi + y_i\\sin\\varphi$ i dodaj 1 do komórki $(\\varphi, r)$.</li><li>Znajdź maksima akumulatora. Każde maksimum to prosta (ściana), a liczba głosów mówi, ile punktów ją potwierdza.</li><li>Wartość $r$ maksimum to odległość ściany od robota, a $\\varphi$ to kierunek normalnej do ściany.</li></ol>",
+    "draw": false,
+    "refImages": [
+      "W04/p065",
+      "W04/p066",
+      "L12/p001"
+    ],
+    "explanation": "S. 65: Hougha stosuje się do wykrywania ścian w skanie 2D po przeliczeniu współrzędnych; każdy punkt głosuje, a maksima akumulatora wskazują proste. L12 s. 1 pokazuje przestrzeń akumulatora z zaznaczonymi maksimami.",
+    "refs": [
+      {
+        "doc": "W04",
+        "page": 65
+      },
+      {
+        "doc": "L12",
+        "page": 1
+      }
+    ]
+  }
+]
