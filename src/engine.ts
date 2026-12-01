@@ -256,7 +256,10 @@ function build(q: Question, root: HTMLElement): Controller {
             inp.disabled = true;
             const g = parseNum(inp.value) === +inp.dataset.answer!; if (g) ok++;
             inp.classList.add(g ? 'ok-mark' : 'bad-mark');
-            if (!g) inp.after(h('div', { class: 'corr' }, inp.dataset.answer!));
+            if (!g) {
+              inp.title = `Twoja odpowiedź: ${inp.value || 'puste'}, poprawnie: ${inp.dataset.answer}`;
+              inp.after(h('div', { class: 'corr' }, '✓ ' + inp.dataset.answer!));
+            }
           });
           return { frac: inputs.length ? ok / inputs.length : 1 };
         }
