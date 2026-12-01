@@ -270,10 +270,19 @@ function build(q: Question, root: HTMLElement): Controller {
       return {
         check() {
           d.lock(); let ok = 0, n = 0;
-          wrap.querySelectorAll<HTMLElement>('.gap[data-answer]').forEach(g => {
-            n++; const good = g.dataset.val === g.dataset.answer; if (good) ok++;
-            g.classList.add(good ? 'ok-mark' : 'bad-mark');
-            if (!good) g.innerHTML = `<span style="font-size:.7rem;text-decoration:line-through;opacity:.6">${g.dataset.val || '∅'}</span>${g.dataset.answer}`;
+          row.querySelectorAll<HTMLElement>('.wheel-fig').forEach(fig => {
+            const bad: string[] = [];
+            fig.querySelectorAll<HTMLElement>('.gap[data-answer]').forEach(g => {
+              n++; const good = g.dataset.val === g.dataset.answer; if (good) ok++;
+              g.classList.add(good ? 'ok-mark' : 'bad-mark');
+              if (!good) {
+                const was = g.dataset.val || 'puste';
+                bad.push(`${g.title.replace(/^koło /, '')}: ${was} → <b>${g.dataset.answer}</b>`);
+                g.innerHTML = `<span class="was">${g.dataset.val || '–'}</span><span class="fix">${g.dataset.answer}</span>`;
+                g.title = `Twoja odpowiedź: ${was}, poprawnie: ${g.dataset.answer}`;
+              }
+            });
+            if (bad.length) fig.append(h('div', { class: 'wheel-bad', html: bad.join('<br>') }));
           });
           return { frac: ok / n };
         }

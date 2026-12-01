@@ -155,3 +155,8 @@ a.btn { text-decoration: none; }
 .wallcell { display: inline-block; vertical-align: top; margin: 0 24px 16px 0; line-height: 2.2; }
 .wallcell select { max-width: 100%; }
 .wallcell img { display: block; margin-top: 8px; width: 320px; max-width: 100%; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+/* błędne koło: u góry przekreślona odpowiedź użytkownika, pod nią poprawna */
+.wheel-fig .gap.bad-mark { flex-direction: column; gap: 0; line-height: 1; }
+.wheel-fig .gap .was { font-size: .8rem; color: var(--bad); text-decoration: line-through; text-decoration-thickness: 2px; }
+.wheel-fig .gap .fix { font-size: 1.05rem; font-weight: 700; color: var(--ok); }
+.wheel-bad { margin: 6px 4px 2px; color: var(--bad); font-size: .85rem; line-height: 1.45; }
