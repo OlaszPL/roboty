@@ -129,7 +129,8 @@ function build(q: Question, root: HTMLElement): Controller {
 
     case 'numeric': {
       const inp = h('input', { type: 'text', inputmode: 'decimal', autocomplete: 'off', size: 12 });
-      root.append(h('div', { class: 'row' }, h('span', null, 'Odpowiedź:'), inp, q.unit ? h('span', { class: 'muted' }, q.unit) : null));
+      const row = h('div', { class: 'row' }, h('span', null, 'Odpowiedź:'), inp, q.unit ? h('span', { class: 'muted' }, q.unit) : null);
+      root.append(row);
       setTimeout(() => inp.focus(), 0);
       return {
         check() {
@@ -137,7 +138,8 @@ function build(q: Question, root: HTMLElement): Controller {
           const x = parseNum(inp.value);
           const tol = q.tolerance ?? Math.max(0.01, Math.abs(q.answer) * 0.01);
           const g = [q.answer, ...(q.alsoAccept ?? [])].some(a => Math.abs(x - a) <= tol + 1e-9);
-          mark(inp, g, fmt(q.answer) + (q.unit ? ' ' + q.unit : ''));
+          mark(inp, g);
+          if (!g) row.append(h('span', { class: 'corr' }, '✓ ' + fmt(q.answer) + (q.unit ? ' ' + q.unit : '')));
           return { frac: g ? 1 : 0 };
         }
       };

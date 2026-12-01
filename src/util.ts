@@ -46,7 +46,8 @@ export function parseNum(s: unknown): number {
 }
 export function fmt(x: number): string {
   if (!isFinite(x)) return String(x);
-  return String(Math.round(x * 1000) / 1000).replace('.', ',');
+  // 6 cyfr znaczących: pokazuje dokładną odpowiedź (np. 0,0075), a obcina tylko szum zmiennoprzecinkowy.
+  return String(Number(x.toPrecision(6))).replace('.', ',');
 }
 
 export function math(root: HTMLElement): void {

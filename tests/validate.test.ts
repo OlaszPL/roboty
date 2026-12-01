@@ -246,3 +246,15 @@ describe('rysunek mecanum zgodny z kolokwium 2023', () => {
     expect([h('FL'), h('FR'), h('RL'), h('RR')]).toEqual([1, -1, -1, 1]);
   });
 });
+
+describe('odpowiedzi liczbowe', () => {
+  it('wyświetlana poprawna odpowiedź jest dokładna (fmt niczego nie zaokrągla)', async () => {
+    const { fmt, parseNum } = await import('../src/util');
+    const nums: { id: string; answer: number }[] = [];
+    const scan = (q: Question) => { if (q.type === 'numeric') nums.push({ id: q.id, answer: q.answer }); };
+    BAZA.forEach(scan); GEN.forEach(scan);
+    for (let k = 0; k < 30; k++) CATEGORIES.forEach(c => c.gen().forEach(scan));
+    expect(nums.length).toBeGreaterThan(10);
+    for (const n of nums) expect(parseNum(fmt(n.answer)), n.id).toBeCloseTo(n.answer, 9);
+  });
+});
