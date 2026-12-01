@@ -203,6 +203,11 @@ describe('siatki: zgodność z kolokwium i slajdem', () => {
       [9, 8, 7, 7, 7, 8]
     ]);
   });
+  it('Wavefront: wynik nie zależy od tego, czy fala przechodzi przez start', () => {
+    expect(Grid.waveDependsOnStart(['......', '.S.##.', '.##...', '..#...', '...##.', '....G.'])).toBe(false);
+    expect(Grid.waveDependsOnStart(['#.....', '.#.S..', '...#.#', '.##..#', '......', '##.G.#'])).toBe(true);
+    for (let k = 0; k < 20; k++) for (const q of CATEGORIES.find(c => c.key === 'wave')!.gen()) expect(Grid.waveDependsOnStart(q.grid!.map)).toBe(false);
+  });
   it('Wavefront odtwarza W05 s. 148', () => {
     const map = ['......', '.S.##.', '.##...', '..#...', '...##.', '....G.'];
     expect(Grid.wavefront(map)).toEqual([

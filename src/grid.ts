@@ -53,6 +53,12 @@ export function wavefront(map: string[]): Cells {
   return p.cells.map((r, i) => r.map((c, j) => (c !== '.' || !isFinite(d[i][j])) ? null : d[i][j]));
 }
 
+/** Czy wynik zależy od tego, czy fala przechodzi przez pole startu? Na W05 s. 148 nie zależy, więc takich map nie losujemy. */
+export function waveDependsOnStart(map: string[]): boolean {
+  const a = wavefront(map), b = wavefront(map.map(r => r.replace('S', '#')));
+  return a.some((r, i) => r.some((v, j) => map[i][j] === '.' && v !== b[i][j]));
+}
+
 /** Losowa mapa, w której każde wolne pole jest osiągalne (4- i 8-sąsiedztwem). */
 export function randomMap(R: number, C: number, wallFrac = 0.28): string[] {
   for (let t = 0; t < 2000; t++) {

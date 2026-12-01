@@ -240,11 +240,18 @@ function astarQs(n: number): Question[] {
     };
   });
 }
+function waveMap(): string[] {
+  for (let t = 0; t < 500; t++) {
+    const map = Grid.randomMap(randInt(5, 6), 6, 0.25);
+    if (!Grid.waveDependsOnStart(map)) return map;
+  }
+  return ['......', '.S.##.', '.##...', '..#...', '...##.', '....G.'];
+}
 function waveQs(n: number): Question[] {
   return Array.from({ length: n }, () => ({
     id: nid('wave'), type: 'grid' as const, topic: 'Planowanie', points: 1,
     prompt: 'Algorytm Wavefront: wpisz w każde wolne pole liczbę kroków do celu (fala rozchodzi się od celu, 4-sąsiedztwo).',
-    grid: { map: Grid.randomMap(randInt(5, 6), 6, 0.25), mode: 'wavefront' as const },
+    grid: { map: waveMap(), mode: 'wavefront' as const },
     explanation: 'Wavefront to BFS od celu: sąsiedzi celu dostają 1, ich wolni sąsiedzi 2 itd. (tylko góra/dół/lewo/prawo). Trasę od startu wyznacza się, idąc zawsze do pola o mniejszej wartości.',
     refs: [{ doc: 'W05', page: 145 }, { doc: 'W05', page: 148 }]
   }));
